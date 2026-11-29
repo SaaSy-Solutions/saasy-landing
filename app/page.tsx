@@ -1,5 +1,7 @@
 import { HomeClient } from "./HomeClient";
 import { faqPageJsonLd } from "./components/faqData";
+import { campaignActiveNow } from "../lib/small-business-saturday";
+import { SbsBanner } from "./components/SbsBanner";
 
 /**
  * Server wrapper for the homepage. The page body is a client component
@@ -16,7 +18,9 @@ export default function Home(): React.ReactElement {
           __html: JSON.stringify(faqPageJsonLd()),
         }}
       />
-      <HomeClient />
+      <HomeClient
+        banner={<SbsBanner initiallyActive={campaignActiveNow()} />}
+      />
     </>
   );
 }

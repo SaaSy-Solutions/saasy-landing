@@ -80,3 +80,38 @@ describe('Small Business Saturday signup window', () => {
     expect(screen.getByRole('link', { name: 'Start Growth trial' })).toBeTruthy();
   });
 });
+
+describe('Small Business Saturday home and pricing banner', () => {
+  it('renders inside the window with a real link to the offer page', async () => {
+    const { SbsBanner } = await import('../../app/components/SbsBanner');
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-11-29T12:00:00-05:00'));
+    const { container } = render(<SbsBanner initiallyActive />);
+    const banner = container.querySelector('[data-sbs-banner]');
+    expect(banner).not.toBeNull();
+    expect(screen.getByRole('link', { name: 'See the offer' }).getAttribute('href')).toBe('/small-business-saturday');
+  });
+
+  it('renders nothing before the window opens or after it closes', async () => {
+    const { SbsBanner } = await import('../../app/components/SbsBanner');
+    vi.useFakeTimers();
+    for (const when of ['2026-11-27T23:59:59-05:00', '2026-12-01T00:00:00-05:00']) {
+      vi.setSystemTime(new Date(when));
+      const { container, unmount } = render(<SbsBanner initiallyActive />);
+      expect(container.querySelector('[data-sbs-banner]')).toBeNull();
+      unmount();
+    }
+    const { container } = render(<SbsBanner initiallyActive={false} />);
+    expect(container.querySelector('[data-sbs-banner]')).toBeNull();
+  });
+
+  it('hides when the clock passes the end while the page is open', async () => {
+    const { SbsBanner } = await import('../../app/components/SbsBanner');
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-11-30T23:59:58-05:00'));
+    const { container } = render(<SbsBanner initiallyActive />);
+    expect(container.querySelector('[data-sbs-banner]')).not.toBeNull();
+    await vi.advanceTimersByTimeAsync(3_000);
+    expect(container.querySelector('[data-sbs-banner]')).toBeNull();
+  });
+});

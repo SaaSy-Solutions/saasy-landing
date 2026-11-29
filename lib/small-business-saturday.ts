@@ -31,3 +31,8 @@ export function campaignSignupUrl(plan: CampaignPlan, source: CampaignSource | n
   if (source) url.searchParams.set('src', source);
   return url.toString();
 }
+
+/** True while the signup window is open; pages call this at build time. */
+export function campaignActiveNow(now: number = Date.now()): boolean {
+  return campaignState(now) === 'active';
+}
