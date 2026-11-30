@@ -1,6 +1,391 @@
 {
   "entries": [
     {
+      "version": "DRAFT-2026-11-30",
+      "date": "2026-11-30",
+      "source_through": "2026-11-30T16:08:17.601Z",
+      "curated": false,
+      "title": "Draft — edit version, title & wording before publishing",
+      "items": [
+        {
+          "type": "feature",
+          "text": "Settle deposit matches on the deposit date, and undo them"
+        },
+        {
+          "type": "feature",
+          "text": "Owner review for bank transfers the bootstrap held back"
+        },
+        {
+          "type": "feature",
+          "text": "Drop the full deposit-match candidate key after deploy (#13897, deploy-after)"
+        },
+        {
+          "type": "feature",
+          "text": "Invoice and Stripe tools for the first-party catalog"
+        },
+        {
+          "type": "feature",
+          "text": "Sandboxed document preview service (LibreOffice + Poppler), part 1 of #13942"
+        },
+        {
+          "type": "feature",
+          "text": "Document previews in content-service and the portal, part 2 of #13942"
+        },
+        {
+          "type": "feature",
+          "text": "Native video/audio, text, Markdown and CSV previews, part 3 of #13942"
+        },
+        {
+          "type": "feature",
+          "text": "Settle Plaid deposits automatically for opted-in businesses (#13897 slice B)"
+        },
+        {
+          "type": "feature",
+          "text": "Better Stack heartbeat for the prod pg backup (success after verified upload, fail on any unit failure)"
+        },
+        {
+          "type": "feature",
+          "text": "GL and deposit-matching tools for the first-party catalog"
+        },
+        {
+          "type": "feature",
+          "text": "Chief of Staff owner-wide document search, granted only on a verified owner lookup"
+        },
+        {
+          "type": "feature",
+          "text": "Supervised images-only rollback of an accepted Hive release"
+        },
+        {
+          "type": "feature",
+          "text": "Meter platform-key Whisper and planner calls against the tenant AI allowance"
+        },
+        {
+          "type": "improvement",
+          "text": "Retire Path B's dead knowledge-embedding code"
+        },
+        {
+          "type": "improvement",
+          "text": "Extract business-core — error response helpers + money (#5532 slice 3a)"
+        },
+        {
+          "type": "improvement",
+          "text": "Extract billing::stripe into business-stripe"
+        },
+        {
+          "type": "improvement",
+          "text": "Split the growth funnel into vertical, Stripe revenue, churn and state helpers"
+        },
+        {
+          "type": "improvement",
+          "text": "Split acquire_job retry and diagnostic logic"
+        },
+        {
+          "type": "improvement",
+          "text": "Extract per-vertical OIDC profile (#14072 Phase 1)"
+        },
+        {
+          "type": "fix",
+          "text": "Screen sales NBA and meeting follow-up drafts for prompt injection"
+        },
+        {
+          "type": "fix",
+          "text": "Only a tenant rule may book a bank outflow to equity"
+        },
+        {
+          "type": "fix",
+          "text": "Unblock main — proactive raw-SQL baseline drift + migration-harness parity (#14005 fallout)"
+        },
+        {
+          "type": "fix",
+          "text": "Grant saasy_admin the tenants read and make test cleanup run on panic"
+        },
+        {
+          "type": "fix",
+          "text": "Keep sub-micro-dollar costs — drop tenant_llm_spend's NUMERIC(12,6) typmod"
+        },
+        {
+          "type": "fix",
+          "text": "Hold a bank outflow when every fallback account is equity"
+        },
+        {
+          "type": "fix",
+          "text": "Held-transfer resolve follow-ups: pool headroom, seam guard"
+        },
+        {
+          "type": "fix",
+          "text": "Remove the duplicate preview-service entry from Cargo.lock (main --locked is broken)"
+        },
+        {
+          "type": "fix",
+          "text": "Classify bank inflows by explicit inflow rules before booking revenue"
+        },
+        {
+          "type": "fix",
+          "text": "Require billing admin to read the deposit-match queue"
+        },
+        {
+          "type": "fix",
+          "text": "OAuth recovery gate inventory counts recurring.rs's four new cases"
+        },
+        {
+          "type": "fix",
+          "text": "Knowledge keyword search honours the caller's threshold (#4777 follow-up)"
+        },
+        {
+          "type": "fix",
+          "text": "Evolution_participation_test needs the held-resolve semaphore"
+        },
+        {
+          "type": "fix",
+          "text": "Admit the installed #13242 pg-backup wrapper in deploy.sh's retention preflight"
+        },
+        {
+          "type": "fix",
+          "text": "Send the backup fail heartbeat before staging cleanup"
+        },
+        {
+          "type": "fix",
+          "text": "Require aiohttp>=3.14.4 (CVE-2026-123817)"
+        },
+        {
+          "type": "fix",
+          "text": "Internal knowledge routes take tenant-bound service JWTs; legacy secret can never widen scope"
+        },
+        {
+          "type": "fix",
+          "text": "Re-observe descriptor churn at retire within a bounded budget"
+        },
+        {
+          "type": "fix",
+          "text": "Graph-context honors client-project scope and never reveals links through hidden entities"
+        },
+        {
+          "type": "fix",
+          "text": "Unconfigured integrations cannot report Healthy/Connected"
+        },
+        {
+          "type": "fix",
+          "text": "Knowledge callers authenticate with the service JWT alone (#14120, step 1)"
+        },
+        {
+          "type": "fix",
+          "text": "Refuse an unbound checkout plan with the public refusal again"
+        },
+        {
+          "type": "fix",
+          "text": "A trialing subscription is not paying until its trial ends"
+        },
+        {
+          "type": "fix",
+          "text": "Staff grants require the exact billing plan, not the checkout binding"
+        },
+        {
+          "type": "fix",
+          "text": "Versioning and chunked-refusal cleanup failures are recovered, not only warned"
+        },
+        {
+          "type": "fix",
+          "text": "Portal knowledge-graph routes honor client-project scope"
+        },
+        {
+          "type": "fix",
+          "text": "Case-insensitive pricing plan name uniqueness"
+        },
+        {
+          "type": "fix",
+          "text": "Always gate money and outbound tools, even on the owner's connection"
+        },
+        {
+          "type": "fix",
+          "text": "Replaying an accepted invitation can no longer re-promote a demoted user"
+        },
+        {
+          "type": "fix",
+          "text": "Delegated OAuth tokens can't mint interactive or unscoped authority"
+        },
+        {
+          "type": "fix",
+          "text": "Versioned v2 entry hash with field boundaries"
+        },
+        {
+          "type": "fix",
+          "text": "RLS-audit deposit auto-apply and move payer aliases on contact merge without UPDATE"
+        },
+        {
+          "type": "fix",
+          "text": "Phase-2 hardening: MFA lockout, owner protection, OAuth connect binding, SAML"
+        },
+        {
+          "type": "fix",
+          "text": "Compile agent-platform feature combos by gating Chief-of-Staff on business"
+        },
+        {
+          "type": "fix",
+          "text": "Sanitize tool metadata before the ledger append so executions are always recorded"
+        },
+        {
+          "type": "fix",
+          "text": "Bulk approval executes the reviewed revision, not the current one"
+        },
+        {
+          "type": "fix",
+          "text": "Enforce the canonical page slug contract"
+        },
+        {
+          "type": "fix",
+          "text": "Runner-externals-check repairs a group-writable or non-root runner unit fragment"
+        },
+        {
+          "type": "fix",
+          "text": "Stop SSRF-guarded clients honoring HTTP(S)_PROXY"
+        },
+        {
+          "type": "fix",
+          "text": "Internal approve route must not trust body approver_user_id"
+        },
+        {
+          "type": "fix",
+          "text": "Run the campaign-retirement billing tests and fix the stale retrieval fixtures"
+        },
+        {
+          "type": "fix",
+          "text": "Slack approve buttons must act as the clicker, not the tenant owner"
+        },
+        {
+          "type": "fix",
+          "text": "Deflake test_retiring_worker_is_removed_before_fresh_group_proof"
+        },
+        {
+          "type": "fix",
+          "text": "MCP commitment approvals need authority + fresh interactive auth_time"
+        },
+        {
+          "type": "fix",
+          "text": "Serialize linked-account unlink check and delete in one transaction"
+        },
+        {
+          "type": "fix",
+          "text": "Disable Retry-payment button while in-flight (mitigates operator double-click double-charge, #14307)"
+        },
+        {
+          "type": "fix",
+          "text": "Durable payment attempts stop process_payment double-charges"
+        },
+        {
+          "type": "fix",
+          "text": "Classify the OAuth redirect and userinfo URL overrides as internal env"
+        },
+        {
+          "type": "fix",
+          "text": "Sync the content-service selector contract with #14183's --skip"
+        },
+        {
+          "type": "fix",
+          "text": "Sanitize submit_decision's 500 body — unblocks error-sanitization on main (#1450/#3927/#4694)"
+        },
+        {
+          "type": "fix",
+          "text": "Green tenant_switch_test and the register-route refusal contract"
+        },
+        {
+          "type": "fix",
+          "text": "Gate the Chief-of-Staff context fields on their readers' features (#14232 follow-up)"
+        },
+        {
+          "type": "fix",
+          "text": "Don't flash 'All my renewals' heading before availability is known"
+        },
+        {
+          "type": "fix",
+          "text": "Renewal Risk filter surfaces renewals instead of 'No alerts match'"
+        },
+        {
+          "type": "fix",
+          "text": "TabsList scrollable opt-in, min-h-9 instead of fixed h-9"
+        },
+        {
+          "type": "fix",
+          "text": "Clear two clippy findings blocking clippy-ratchet"
+        },
+        {
+          "type": "fix",
+          "text": "Upgrade Next.js off unauthenticated-RCE advisories"
+        },
+        {
+          "type": "fix",
+          "text": "Block SSRF in onboarding brand-lookup"
+        },
+        {
+          "type": "fix",
+          "text": "Bound the Hive Shopify recovery receipt to the rollback window"
+        },
+        {
+          "type": "fix",
+          "text": "Size backup staging from the source and keep one verified local set"
+        },
+        {
+          "type": "fix",
+          "text": "Size logical backup admission from the real set, not pg_database_size"
+        },
+        {
+          "type": "fix",
+          "text": "A dying audit-guard session cannot skip backend containment"
+        },
+        {
+          "type": "fix",
+          "text": "A failed entitlement check no longer shows a comped tenant an upsell"
+        },
+        {
+          "type": "fix",
+          "text": "Release a retained publish claim only when the error is proven pre-delivery"
+        },
+        {
+          "type": "fix",
+          "text": "Tighten images-only rollback scan; refuse pyproject/ALEMBIC_CONFIG overrides"
+        },
+        {
+          "type": "fix",
+          "text": "Refuse computed getattr and forbidden module names; require /app workdir"
+        },
+        {
+          "type": "fix",
+          "text": "Fail-closed social OAuth registration and a registration fixture that cannot poison"
+        },
+        {
+          "type": "fix",
+          "text": "Accept mp4/mov/webm on documents upload so Video clips file source works"
+        },
+        {
+          "type": "fix",
+          "text": "Surface backend error detail + error_id on failed requests"
+        },
+        {
+          "type": "fix",
+          "text": "DLP shows a locked state on 402; playbooks treats a tenant 400 as empty"
+        },
+        {
+          "type": "fix",
+          "text": "Feedback on convert, confirm on discard, surface entity-search errors"
+        },
+        {
+          "type": "fix",
+          "text": "Accept tenant upload keys in clip document source guard"
+        },
+        {
+          "type": "fix",
+          "text": "Integer ms fields in clip.completed; lenient consumer; fail job on malformed completion"
+        },
+        {
+          "type": "fix",
+          "text": "Copy, casing, a11y and filter-value polish from demo QA"
+        },
+        {
+          "type": "fix",
+          "text": "Fall back to the network badge when an account avatar fails to load"
+        }
+      ]
+    },
+    {
       "version": "1.14.0",
       "date": "2026-11-09",
       "source_through": "2026-11-09T16:08:16.628Z",
