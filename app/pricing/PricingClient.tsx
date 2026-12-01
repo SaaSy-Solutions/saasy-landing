@@ -117,8 +117,9 @@ export function PricingPageClient({
             that stack at one flat price, and hiring never
             raises your software bill. Included AI credits are 500 on
             Starter, 2,000 on Growth, and 5,000 on Scale each month.
-            Extra packs are $25 for 2,000 credits. Document embeddings
-            and memory maintenance do not consume credits.
+            Extra packs are $25 for 2,000 credits. All AI usage draws
+            from your included credits, including document indexing,
+            memory, and call transcription.
           </p>
 
           <p
