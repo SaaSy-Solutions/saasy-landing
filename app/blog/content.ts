@@ -565,4 +565,92 @@ Focus on what matters. Start your free 14-day trial of SaaSy.`,
     cta: "Focus on what matters. Start your free " +
       "14-day trial of SaaSy.",
   },
+  {
+    slug: "unreported-injuries-liability-with-a-date",
+    title: "Unreported Injuries Are a Liability With a Date on It",
+    excerpt:
+      "Alba Services failed to report hundreds of workplace injuries for " +
+      "nearly a decade. The settlement shows why the gap between incident " +
+      "records and filed claims is a liability with a date on it.",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    author: "Ray Clanan",
+    sections: [
+      {
+        heading: "Where the liability actually lives",
+        body: `For nearly a decade, one New York construction company treated unreported injuries as a cost strategy. It ended as a settlement, a restitution fund, and three years of state oversight.
+
+The New York Attorney General's investigation found that Alba Services failed to report hundreds of workplace injuries to the Workers' Compensation Board between 2016 and 2024, and told employees not to file claims they were eligible to file. The settlement: $1.4 million in restitution for about 700 eligible workers, plus $100,000 toward administration, and three years of AG oversight. As of the announcement, about 63 percent of eligible workers had filed a claim. The claim deadline was extended to December 18, 2026, because more than a third of the workers the money is owed to had not yet come forward. (Sources: https://www.constructiondive.com/news/ny-ag-workers-comp-deadline-construction-settlement/875765/ and https://ag.ny.gov/press-release/2026/attorney-general-james-urges-new-york-city-construction-workers-file-claims-14)
+
+Most back offices think of injury paperwork as two records: the incident report and the claim. In practice there are two separate events, and the gap between them is where this case lived for eight years.
+
+The incident record is yours. A worker gets hurt, a supervisor writes it up, it goes in a file. The claim is the worker's, filed with the Workers' Compensation Board, and it is the step that starts benefits and creates the official record the state can see.
+
+When injuries are recorded internally but never become claims, the company has not saved anything. It has built an undocumented liability that grows with every incident, carries interest in the form of penalties and restitution, and waits for a date: a worker who talks to a lawyer, a disgruntled supervisor, a regulator's audit, an insurance review. Alba's date arrived as an attorney general investigation covering 2016 through 2024. Eight years of gaps, reconstructed at once, priced at $1.4 million plus oversight.
+
+The detail that should stay with every contractor and agency operator: about 37 percent of eligible workers had still not filed even after a settlement existed and the state was urging them to. Workers who were told not to file often keep believing it. The harm outlasts the policy that caused it.`,
+      },
+      {
+        heading: "Audit the gap before a regulator does",
+        body: `This is a back office problem, which means it is a solvable one. The audit is a comparison, and most companies already have both sides of it:
+
+Pull your incident records. Every injury, near miss with treatment, clinic visit, and modified-duty assignment for the last several years.
+
+Pull your filed claims. What actually reached the Workers' Compensation Board, matched by worker and date.
+
+Reconcile the two lists. Every recordable injury with no matching claim is a question that needs an answer in writing. Some will have legitimate explanations. Any pattern of unexplained gaps is exposure, and it is far cheaper to find it yourself.
+
+Fix the chain going forward. Report the injury when it happens, document it the same day, and make it structurally impossible for anyone in the chain to suggest a worker skip a claim. The record protects the worker first. It also protects the company that does it right, because the company that does it right has the paperwork to prove it.
+
+There is a management point underneath the compliance one. Supervisors discourage claims when they believe, rightly or wrongly, that injury numbers count against them. If a foreman's standing depends on a clean safety record, the incentive to keep injuries off the books is built into the job, and no memo fixes that. Companies that report well measure supervisors on reporting speed and accuracy instead, and treat a quarter with zero reported injuries on a busy site as a question, not a trophy.
+
+Unreported injuries can look like savings on a spreadsheet. They are not. They are a liability with a date on it, and the only choice a company gets is whether it picks the date, or someone else does.`,
+      },
+    ],
+  },
+  {
+    slug: "reconcile-the-records-before-the-letter",
+    title: "Reconcile the Records Before the Letter Arrives",
+    excerpt:
+      "GSA and DHS flagged 1,579 federal contractors over E-Verify record " +
+      "discrepancies, not confirmed violations. The fix is a reconciliation " +
+      "you can run on your own records before a notice letter arrives.",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    author: "Ray Clanan",
+    sections: [
+      {
+        heading: "Compliance failures are often data hygiene failures",
+        body: `A group of 1,579 federal contractors is working against a deadline right now, and most of them are probably not in trouble for the reason you would expect.
+
+GSA and DHS have identified 1,579 federal contractors holding over $50 billion in contracts as potentially noncompliant with E-Verify requirements. Notices dated November 16, 2026 give the firms 30 days to provide proof of compliance, which puts responses due around December 16, 2026. The agencies are clear that the notices start from data discrepancies, not confirmed violations. (Sources: https://www.constructiondive.com/news/trump-administration-puts-more-than-15k-contractors-on-notice-over-e-verify-compliance/875599/ and https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-dhs-launch-everify-enforcement-effort-with-white-house-11192026)
+
+Read what actually got flagged. In many cases it is not a company refusing to verify anyone. It is a company that never enrolled. An employer identification number or Unique Entity Identifier missing from the E-Verify profile. Profile data that does not match the contract records in SAM.gov. Required E-Verify cases that were never created for covered employees. In other words, records that were supposed to agree with each other, and do not.
+
+Every contractor back office keeps the same facts in several places at once. The entity record in SAM.gov. The profile in E-Verify. Payroll and HR files for each employee. The contract file that says which workers are covered. Each system was set up at a different time, often by a different person, and each one drifts a little: a legal name updated in one place and not another, an identifier typed once and never checked, a new hire whose verification case was handled on paper and never entered.
+
+None of that drift feels urgent on an ordinary Tuesday. It becomes urgent all at once when an agency compares the systems against each other and sends a letter with a 30 day clock. At that point the work is the same reconciliation the company could have done at any time, except now it is being done under deadline, with contract cancellation, suspension, or debarment named as the consequences for actual noncompliance.
+
+The pattern is worth naming because it repeats far beyond E-Verify. Certified payroll that does not match the general ledger. Insurance certificates that expired in a file nobody rechecked. Subcontractor paperwork collected at award and never refreshed. In each case the underlying work may have been done correctly. The records cannot prove it, and in a compliance review, what the records cannot prove is treated as what did not happen.`,
+      },
+      {
+        heading: "A reconciliation you can run this week",
+        body: `You do not need a federal contract or a notice letter to use this story. Any contractor or agency with employees and reporting obligations can run the same check the agencies just ran, on themselves, while there is still time to fix what it finds.
+
+Start with identity. Pull your entity data from SAM.gov, your E-Verify profile, your payroll system, and your state registrations, and compare them field by field: legal name, EIN, Unique Entity Identifier, addresses. Every mismatch gets fixed at the source, not explained away.
+
+Then check enrollment and coverage. Confirm the company is enrolled where it needs to be enrolled, and that the contracts requiring E-Verify are identified as such in your own files, not just in someone's memory.
+
+Then sample the cases. Pick a set of covered employees across different start dates and confirm that a verification case exists for each one, with the result recorded. Gaps clustered around a particular period usually point to a process break, a staff change or a busy season, and that is exactly what you want to know before a reviewer finds the same cluster.
+
+Finally, assign the check a cadence. Record reconciliation is not a project with an end date. People get hired, entities get updated, contracts get modified. A short quarterly review keeps small drift small. The companies scrambling this month are not necessarily less compliant in substance than their peers. They are the ones whose drift accumulated, unchecked, until someone else did the comparison for them.`,
+      },
+      {
+        heading: "The cheapest time is before the letter",
+        body: `If you hold federal work and received one of these notices, the path is direct: reconcile, document, and respond inside the 30 days. If you did not receive one, treat the next few weeks as borrowed time and run the reconciliation anyway. The agencies have shown their method, and the method is available to you first.
+
+Good back office work rarely announces itself. It looks like nothing happening: records that agree, files that prove what the company already knows, deadlines met without drama. The letter is what it looks like when that quiet work was skipped. Reconcile the records before the letter arrives, and the letter, if it comes, is a formality instead of a fire drill.`,
+      },
+    ],
+  },
 ];
