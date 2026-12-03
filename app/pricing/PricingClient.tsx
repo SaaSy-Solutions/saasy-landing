@@ -14,11 +14,7 @@ import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
 import { FAQ } from "../components/FAQ";
 
-export function PricingPageClient({
-  banner,
-}: {
-  banner?: React.ReactNode;
-}): React.ReactElement {
+export function PricingPageClient(): React.ReactElement {
   const [interval, setInterval] = useState<"monthly" | "annual">("monthly");
 
   const prices = PLAN_PRICES[interval];
@@ -28,7 +24,6 @@ export function PricingPageClient({
   return (
     <div className="min-h-screen bg-saasy-dark">
       <SiteNav />
-      {banner}
 
       <section className="border-b border-saasy-border py-24 sm:py-32">
         <div className="mx-auto max-w-6xl px-6">

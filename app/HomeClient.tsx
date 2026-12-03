@@ -107,11 +107,7 @@ const CAPABILITIES: Capability[] = [
   },
 ];
 
-export function HomeClient({
-  banner,
-}: {
-  banner?: React.ReactNode;
-}): React.ReactElement {
+export function HomeClient(): React.ReactElement {
   const [pricingInterval, setPricingInterval] = useState<
     "monthly" | "annual"
   >("monthly");
@@ -123,7 +119,6 @@ export function HomeClient({
     <div className="min-h-screen">
       {/* ─────────────── Navigation ─────────────── */}
       <SiteNav />
-      {banner}
 
       {/* ─────────────────── Hero ─────────────────── */}
       <Hero />

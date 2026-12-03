@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import { ogImage } from '../components/ogAssets';
+import { campaignState } from '../../lib/small-business-saturday';
 import { SmallBusinessSaturday } from './SmallBusinessSaturday';
 
-const description = 'Join Hello SaaSy November 28–30, 2026: Starter free for the first 90 days; Growth and Scale 50% off for the first 90 days. Monthly billing only.';
+const description = 'Hello SaaSy brings CRM, compliance, projects, and billing into one place for small business teams. Every plan starts with a 14-day Growth trial, no credit card up front.';
 
 export const metadata: Metadata = {
   title: 'Small Business Saturday | Hello SaaSy',
@@ -25,5 +26,5 @@ export const metadata: Metadata = {
 };
 
 export default function SmallBusinessSaturdayPage(): React.ReactElement {
-  return <SmallBusinessSaturday />;
+  return <SmallBusinessSaturday initialState={campaignState(Date.now())} />;
 }

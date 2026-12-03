@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { ogImage } from "../components/ogAssets";
 import { PricingPageClient } from "./PricingClient";
-import { campaignActiveNow } from "../../lib/small-business-saturday";
-import { SbsBanner } from "../components/SbsBanner";
 
 const DESCRIPTION =
   "Starter $49, Growth $199, Scale $399 per month. Every trial starts " +
@@ -31,9 +29,5 @@ export const metadata: Metadata = {
 };
 
 export default function PricingPage(): React.ReactElement {
-  return (
-    <PricingPageClient
-      banner={<SbsBanner initiallyActive={campaignActiveNow()} />}
-    />
-  );
+  return <PricingPageClient />;
 }

@@ -26,8 +26,18 @@ const plans: {
   { id: 'scale', name: 'Scale', offer: '50% off for the first 90 days', promotionalPrice: '$199.50', regularPrice: '$399', includes: 'Unlimited businesses & seats · Dedicated onboarding' },
 ];
 
-export function SmallBusinessSaturday(): React.ReactElement {
-  const [state, setState] = useState<CampaignState | 'checking'>('checking');
+export function SmallBusinessSaturday({
+  initialState = 'checking',
+}: {
+  /**
+   * Campaign state resolved at build time from the shared clock, so the
+   * static HTML a crawler or no-JS visitor sees already reflects an ended
+   * offer (regular prices, no promotional copy). The client re-checks the
+   * clock on mount and keeps it current while the page is open.
+   */
+  initialState?: CampaignState | 'checking';
+}): React.ReactElement {
+  const [state, setState] = useState<CampaignState | 'checking'>(initialState);
   const [source, setSource] = useState<CampaignSource | null>(null);
 
   useEffect(() => {
