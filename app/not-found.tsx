@@ -48,9 +48,9 @@ export default function NotFound(): React.ReactElement {
         </div>
         <p className="mt-6 text-sm text-saasy-muted">
           Or go straight somewhere useful:{" "}
-          <Link href="/" className="underline hover:text-white">
+          <a href="/" className="underline hover:text-white">
             home
-          </Link>
+          </a>
           {" · "}
           <a href="/sitemap.xml" className="underline hover:text-white">
             sitemap
