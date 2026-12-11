@@ -13,6 +13,15 @@ import { IconCheck } from "../components/Icons";
 import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
 import { FAQ } from "../components/FAQ";
+import {
+  FAQ_ITEMS,
+  HIVE_MINDED_DISCOUNT_FAQ_ITEM,
+} from "../components/faqData";
+
+const PRICING_FAQ_ITEMS = [
+  ...FAQ_ITEMS,
+  HIVE_MINDED_DISCOUNT_FAQ_ITEM,
+];
 
 export function PricingPageClient(): React.ReactElement {
   const [interval, setInterval] = useState<"monthly" | "annual">("monthly");
@@ -130,6 +139,37 @@ export function PricingPageClient(): React.ReactElement {
             >
               Talk to our consulting team &rarr;
             </a>
+          </p>
+        </div>
+      </section>
+
+      <section className="border-b border-saasy-border py-16 sm:py-20">
+        <div className="mx-auto max-w-3xl px-6 text-center">
+          <h2
+            className="text-3xl font-bold text-white sm:text-4xl"
+          >
+            Use{" "}
+            <a
+              href="https://hiveminded.ai"
+              className="text-saasy-pink-soft underline
+                transition-colors hover:text-white"
+            >
+              Hive Minded
+            </a>{" "}
+            too?
+          </h2>
+          <p className="mt-4 text-lg text-saasy-muted">
+            <a
+              href="https://app.hellosaasy.ai/login"
+              className="font-medium text-saasy-pink-soft underline
+                transition-colors hover:text-white"
+            >
+              Connect your accounts
+            </a>{" "}
+            and both subscriptions get 20% off.
+          </p>
+          <p className="mt-4 text-sm text-saasy-muted">
+            Eligibility and billing details are in the FAQ below.
           </p>
         </div>
       </section>
@@ -432,7 +472,7 @@ export function PricingPageClient(): React.ReactElement {
 
               text-3xl font-bold text-white"
           >
-            What's included
+            What&rsquo;s included
           </h2>
           <div
             className="grid gap-6 sm:grid-cols-2
@@ -487,7 +527,7 @@ export function PricingPageClient(): React.ReactElement {
         </div>
       </section>
 
-      <FAQ />
+      <FAQ items={PRICING_FAQ_ITEMS} />
 
       <MarketingFooter />
     </div>

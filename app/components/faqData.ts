@@ -87,6 +87,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
+export const HIVE_MINDED_DISCOUNT_FAQ_ITEM: FaqItem = {
+  question: "How does the 20% Hive Minded discount work?",
+  answer:
+    "When you connect your SaaSy and Hive Minded accounts, both subscriptions get 20% off. Both plans must be active and paid. Free, trial, comped, and overdue subscriptions do not qualify. SaaSy discounts your SaaSy bill, and Hive Minded discounts your Hive Minded bill. The discount starts on your next invoice. Past invoices are not refunded. It stays in place while both paid subscriptions stay active.",
+};
+
 /** schema.org FAQPage built from FAQ_ITEMS (server-rendered on "/"). */
 export function faqPageJsonLd(): Record<string, unknown> {
   return {
