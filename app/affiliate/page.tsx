@@ -37,7 +37,7 @@ const HOW_IT_WORKS = [
     title: "Apply",
     body:
       "Tell us who you are and who you reach. We're onboarding the " +
-      "first partner cohort one at a time — a short email is all it " +
+      "first partner cohort one at a time - a short email is all it " +
       "takes to start the conversation.",
   },
   {
@@ -46,14 +46,14 @@ const HOW_IT_WORKS = [
     body:
       "Approved partners get a tracked referral link. When someone " +
       "signs up through it and becomes a paying customer, the " +
-      "referral is attributed to you — no cookies-and-pray guessing.",
+      "referral is attributed to you - no cookies-and-pray guessing.",
   },
   {
     step: "03",
     title: "Earn while they stay",
     body:
       "You earn 30% of the referred account's subscription fees for " +
-      "their first 12 months of paid membership — paid on what they " +
+      "their first 12 months of paid membership - paid on what they " +
       "actually pay, not sticker price. Terms go in writing when you " +
       "join.",
   },
@@ -71,7 +71,7 @@ const WHO_ITS_FOR = [
     title: "Agencies serving SMBs",
     body:
       "Your clients need a back office, not another dashboard. " +
-      "Refer them — or ask about running SaaSy for them under " +
+      "Refer them - or ask about running SaaSy for them under " +
       "agency mode with your own branding.",
   },
   {
@@ -85,15 +85,15 @@ const WHO_ITS_FOR = [
 const FAQ_ITEMS = [
   {
     q: "What commission does it pay?",
-    a: "30% of the referred account's subscription fees for their first 12 months of paid membership. It pays on what the customer actually pays, and it's confirmed in writing when you're approved — before you share a single link.",
+    a: "30% of the referred account's subscription fees for their first 12 months of paid membership. It pays on what the customer actually pays, and it's confirmed in writing when you're approved - before you share a single link.",
   },
   {
     q: "How are referrals tracked?",
-    a: "By a tracked link issued when you're approved — it looks like app.hellosaasy.ai/signup?ref=your-code. Signups through it are attributed to you on the account record, through their trial and into the paying period.",
+    a: "By a tracked link issued when you're approved - it looks like app.hellosaasy.ai/signup?ref=your-code. Signups through it are attributed to you on the account record, through their trial and into the paying period.",
   },
   {
     q: "Can I refer a client and get SaaSy for myself instead?",
-    a: "Ask us. If your clients could use SaaSy, refer them and we'll talk about crediting the referrals against your own plan — the same kind of deal, shaped to fit.",
+    a: "Ask us. If your clients could use SaaSy, refer them and we'll talk about crediting the referrals against your own plan - the same kind of deal, shaped to fit.",
   },
   {
     q: "Is there a minimum audience or sales quota?",
@@ -119,7 +119,7 @@ export default function AffiliatePage(): React.ReactElement {
           >
             <span className="h-2 w-2 rounded-full bg-saasy-pink" />
             <span className="text-sm text-saasy-pink-soft">
-              Partner program — early cohort
+              Partner program - early cohort
             </span>
           </div>
           <h1
@@ -136,7 +136,7 @@ export default function AffiliatePage(): React.ReactElement {
             If you advise, serve, or create for small businesses,
             the SaaSy partner program pays you while your referrals
             stay customers. We&rsquo;re building the first cohort
-            now — in the open, with terms in writing.
+            now - in the open, with terms in writing.
           </p>
           <div
             className="mt-10 flex flex-col items-center
@@ -148,7 +148,7 @@ export default function AffiliatePage(): React.ReactElement {
                 px-8 py-4 text-base font-semibold text-white
                 transition-colors hover:bg-saasy-rose-bright"
             >
-              Apply — email us
+              Apply - email us
             </a>
             <Link
               href="#how"
@@ -232,7 +232,7 @@ export default function AffiliatePage(): React.ReactElement {
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               Because the program is being set with its first cohort
               right now. Publishing a number today and revising it in
-              a month is how programs lose trust — so we&rsquo;d
+              a month is how programs lose trust - so we&rsquo;d
               rather share the current terms directly with every
               applicant. If that sounds overly careful for a partner
               page, good: that&rsquo;s the same instinct we bring to

@@ -45,7 +45,7 @@ const JOBS: AgencyJob[] = [
     body:
       "Agency mode nests each client under your org and rolls the " +
       "results up across all of them. Your brand stays on the front " +
-      "of it — clients see your firm, not our logo.",
+      "of it - clients see your firm, not our logo.",
     detail: "Agency mode: multi-client orgs with your branding",
   },
   {
@@ -60,7 +60,7 @@ const JOBS: AgencyJob[] = [
     title: "Time that becomes the invoice",
     body:
       "Billable time is logged on the delivery project, and the " +
-      "invoice builds from it — sent with a Stripe payment link. " +
+      "invoice builds from it - sent with a Stripe payment link. " +
       "When it clears, the payment writes back to the record.",
     detail: "No end-of-month time reconstruction",
   },
@@ -69,7 +69,7 @@ const JOBS: AgencyJob[] = [
     body:
       "Turn a project checklist into a contract with the drafting " +
       "assistant, send it for legally binding e-signature with SaaSy " +
-      "eSign, and keep every version. Included in every plan — no " +
+      "eSign, and keep every version. Included in every plan - no " +
       "separate DocuSign bill.",
     detail: "Drafting + eSign in every plan",
   },
@@ -95,11 +95,11 @@ const FAQ_ITEMS = [
   },
   {
     q: "Is eSign really included, or a trial?",
-    a: "Included. SaaSy eSign ships with every paid plan — send documents for legally binding signature with version history, no per-envelope pricing.",
+    a: "Included. SaaSy eSign ships with every paid plan - send documents for legally binding signature with version history, no per-envelope pricing.",
   },
   {
     q: "We bill retainers, not time. Does invoicing handle that?",
-    a: "Invoices are native records you can build from a deal, a project, or directly — retainer amounts don't need time attached. Stripe payment links go out on the invoice either way.",
+    a: "Invoices are native records you can build from a deal, a project, or directly - retainer amounts don't need time attached. Stripe payment links go out on the invoice either way.",
   },
 ];
 
@@ -136,7 +136,7 @@ export default function AgenciesPage(): React.ReactElement {
               leading-relaxed text-saasy-muted sm:text-xl"
           >
             Pipeline, contracts, billable time, invoicing, and
-            client-health scores — nested per client, rolled up to
+            client-health scores - nested per client, rolled up to
             your firm, and wearing your brand instead of ours.
           </p>
           <div
@@ -178,7 +178,7 @@ export default function AgenciesPage(): React.ReactElement {
                 stack of point tools that don&rsquo;t talk
               </span>
               , this page is for you. Solo consultant to a
-              thirty-person shop — the shape is the same.
+              thirty-person shop - the shape is the same.
             </p>
           </div>
         </section>
@@ -192,7 +192,7 @@ export default function AgenciesPage(): React.ReactElement {
               </h2>
               <p className="mt-4 text-lg text-saasy-muted">
                 The deal, the contract, the time, the invoice, and the
-                health of the account share one record — so nothing
+                health of the account share one record - so nothing
                 falls out of the gap between tools.
               </p>
             </div>
@@ -240,7 +240,7 @@ export default function AgenciesPage(): React.ReactElement {
                   Nested client orgs
                 </dt>
                 <dd className="mt-1 max-w-[65ch] text-sm leading-relaxed text-saasy-muted">
-                  Each client is its own org inside yours — contacts,
+                  Each client is its own org inside yours - contacts,
                   deals, projects, invoices, and documents stay scoped
                   to that client. Your team moves between them without
                   juggling logins.
@@ -251,8 +251,8 @@ export default function AgenciesPage(): React.ReactElement {
                   Rolled-up results
                 </dt>
                 <dd className="mt-1 max-w-[65ch] text-sm leading-relaxed text-saasy-muted">
-                  Outcomes the agents drive — collected revenue,
-                  retained accounts, deadlines met — total across the
+                  Outcomes the agents drive - collected revenue,
+                  retained accounts, deadlines met - total across the
                   whole book, so firm-level reporting isn&rsquo;t a
                   quarterly spreadsheet exercise.
                 </dd>
@@ -279,7 +279,7 @@ export default function AgenciesPage(): React.ReactElement {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               Growth runs $199/mo for up to five businesses and ten
-              seats — one client book usually fits inside that. Every
+              seats - one client book usually fits inside that. Every
               trial starts on full Growth access for 14 days, no
               credit card up front. Hiring more account people never
               raises your software bill.
@@ -325,7 +325,7 @@ export default function AgenciesPage(): React.ReactElement {
               A straight answer on where this stands
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-              SaaSy is in open beta, and agency mode is young — it
+              SaaSy is in open beta, and agency mode is young - it
               already does the nesting, rollup, and branding described
               above, and we&rsquo;re hardening the client-portal edge
               cases with our first agency cohort. If that edge matters

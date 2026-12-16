@@ -69,8 +69,8 @@ const STACK: StackGroup[] = [
       {
         name: "Slack",
         why:
-          "Daily briefings and instant alerts — missed payments, " +
-          "compliance deadlines, churn signals — in the place " +
+          "Daily briefings and instant alerts - missed payments, " +
+          "compliance deadlines, churn signals - in the place " +
           "people actually read them.",
       },
       {
@@ -83,7 +83,7 @@ const STACK: StackGroup[] = [
       {
         name: "Twilio",
         why:
-          "SMS where it belongs — alerts and reminders that need " +
+          "SMS where it belongs - alerts and reminders that need " +
           "to reach someone not sitting at a desk.",
       },
     ],
@@ -123,7 +123,7 @@ const STACK: StackGroup[] = [
 const BUNDLED = [
   {
     name: "Hello SaaSy eSign",
-    body: "Legally binding e-signature with every version kept — no DocuSign bill on top.",
+    body: "Legally binding e-signature with every version kept - no DocuSign bill on top.",
   },
   {
     name: "SaaSPass",
@@ -131,7 +131,7 @@ const BUNDLED = [
   },
   {
     name: "Grant discovery",
-    body: "Grants your business fits, scored and AI-drafted — a service other vendors sell separately.",
+    body: "Grants your business fits, scored and AI-drafted - a service other vendors sell separately.",
   },
   {
     name: "Certified payroll",
@@ -171,7 +171,7 @@ export default function PartnersPage(): React.ReactElement {
             className="mx-auto mt-6 max-w-2xl text-lg
               leading-relaxed text-saasy-muted sm:text-xl"
           >
-            SaaSy replaces a pile of point tools — but it sits inside
+            SaaSy replaces a pile of point tools - but it sits inside
             an ecosystem, not a walled garden. These are the
             connections live today and the capabilities bundled into
             every plan.
@@ -214,7 +214,7 @@ export default function PartnersPage(): React.ReactElement {
 
             <p className="mt-10 text-sm text-saasy-muted">
               HubSpot, Salesforce, Intercom, and Jira connectors are
-              in progress — see the{" "}
+              in progress - see the{" "}
               <Link
                 href="/integrations"
                 className="text-saasy-pink-soft underline
@@ -231,7 +231,7 @@ export default function PartnersPage(): React.ReactElement {
         <section className="border-t border-saasy-border py-24 sm:py-32">
           <div className="mx-auto max-w-5xl px-6">
             <h2 className="text-3xl font-bold text-white sm:text-4xl">
-              Sold separately elsewhere — bundled here
+              Sold separately elsewhere - bundled here
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-saasy-muted">
               These ship as standalone products at other vendors. In

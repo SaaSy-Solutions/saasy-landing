@@ -53,7 +53,7 @@ export function FounderNote({
           </a>
           , a woman-owned business. It started as tooling we built for
           our own consulting clients and grew into the platform we now
-          run in the open. No ticket queue, no offshore handoff —
+          run in the open. No ticket queue, no offshore handoff -
           onboarding calls are with the people who wrote the code.
         </p>
       </div>
