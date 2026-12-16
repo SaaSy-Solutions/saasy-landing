@@ -21,7 +21,7 @@ const STEPS: LoopStep[] = [
     n: "01",
     verb: "Sell",
     title: "Score the deal. Know the next move.",
-    body: "Pipeline, deal score, and a next-best-action on the record — not a number with no next step.",
+    body: "Pipeline, deal score, and a next-best-action on the record - not a number with no next step.",
   },
   {
     n: "02",

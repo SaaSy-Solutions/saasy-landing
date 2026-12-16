@@ -50,7 +50,7 @@ export function Hero(): React.ReactElement {
             style={{ animationDelay: "180ms" }}
           >
             Win it, deliver it, invoice it, and see payment land
-            back on the record — one CRM, no handoff into a second
+            back on the record - one CRM, no handoff into a second
             tool. Built for contractors, unions, and agencies
             who&rsquo;d rather run the business than the busywork.
           </p>

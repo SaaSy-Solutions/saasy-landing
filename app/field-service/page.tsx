@@ -5,7 +5,7 @@ import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
 
 const DESCRIPTION =
-  "For field-service businesses — HVAC, plumbing, electrical, and " +
+  "For field-service businesses - HVAC, plumbing, electrical, and " +
   "the trades: quote to cash on one record, payroll in 41 " +
   "states + DC, license and insurance dates watched, and hiring built " +
   "into the same system.";
@@ -45,21 +45,21 @@ const JOBS: ServiceJob[] = [
     body:
       "The estimate conversation lives in the pipeline, the won " +
       "deal becomes the job, and the finished job becomes the " +
-      "invoice — sent with a Stripe payment link so the customer " +
+      "invoice - sent with a Stripe payment link so the customer " +
       "can pay from their phone before you leave the driveway.",
     detail: "Deal → job → invoice → paid, one record",
   },
   {
     title: "A briefing, not a dashboard to babysit",
     body:
-      "The morning brief reads the business for you — what came in, " +
-      "what slipped, what needs a call today — delivered by email " +
+      "The morning brief reads the business for you - what came in, " +
+      "what slipped, what needs a call today - delivered by email " +
       "or Slack. Nobody on the crew has to learn a new screen to " +
       "stay informed.",
     detail: "Daily briefing in email or Slack",
   },
   {
-    title: "Licenses, permits, insurance — before they lapse",
+    title: "Licenses, permits, insurance - before they lapse",
     body:
       "Contractor licenses, COIs, permits, and filings sit in a " +
       "tracker with reminders that arrive with enough lead time to " +
@@ -70,8 +70,8 @@ const JOBS: ServiceJob[] = [
   {
     title: "Payroll that doesn't fight you",
     body:
-      "Native payroll covers 41 states + DC on Growth — techs, " +
-      "office staff, overtime — without exporting to a separate " +
+      "Native payroll covers 41 states + DC on Growth - techs, " +
+      "office staff, overtime - without exporting to a separate " +
       "payroll vendor and re-importing the journal entries.",
     detail: "41 states + DC, on the Growth plan",
   },
@@ -88,19 +88,19 @@ const JOBS: ServiceJob[] = [
 const FAQ_ITEMS = [
   {
     q: "Is SaaSy a dispatch board or GPS tracker?",
-    a: "No — and we won't pretend to be one. SaaSy is the office side of the shop: the customer record, the job, the invoice, payroll, hiring, and compliance dates. If you need truck routing, keep your dispatch tool; SaaSy replaces the spreadsheet stack behind it.",
+    a: "No - and we won't pretend to be one. SaaSy is the office side of the shop: the customer record, the job, the invoice, payroll, hiring, and compliance dates. If you need truck routing, keep your dispatch tool; SaaSy replaces the spreadsheet stack behind it.",
   },
   {
     q: "My techs don't sit at computers. How does anyone use this?",
-    a: "The owner and office get the daily briefing and alerts by email or Slack — no dashboard babysitting. Time lands on the job, the invoice builds from it, and the customer pays by link from their own phone.",
+    a: "The owner and office get the daily briefing and alerts by email or Slack - no dashboard babysitting. Time lands on the job, the invoice builds from it, and the customer pays by link from their own phone.",
   },
   {
-    q: "We're small — three trucks. Is this overkill?",
+    q: "We're small - three trucks. Is this overkill?",
     a: "Starter is priced for exactly that size: $49/mo for one business and three seats. The point of the platform is that the office work scales without hiring an office person to run it.",
   },
   {
     q: "Does it do recurring service agreements?",
-    a: "Customer records, invoicing, and reminder-driven follow-ups are all there today. Deep maintenance-agreement scheduling is the kind of feature our beta customers shape — tell us what yours look like and it moves up the list.",
+    a: "Customer records, invoicing, and reminder-driven follow-ups are all there today. Deep maintenance-agreement scheduling is the kind of feature our beta customers shape - tell us what yours look like and it moves up the list.",
   },
 ];
 
@@ -137,7 +137,7 @@ export default function FieldServicePage(): React.ReactElement {
               leading-relaxed text-saasy-muted sm:text-xl"
           >
             The customer record, the job, the invoice, the payroll,
-            and the license renewals — one system for HVAC, plumbing,
+            and the license renewals - one system for HVAC, plumbing,
             electrical, and the trades. Built so the office side of
             the shop stops eating your evenings.
           </p>
@@ -246,7 +246,7 @@ export default function FieldServicePage(): React.ReactElement {
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               Starter runs $49/mo for one business and three seats.
               A typical service shop pays $320–500 a month stitching
-              together CRM, invoicing, payroll, and reminder tools —
+              together CRM, invoicing, payroll, and reminder tools -
               SaaSy replaces that stack at one flat price, and adding
               a tech never raises your software bill.
             </p>
@@ -292,7 +292,7 @@ export default function FieldServicePage(): React.ReactElement {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               SaaSy is in open beta. What&rsquo;s on this page is what
-              ships today — and what&rsquo;s missing (deep dispatch
+              ships today - and what&rsquo;s missing (deep dispatch
               boards, for one) we say plainly above. You&rsquo;ll
               onboard with the people who built it, and your feedback
               lands in the product in days.
