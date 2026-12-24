@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { socialMeta } from "../components/socialMeta";
 
 export const metadata: Metadata = {
+  ...socialMeta(
+    "Terms of Service | Hello SaaSy",
+    "Terms of Service for SaaSy, an intelligent business operating system by SaaSy Solutions LLC.",
+    "/terms",
+  ),
   title: "Terms of Service | Hello SaaSy",
   description:
     "Terms of Service for SaaSy, an intelligent business operating system by SaaSy Solutions LLC.",
@@ -38,7 +44,7 @@ export default function TermsOfServicePage() {
             Terms of Service
           </h1>
           <p className="mt-3  text-saasy-muted text-sm">
-            Last updated: August 28, 2026
+            Last updated: December 24, 2026
           </p>
         </header>
 
@@ -99,15 +105,18 @@ export default function TermsOfServicePage() {
             <p className="text-saasy-muted  leading-relaxed">
               SaaSy offers a 14-day free trial of the Service. No credit card
               is required to start a trial. During the trial period, you will
-              have access to the features included in your selected plan tier.
+              have access to the features of the Growth plan, whichever plan
+              you intend to buy. Paid add-ons are not included.
             </p>
             <p className="mt-3 text-saasy-muted  leading-relaxed">
-              At the end of the 14-day trial period, your account will convert
-              to a paid subscription on the plan you selected. If you do not
-              wish to continue, you must cancel before the trial period ends.
-              Trial accounts that are not converted to paid subscriptions will
-              be suspended, and data will be retained for 30 days before
-              deletion.
+              A trial does not turn into a paid subscription by itself, and
+              you do not need to cancel it. To keep using paid features,
+              choose a plan and check out in your account settings. If you
+              check out before the trial ends, your first charge is made when
+              the trial ends. If you do not choose a plan, paid features are
+              turned off when the trial ends. We keep your data for at least
+              30 days after that, so you can pick up where you left off. After
+              that, we may delete it. You can ask us to delete it sooner.
             </p>
           </section>
 
@@ -117,7 +126,8 @@ export default function TermsOfServicePage() {
               4. Subscription Plans &amp; Pricing
             </h2>
             <p className="text-saasy-muted  leading-relaxed mb-5">
-              SaaSy offers three subscription plans, billed monthly:
+              SaaSy offers three subscription plans, billed monthly or
+              annually:
             </p>
             {/*
               These limits are contractual, so they must match what the product
@@ -137,31 +147,31 @@ export default function TermsOfServicePage() {
             <div className="rounded-xl border border-saasy-border bg-saasy-card/50 divide-y divide-saasy-border">
               <div className="p-5">
                 <p className=" font-semibold text-white">
-                  Starter: $49/month
+                  Starter: $49/month, or $468/year ($39/month)
                 </p>
                 <p className="mt-1  text-sm text-saasy-muted">
                   1 business, compliance tracker, CRM (1,000 contacts), daily
-                  briefing, email alerts, all 10 bundled apps (union &amp; field
+                  briefing, email alerts, all 11 bundled apps (union &amp; field
                   service sold separately)
                 </p>
               </div>
               <div className="p-5">
                 <p className=" font-semibold text-white">
-                  Growth: $199/month
+                  Growth: $199/month, or $1,908/year ($159/month)
                 </p>
                 <p className="mt-1  text-sm text-saasy-muted">
                   Up to 5 businesses, CRM (10,000 contacts), AI guidance, Slack
-                  alerts, API access, all 10 bundled apps (union &amp; field
+                  alerts, API access, all 11 bundled apps (union &amp; field
                   service sold separately)
                 </p>
               </div>
               <div className="p-5">
                 <p className=" font-semibold text-white">
-                  Scale: $399/month
+                  Scale: $399/month, or $3,828/year ($319/month)
                 </p>
                 <p className="mt-1  text-sm text-saasy-muted">
                   Unlimited businesses, unlimited CRM contacts, advanced
-                  analytics, priority support, custom automations, all 10
+                  analytics, priority support, custom automations, all 11
                   bundled apps (union &amp; field service sold separately)
                 </p>
               </div>
@@ -179,9 +189,10 @@ export default function TermsOfServicePage() {
             </h2>
             <p className="text-saasy-muted  leading-relaxed">
               All payments are processed securely through Stripe. Subscriptions
-              are billed on a monthly cycle beginning on the date you
-              subscribe. You authorize us to charge your payment method on file
-              for all applicable fees.
+              are billed monthly or annually, as you choose at checkout.
+              Billing starts on the date you subscribe, or when your free
+              trial ends if you subscribe during the trial. You authorize us
+              to charge your payment method on file for all applicable fees.
             </p>
             <p className="mt-3 text-saasy-muted  leading-relaxed">
               If a payment fails, we will attempt to process it again over the
