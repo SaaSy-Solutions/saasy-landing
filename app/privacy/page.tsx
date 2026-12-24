@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -8,6 +9,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://hellosaasy.ai/privacy",
   },
+  ...socialMeta(
+    "Privacy Policy | Hello SaaSy",
+    "Privacy Policy for SaaSy, an intelligent business operating system by SaaSy Solutions LLC.",
+    "/privacy",
+  ),
 };
 
 export default function PrivacyPolicyPage() {

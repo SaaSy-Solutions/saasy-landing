@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { H, LegalDoc, P } from "../components/LegalDoc";
@@ -6,6 +7,11 @@ export const metadata: Metadata = {
   title: "Refund Policy | Hello SaaSy",
   description: "Cancellation and refund terms for SaaSy subscriptions.",
   alternates: { canonical: "https://hellosaasy.ai/refund-policy" },
+  ...socialMeta(
+    "Refund Policy | Hello SaaSy",
+    "Cancellation and refund terms for SaaSy subscriptions.",
+    "/refund-policy",
+  ),
 };
 
 export default function RefundPolicyPage() {

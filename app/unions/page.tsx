@@ -136,7 +136,8 @@ export default function UnionsPage(): React.ReactElement {
             Dues checkoff, CBA wage scales, Taft-Hartley fringe, and
             WH-347 forms, computed from the same payroll run. For the
             employers and contractors who remit, and the locals who
-            have to reconcile what arrives.
+            have to reconcile what arrives. Certified payroll is included
+            with every paid plan; the add-on covers dues and fringe.
           </p>
           <div
             className="mt-10 flex flex-col items-center

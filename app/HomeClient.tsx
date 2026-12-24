@@ -311,6 +311,7 @@ export function HomeClient(): React.ReactElement {
               name="Starter"
               price={prices.starter}
               billingLabel={billingLabel}
+              interval={pricingInterval}
               features={[
                 "1 business",
                 "3 team seats",
@@ -326,6 +327,7 @@ export function HomeClient(): React.ReactElement {
               price={prices.growth}
               popular
               billingLabel={billingLabel}
+              interval={pricingInterval}
               features={[
                 "Everything in Starter",
                 "Up to 5 businesses",
@@ -341,13 +343,13 @@ export function HomeClient(): React.ReactElement {
               name="Scale"
               price={prices.scale}
               billingLabel={billingLabel}
+              interval={pricingInterval}
               features={[
                 "Everything in Growth",
                 "Unlimited businesses",
                 "Advanced analytics",
                 "Priority support",
                 "Custom automations",
-                "Dedicated onboarding",
                 "5,000 AI credits / mo",
               ]}
             />

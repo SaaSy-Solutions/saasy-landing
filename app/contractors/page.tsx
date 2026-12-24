@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     url: "https://hellosaasy.ai/contractors",
     siteName: "Hello SaaSy",
     type: "website",
-    images: [ogImage("contractors")],
+    images: [ogImage("home")],
   },
   twitter: {
     card: "summary_large_image",
     title: "For Contractors — Hello SaaSy",
     description: DESCRIPTION,
-    images: [ogImage("contractors").url],
+    images: [ogImage("home").url],
   },
 };
 
@@ -79,15 +79,15 @@ const JOBS: ContractorJob[] = [
     body:
       "Prevailing-wage and public-works jobs get WH-347 forms " +
       "generated from the same payroll run, plus LCPtracker export. " +
-      "It's the union & labor add-on, and it has its own page.",
-    detail: "WH-347 + LCPtracker — see the unions page",
+      "It's included with every paid plan, at no extra charge.",
+    detail: "WH-347 + LCPtracker, included with every paid plan",
   },
 ];
 
 const FAQ_ITEMS = [
   {
     q: "We're not a union shop. Is this still for us?",
-    a: "Yes. Everything above works without the union add-on — pipeline, projects, invoicing, compliance dates, and payroll in 41 states + DC. The union add-on is only for employers who remit dues or file certified payroll.",
+    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, compliance dates, and payroll in 41 states + DC. Certified payroll is included with every paid plan; the union add-on is for employers who remit union dues and fringe.",
   },
   {
     q: "Does SaaSy do estimating or takeoffs?",

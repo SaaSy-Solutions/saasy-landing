@@ -34,6 +34,7 @@ const STATIC_ROUTES: {
   { path: "/integrations", changeFrequency: "monthly", priority: 0.6 },
   { path: "/download", changeFrequency: "monthly", priority: 0.6 },
   { path: "/blog", changeFrequency: "weekly", priority: 0.6 },
+  { path: "/resources", changeFrequency: "monthly", priority: 0.5 },
   { path: "/changelog", changeFrequency: "weekly", priority: 0.5 },
   { path: "/contact", changeFrequency: "monthly", priority: 0.5 },
   { path: "/terms", changeFrequency: "monthly", priority: 0.3 },

@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
@@ -12,6 +13,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://hellosaasy.ai/changelog",
   },
+  ...socialMeta(
+    "Changelog | Hello SaaSy",
+    "See what\u2019s new in SaaSy: features, improvements, and fixes.",
+    "/changelog",
+  ),
 };
 
 interface ChangelogEntry {

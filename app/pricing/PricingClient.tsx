@@ -59,6 +59,7 @@ export function PricingPageClient(): React.ReactElement {
               name="Starter"
               price={prices.starter}
               billingLabel={billingLabel}
+              interval={interval}
               features={[
                 "1 business",
                 "3 team seats",
@@ -74,6 +75,7 @@ export function PricingPageClient(): React.ReactElement {
               price={prices.growth}
               popular
               billingLabel={billingLabel}
+              interval={interval}
               features={[
                 "Everything in Starter",
                 "Up to 5 businesses",
@@ -89,6 +91,7 @@ export function PricingPageClient(): React.ReactElement {
               name="Scale"
               price={prices.scale}
               billingLabel={billingLabel}
+              interval={interval}
               features={[
                 "Everything in Growth",
                 "Unlimited businesses",
@@ -96,7 +99,6 @@ export function PricingPageClient(): React.ReactElement {
                 "Advanced analytics",
                 "Priority support",
                 "Custom automations",
-                "Dedicated onboarding",
                 "5,000 AI credits / mo",
               ]}
             />
@@ -234,7 +236,7 @@ export function PricingPageClient(): React.ReactElement {
                   "Union dues checkoff (flat, % of wages, or cents-per-hour) with signed-authorization tracking",
                   "CBA wage scales, apprentice progression, and retroactive pay",
                   "Taft-Hartley fringe / trust-fund contributions (H&W, pension, apprenticeship), remitted per fund",
-                  "WH-347 certified payroll + LCPtracker export for federal-aid public works",
+                  "WH-347 certified payroll + LCPtracker export for federal-aid public works (also included with every paid plan)",
                   "NACHA ACH payment files to remit dues and fund contributions from your own bank",
                 ].map((item) => (
                   <li
@@ -470,8 +472,8 @@ export function PricingPageClient(): React.ReactElement {
                 US-based support
               </h3>
               <p className="text-sm">
-                Email support on all plans. Priority Slack and phone
-                support on Scale.
+                Email support on all plans. Priority support on
+                Scale.
               </p>
             </div>
           </div>

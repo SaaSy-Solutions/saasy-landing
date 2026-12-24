@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { H, LegalDoc, P } from "../components/LegalDoc";
@@ -6,6 +7,11 @@ export const metadata: Metadata = {
   title: "Cookie Policy | Hello SaaSy",
   description: "How SaaSy uses cookies on hellosaasy.ai and app.hellosaasy.ai.",
   alternates: { canonical: "https://hellosaasy.ai/cookies" },
+  ...socialMeta(
+    "Cookie Policy | Hello SaaSy",
+    "How SaaSy uses cookies on hellosaasy.ai and app.hellosaasy.ai.",
+    "/cookies",
+  ),
 };
 
 export default function CookiesPage() {

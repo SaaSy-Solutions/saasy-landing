@@ -7,6 +7,7 @@ interface PricingCardProps {
   popular?: boolean;
   features: string[];
   billingLabel?: string;
+  interval: BillingInterval;
 }
 
 export function PricingCard({
@@ -15,6 +16,7 @@ export function PricingCard({
   popular,
   features,
   billingLabel,
+  interval,
 }: PricingCardProps): React.ReactElement {
   return (
     <div
@@ -61,7 +63,7 @@ export function PricingCard({
       </ul>
 
       <Link
-        href={`https://app.hellosaasy.ai/signup?plan=${name.toLowerCase()}`}
+        href={`https://app.hellosaasy.ai/signup?plan=${name.toLowerCase()}&billing=${interval}`}
         data-cta="pricing"
         className={`block rounded-full py-3.5 text-center text-sm
           font-semibold transition-all duration-200

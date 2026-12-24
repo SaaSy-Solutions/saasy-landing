@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SmsConsentForm } from "../components/SmsConsentForm";
@@ -9,6 +10,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://hellosaasy.ai/sms-consent",
   },
+  ...socialMeta(
+    "SMS Consent | Hello SaaSy",
+    "Opt in to receive SMS messages from SaaSy. Review what messages we send, how often, and how to opt out at any time.",
+    "/sms-consent",
+  ),
 };
 
 export default function SmsConsentPage() {

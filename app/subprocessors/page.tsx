@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { H, LegalDoc, P } from "../components/LegalDoc";
@@ -7,6 +8,11 @@ export const metadata: Metadata = {
   description:
     "Third parties that process customer data for SaaSy Solutions LLC.",
   alternates: { canonical: "https://hellosaasy.ai/subprocessors" },
+  ...socialMeta(
+    "Subprocessors | Hello SaaSy",
+    "Third parties that process customer data for SaaSy Solutions LLC.",
+    "/subprocessors",
+  ),
 };
 
 const ROWS: { name: string; purpose: string; data: string; country: string }[] =

@@ -6,6 +6,25 @@ import { MarketingFooter } from "../../components/MarketingFooter";
 import { POSTS } from "../content";
 import { ogImageForPost } from "../../components/ogAssets";
 
+/** Turns bare URLs in post text into links that can wrap on narrow screens. */
+function linkUrls(text: string) {
+  return text.split(/(https?:\/\/[^\s)]+)/).map((part, i) =>
+    i % 2 === 1 ? (
+      <a
+        key={i}
+        href={part}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="break-all text-saasy-pink-soft underline"
+      >
+        {part}
+      </a>
+    ) : (
+      part
+    ),
+  );
+}
+
 export function generateStaticParams(): {
   slug: string;
 }[] {
@@ -124,7 +143,7 @@ export default async function BlogPostPage({
                   {section.body
                     .split("\n\n")
                     .map((paragraph, j) => (
-                      <p key={j}>{paragraph}</p>
+                      <p key={j}>{linkUrls(paragraph)}</p>
                     ))}
                 </div>
               </section>

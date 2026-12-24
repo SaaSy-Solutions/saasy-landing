@@ -10,7 +10,15 @@ export function ogImage(name: string, alt = "SaaSy, the AI-powered back office f
   return { url: `${OG_BASE}/${name}.png`, width: 1200, height: 630, alt };
 }
 
+/** Posts whose card is not on the asset domain, or shows an old title.
+ * Remove a slug once its `blog-<slug>.png` is uploaded and current. */
+const POSTS_WITHOUT_CARD = new Set([
+  "onboarding-checklist-for-smb-saas",
+  "unreported-injuries-liability-with-a-date",
+  "reconcile-the-records-before-the-letter",
+]);
+
 /** Per-blog-post card (video/src/OgCard.tsx renders `blog-<slug>.png`). */
 export function ogImageForPost(slug: string, alt: string) {
-  return ogImage(`blog-${slug}`, alt);
+  return ogImage(POSTS_WITHOUT_CARD.has(slug) ? "home" : `blog-${slug}`, alt);
 }
