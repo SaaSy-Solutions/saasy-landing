@@ -118,7 +118,7 @@ Set up their account configuration before the first call. If you have an onboard
 
 Define your product's specific activation criteria. For us, that means a customer has connected at least one data source, has their first health scores generated, and has viewed their dashboard with real data. For your product it might be different, but you need to define it concretely and measure it.
 
-Day 1-2: Guide them through core setup with an interactive checklist inside the product. Not a PDF, not a video library. An in-app checklist that tracks progress. We show a progress bar in the top nav that says "Setup: 3 of 5 steps complete." People want to finish what they started.
+Day 1-2: Guide them through core setup with an interactive checklist inside the product. Not a PDF, not a video library. An in-app checklist that tracks progress. A progress bar that says "Setup: 3 of 5 steps complete" works well. People want to finish what they started.
 
 Day 3-4: Trigger the first insight or deliverable. If your product generates reports, make sure their first report is ready by Day 3. If it sends alerts, configure a low-threshold alert that will fire quickly so they see the system working. The customer needs proof that the product is doing something for them.
 
@@ -132,21 +132,21 @@ Track activation rate obsessively. If a customer hasn't completed core setup by 
 
 Week 2: Introduce integrations and connected workflows. Now that they understand the core product, show them how it connects to tools they already use. "You've been checking health scores in the dashboard. Did you know you can get a daily summary in Slack?" Each integration increases switching costs.
 
-Week 2-3: Drive team adoption. In SMB SaaS, a single-user account is fragile. If that person leaves the company, you lose the account. Push for team invites early. We track "seats activated" as a percentage of "seats purchased" and flag any account below 50% by Week 3.
+Week 2-3: Drive team adoption. In SMB SaaS, a single-user account is fragile. If that person leaves the company, you lose the account. Push for team invites early. Track "seats activated" as a percentage of "seats purchased" and flag any account below 50% by Week 3.
 
-Week 3-4: Introduce advanced features gradually. Don't dump everything at once. We send a "Week 3 Tips" email that introduces exactly two advanced features, with a 2-minute video for each.
+Week 3-4: Introduce advanced features gradually. Don't dump everything at once. A "Week 3 Tips" email that introduces exactly two advanced features, with a 2-minute video for each, works well.
 
 Week 4: Conduct a formal 30-day review. This can be async (a personalized email with usage stats and recommendations) or a live call for higher-value accounts. Share concrete metrics: "In your first 30 days, you've identified 12 at-risk accounts and successfully retained 8 of them." This reinforces the value they've received.`,
       },
       {
         heading: "Measuring What Matters",
-        body: `You can't improve onboarding without measuring it rigorously. Here are the metrics we track:
+        body: `You can't improve onboarding without measuring it rigorously. Here are the metrics worth tracking:
 
 Time to First Value (TTFV): The number of hours or days from signup to the customer's first meaningful outcome. For SMB self-serve, aim for under 24 hours. Pre-populating dashboards with sample data is one of the fastest ways to cut TTFV, often dramatically.
 
 Activation Rate: The percentage of new signups who complete your defined activation criteria within 14 days. Industry average for SMB SaaS is around 35-45%. A well-run onboarding program should aim for 65%+.
 
-Feature Adoption Breadth: Of your top 10 features, how many does the average new customer use within 30 days? Low breadth means they're getting narrow value and are vulnerable to a competitor that nails that one use case. We aim for 6 of 10 features adopted by Day 30.
+Feature Adoption Breadth: Of your top 10 features, how many does the average new customer use within 30 days? Low breadth means they're getting narrow value and are vulnerable to a competitor that nails that one use case. Aim for 6 of 10 features adopted by Day 30.
 
 Day 7 and Day 30 Retention: If Day 7 retention drops below 80%, something in your first-week experience is broken.
 
@@ -164,7 +164,7 @@ Ignoring distress signals. If a customer's usage drops to zero on Day 4 after be
 
 Treating onboarding as a one-time project. Onboarding isn't over when the customer finishes your checklist. It should evolve into ongoing adoption support, with new feature education and periodic health checks.
 
-SaaSy's guided onboarding module was built to solve these problems. It creates personalized sequences based on customer segment, tracks activation milestones in real time, and automatically triggers interventions when customers fall behind. The system adapts: if a customer is progressing faster than expected, it accelerates the sequence. If they're stuck, it alerts your CS team with context about exactly where they stalled.
+SaaSy does not include a guided customer onboarding module, and it does not track what your customers do inside your product. You can keep each new customer in the CRM, send onboarding emails with Outreach email sequences, and watch their health score, which is based on invoice payment status, client-portal logins, and CRM activity.
 
 The best onboarding doesn't feel like onboarding. It feels like your product naturally guiding the customer to success.`,
       },
@@ -231,13 +231,9 @@ This isn't a philosophical preference. Across the teams we've seen, accounts man
         heading: "How SaaSy Approaches AI",
         body: `We built SaaSy with this balance in mind.
 
-SaaSy's churn prediction model runs daily across all your accounts. It ingests product usage, support data, billing events, and CRM activity, and produces a churn probability score for each account along with the top contributing factors. When the probability crosses your configured threshold, it creates an alert with full context, not just "this account is at risk," but "here's why, here's what changed, and here's what worked for similar accounts."
+SaaSy scores your accounts on invoice payment status (paid, late, or failed), client-portal logins, and CRM activity, and shows what is behind each score. Support tickets, call notes, email threads, and in-product usage are not part of the score yet.
 
-Our health scoring engine uses NLP to process support tickets, call notes, and email threads, extracting sentiment and topics that feed into the overall health score. So your health scores reflect qualitative signals, not just quantitative usage data.
-
-SaaSy generates personalized action plans for at-risk accounts based on what has historically worked for accounts with similar risk profiles. These are recommendations to your CS team, not automated actions. Your CSM reviews the suggested playbook, adapts it based on their relationship knowledge, and executes it personally.
-
-What SaaSy doesn't do: auto-send emails on behalf of your CSMs. Replace human judgment in account strategy. Pretend a model's output is always correct. We show confidence levels and contributing factors so your team can calibrate their response.
+When an account slips toward churn, you get an email or Slack alert. What to do about it stays your team's call.
 
 The goal is to make your CS team feel like they have superpowers, not to make them feel replaceable.`,
       },
@@ -553,9 +549,9 @@ Real-time dashboards. You don't need to know your MRR in real time. Weekly is fi
       },
       {
         heading: "How SaaSy Helps",
-        body: `SaaSy surfaces these metrics in your dashboard automatically. It computes NRR from your Stripe data, tracks DAU patterns from your product usage, and shows you cash runway based on your connected accounts. No manual spreadsheets, no data team required.
+        body: `SaaSy does not calculate all five of these for you. Its dashboard does not show NRR, daily active users in your product, or a cash runway figure for your business.
 
-The dashboard shows you the numbers that actually matter, and flags the accounts or trends that need attention before they become problems.
+It does show MRR at risk next to customer health scores, and it produces a cash flow statement from the entries posted to your books. Those are useful inputs while you work out the rest.
 
 Focus on what matters. Start your free 14-day trial of SaaSy.`,
       },

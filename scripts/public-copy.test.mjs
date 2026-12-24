@@ -40,3 +40,31 @@ test("pages without their own social card use one that exists", () => {
 test("the sitemap lists /resources", () => {
   assert.match(read("app/sitemap.ts"), /"\/resources"/);
 });
+
+const postText = (slug) => {
+  const posts = read("app/blog/content.ts");
+  const start = posts.indexOf(`slug: "${slug}"`);
+  const next = posts.indexOf('slug: "', start + 7);
+  return posts.slice(start, next === -1 ? posts.length : next);
+};
+
+test("the automation post claims no churn model or text analysis", () => {
+  const post = postText("ai-powered-customer-success");
+  assert.doesNotMatch(post, /churn prediction model runs daily|uses NLP to process|generates personalized action plans|similar accounts\."|auto-send emails on behalf/);
+  assert.match(post, /not part of the score yet/);
+});
+
+test("the metrics post does not promise NRR, DAU or runway", () => {
+  const post = postText("metrics-bootstrapped-founders");
+  assert.doesNotMatch(post, /surfaces these metrics|computes NRR|tracks DAU patterns|shows you cash runway/);
+});
+
+test("the onboarding post does not advertise an onboarding module", () => {
+  const post = postText("onboarding-checklist-for-smb-saas");
+  assert.doesNotMatch(post, /guided onboarding module was built|We show a progress bar|We send a "Week 3 Tips"/);
+  assert.match(post, /does not include a guided customer onboarding module/);
+});
+
+test("the unions page says certified payroll is in every paid plan", () => {
+  assert.match(read("app/unions/page.tsx"), /Certified payroll is included\s+with every paid plan/);
+});
