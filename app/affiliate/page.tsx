@@ -21,13 +21,13 @@ export const metadata: Metadata = {
     url: "https://hellosaasy.ai/affiliate",
     siteName: "Hello SaaSy",
     type: "website",
-    images: [ogImage("affiliate")],
+    images: [ogImage("home")],
   },
   twitter: {
     card: "summary_large_image",
     title: "Partner Program — Hello SaaSy",
     description: DESCRIPTION,
-    images: [ogImage("affiliate").url],
+    images: [ogImage("home").url],
   },
 };
 

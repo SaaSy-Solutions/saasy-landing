@@ -32,23 +32,23 @@ The math is what makes it compelling. For a SMB SaaS portfolio carrying a 4.2% m
       },
       {
         heading: "The Five Signals That Actually Matter",
-        body: `We tested over 20 inputs before landing on the five signal categories that consistently predict churn:
+        body: `Five signal categories are worth considering when you build a churn model:
 
-Product usage depth is the strongest predictor. Not just logins. You need to track whether customers are actually using your core features. We measure daily active users as a percentage of licensed seats, feature breadth (how many of the top 10 features they use weekly), and workflow completion rates. An account where only 2 of 15 seats are active is waving a red flag, even if those 2 users log in daily.
+Product usage depth is the strongest predictor. Not just logins. You need to track whether customers are actually using your core features. Measure daily active users as a percentage of licensed seats, feature breadth (how many of the top 10 features they use weekly), and workflow completion rates. An account where only 2 of 15 seats are active is waving a red flag, even if those 2 users log in daily.
 
-Support ticket sentiment carries more weight than volume. A customer who files frequent tickets but keeps it neutral ("How do I...") is actually healthier than one who rarely files but sounds frustrated ("This still doesn't work"). We run basic sentiment classification on every ticket and weight negative-sentiment tickets 3x in the score.
+Support ticket sentiment carries more weight than volume. A customer who files frequent tickets but keeps it neutral ("How do I...") is actually healthier than one who rarely files but sounds frustrated ("This still doesn't work"). If you build your own model, classify ticket sentiment and weight negative tickets more heavily.
 
 NPS and survey responses give you direct signal, but the absence of a response is itself a signal. Customers who stop responding to surveys tend to churn at materially higher rates than those who respond, even the detractors. At least a detractor is still engaged enough to tell you they're unhappy.
 
 Payment patterns reveal risk early. Failed payments, downgrades, seat removals, delayed renewals: all contribute. Early seat removals, even a single seat in the first 90 days, are one of the strongest leading indicators of churn.
 
-Engagement with your team matters. Customers who attend QBRs, respond to CSM emails, and join webinars churn at half the rate of those who go dark. We track response time to CSM outreach as a proxy for relationship health.`,
+Engagement with your team matters. Customers who attend QBRs, respond to CSM emails, and join webinars churn at half the rate of those who go dark. Response time to CSM outreach is a useful proxy for relationship health.`,
       },
       {
         heading: "Building the Model",
         body: `You don't need a PhD in data science. Start with a simple weighted model on a 0-100 scale.
 
-We allocate weights roughly like this: product usage gets 35% of the total score, support sentiment gets 20%, NPS/survey data gets 15%, payment health gets 15%, and engagement gets 15%. Within each category, define 3-4 specific metrics and normalize them to a 0-100 range.
+One reasonable starting point: product usage gets 35% of the total score, support sentiment gets 20%, NPS/survey data gets 15%, payment health gets 15%, and engagement gets 15%. Within each category, define 3-4 specific metrics and normalize them to a 0-100 range.
 
 For thresholds, use three tiers. Accounts scoring 70-100 are healthy: standard touchpoints and expansion plays. Accounts at 40-69 are at risk: they trigger a proactive outreach sequence from the CSM within 48 hours. Accounts below 40 are critical: they get an immediate executive-sponsored save attempt.
 
@@ -70,22 +70,22 @@ Without health scoring, you find out when the cancellation notice arrives, proba
 
 The hardest part isn't building the model; it's operationalizing it. Making sure scores updated daily, alerts fired reliably, and CSMs actually acted on the data. That's the problem SaaSy was built to solve.
 
-SaaSy continuously computes health scores across all your accounts by pulling data from your product analytics, support desk, billing system, and CRM. When an account's score drops below your configured threshold, it triggers the right playbook: alerting the assigned CSM, drafting a personalized outreach email, and scheduling a check-in. No spreadsheets, no manual score calculations, no accounts falling through the cracks.
+The model above is a general approach, and SaaSy's score today uses a narrower set of signals: invoice payment status (paid, late, or failed), client-portal logins, and CRM activity. Support tickets, survey responses, and in-product usage are not part of the score yet. When an account slips toward churn, you get an email or Slack alert so you can reach out.
 
 If you're still tracking customer health in spreadsheets (or worse, not tracking it at all), you're leaving revenue on the table every single month.`,
       },
     ],
     cta: "Start your free 14-day trial and see your " +
-      "business health scores within minutes.",
+      "customer health scores.",
   },
   {
     slug: "onboarding-checklist-for-smb-saas",
     title:
-      "The Essential Business Launch Checklist Every " +
-      "First-Time Founder Needs",
+      "The SaaS Customer Onboarding Checklist: " +
+      "The First 30 Days",
     excerpt:
-      "A step-by-step guide to compliance, formation, and " +
-      "operational setup that every new founder needs to get right.",
+      "A step-by-step guide to onboarding new SaaS customers, " +
+      "from signup to the 30-day review.",
     date: "2026-03-08",
     readTime: "7 min read",
     author: "Ray Clanan",
@@ -169,9 +169,7 @@ SaaSy's guided onboarding module was built to solve these problems. It creates p
 The best onboarding doesn't feel like onboarding. It feels like your product naturally guiding the customer to success.`,
       },
     ],
-    cta: "See how SaaSy guides founders through every step " +
-      "of launching a business. Start your free " +
-      "14-day trial.",
+    cta: "Start your free 14-day trial of SaaSy.",
   },
   {
     slug: "ai-powered-customer-success",

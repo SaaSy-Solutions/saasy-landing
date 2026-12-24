@@ -22,7 +22,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What's included at each price?",
     answer:
-      `Starter is $${starter}/month: 1 business, 3 team seats, the compliance tracker, CRM for up to 1,000 contacts, the daily briefing, email alerts, and 500 AI credits a month. Growth is $${growth}/month: up to 5 businesses, 10 seats, 10,000 contacts, native payroll in 41 states + DC, Ask SaaSy AI guidance with 2,000 credits, Slack alerts, and API access. Scale is $${scale}/month: unlimited businesses, advanced analytics, priority support, custom automations, dedicated onboarding, and 5,000 credits. Annual billing saves about 20%.`,
+      `Starter is $${starter}/month: 1 business, 3 team seats, the compliance tracker, CRM for up to 1,000 contacts, the daily briefing, email alerts, and 500 AI credits a month. Growth is $${growth}/month: up to 5 businesses, 10 seats, 10,000 contacts, native payroll in 41 states + DC, Ask SaaSy AI guidance with 2,000 credits, Slack alerts, and API access. Scale is $${scale}/month: unlimited businesses, advanced analytics, priority support, custom automations, and 5,000 credits. Annual billing saves about 20%.`,
   },
   {
     question: "Is Hello SaaSy live, or still in beta?",

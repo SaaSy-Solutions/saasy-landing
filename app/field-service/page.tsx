@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     url: "https://hellosaasy.ai/field-service",
     siteName: "Hello SaaSy",
     type: "website",
-    images: [ogImage("field-service")],
+    images: [ogImage("home")],
   },
   twitter: {
     card: "summary_large_image",
     title: "For Field Service — Hello SaaSy",
     description: DESCRIPTION,
-    images: [ogImage("field-service").url],
+    images: [ogImage("home").url],
   },
 };
 

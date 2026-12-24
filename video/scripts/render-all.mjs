@@ -48,7 +48,7 @@ const ogPages = [
 // ── Blog posts (mirror src/data/posts.ts) ──────────────────────────────────
 const posts = [
   { slug: "reduce-churn-with-health-scoring", title: "How Intelligent Health Scoring Helps Founders Protect Revenue", readTime: "5 min read" },
-  { slug: "onboarding-checklist-for-smb-saas", title: "The Essential Business Launch Checklist Every First-Time Founder Needs", readTime: "7 min read" },
+  { slug: "onboarding-checklist-for-smb-saas", title: "The SaaS Customer Onboarding Checklist: The First 30 Days", readTime: "7 min read" },
   { slug: "ai-powered-customer-success", title: "How Automation Is Replacing the Back Office for Solo Founders", readTime: "6 min read" },
   { slug: "compliance-landmines-new-businesses", title: "The Hidden Compliance Landmines That Kill New Businesses", readTime: "6 min read" },
   { slug: "running-multiple-businesses", title: "Running Multiple Businesses Without Losing Your Mind", readTime: "6 min read" },

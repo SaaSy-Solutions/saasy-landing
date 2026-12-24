@@ -215,8 +215,7 @@ export default function FeaturesPage(): React.ReactElement {
                text-lg
               leading-relaxed text-saasy-muted sm:text-xl"
           >
-            Real screenshots from a working SaaSy account. No mockups,
-            no &ldquo;coming soon&rdquo; placeholders.
+            Real screenshots from a working SaaSy account. No mockups.
           </p>
         </div>
       </header>
