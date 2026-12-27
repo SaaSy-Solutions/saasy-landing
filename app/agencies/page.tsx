@@ -60,8 +60,8 @@ const JOBS: AgencyJob[] = [
     title: "Time that becomes the invoice",
     body:
       "Billable time is logged on the delivery project, and the " +
-      "invoice builds from it — sent with a Stripe payment link. " +
-      "When it clears, the payment writes back to the record.",
+      "invoice builds from it, with your payment instructions on it. " +
+      "Record the payment and the invoice shows Paid.",
     detail: "No end-of-month time reconstruction",
   },
   {
@@ -99,7 +99,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "We bill retainers, not time. Does invoicing handle that?",
-    a: "Invoices are native records you can build from a deal, a project, or directly — retainer amounts don't need time attached. Stripe payment links go out on the invoice either way.",
+    a: "Invoices are native records you can build from a deal, a project, or directly. Retainer amounts don't need time attached, and your payment instructions go out on the invoice either way.",
   },
 ];
 

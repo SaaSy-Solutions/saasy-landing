@@ -50,8 +50,8 @@ const STACK: StackGroup[] = [
       {
         name: "Stripe",
         why:
-          "Payment links go out on every SaaSy invoice, and revenue " +
-          "data flows back onto the customer record automatically.",
+          "Revenue and payment status from your Stripe account flow " +
+          "onto the customer record automatically.",
       },
       {
         name: "QuickBooks Online",

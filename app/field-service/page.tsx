@@ -45,8 +45,8 @@ const JOBS: ServiceJob[] = [
     body:
       "The estimate conversation lives in the pipeline, the won " +
       "deal becomes the job, and the finished job becomes the " +
-      "invoice — sent with a Stripe payment link so the customer " +
-      "can pay from their phone before you leave the driveway.",
+      "invoice, with your payment instructions, ready to send " +
+      "before you leave the driveway.",
     detail: "Deal → job → invoice → paid, one record",
   },
   {
@@ -92,7 +92,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "My techs don't sit at computers. How does anyone use this?",
-    a: "The owner and office get the daily briefing and alerts by email or Slack — no dashboard babysitting. Time lands on the job, the invoice builds from it, and the customer pays by link from their own phone.",
+    a: "The owner and office get the daily briefing and alerts by email or Slack — no dashboard babysitting. Time lands on the job, and the invoice builds from it.",
   },
   {
     q: "We're small — three trucks. Is this overkill?",

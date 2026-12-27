@@ -6,7 +6,7 @@ import { MarketingFooter } from "../components/MarketingFooter";
 
 const DESCRIPTION =
   "For contractors and construction GCs: win the bid, run the job, " +
-  "invoice from the work, and get paid by link — with license, " +
+  "invoice from the work, and track what is paid, with license, " +
   "permit, and insurance deadlines watched for you. Certified " +
   "payroll when the job calls for it.";
 
@@ -58,13 +58,12 @@ const JOBS: ContractorJob[] = [
     detail: "No re-keying the proposal into a job sheet",
   },
   {
-    title: "Invoice from the work, paid by link",
+    title: "Invoice from the work",
     body:
       "Turn the deal or the finished phase into a native invoice and " +
-      "send a Stripe payment link. When it clears, the payment writes " +
-      "back onto the record — the job shows Paid without a " +
-      "spreadsheet reconciliation.",
-    detail: "Payment writes back to the deal and the project",
+      "send it with your payment instructions. Record the payment " +
+      "and the job shows Paid, with no separate spreadsheet.",
+    detail: "Paid status on the deal and the project",
   },
   {
     title: "License and insurance dates, watched",
@@ -136,8 +135,8 @@ export default function ContractorsPage(): React.ReactElement {
               leading-relaxed text-saasy-muted sm:text-xl"
           >
             One record from proposal to payment: the deal becomes the
-            job, the job becomes the invoice, and Stripe pays it back
-            onto the record. With the license, permit, and insurance
+            job, the job becomes the invoice, and the paid status stays
+            on the record. With the license, permit, and insurance
             deadlines watched in the background.
           </p>
           <div

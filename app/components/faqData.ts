@@ -38,7 +38,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Does the CRM talk to delivery and billing?",
     answer:
-      "Yes. A won deal can spin up a delivery project in one click. The deal or project converts to a native invoice with a Stripe payment link. When they pay, Paid writes back onto the CRM record. That loop ships today. It is not a roadmap slide.",
+      "Yes. A won deal can spin up a delivery project in one click. The deal or project converts to a native invoice with your payment instructions. Record the payment and Paid shows on the CRM record. That loop ships today. It is not a roadmap slide.",
   },
   {
     question: "How does SaaSy handle compliance tracking?",

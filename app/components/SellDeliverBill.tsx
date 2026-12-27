@@ -2,7 +2,7 @@
  * Sell → deliver → bill → keep them. The homepage differentiator
  * (saasy-landing#8). Every step is a capability that ships today:
  * scored deals + next-best-action, one-click deal→project, native
- * invoice + Stripe payment link, paid status back on the CRM record.
+ * invoice, paid status back on the CRM record.
  * Health-score claims elsewhere must stay limited to the inputs the
  * scorer reads today (saas-platform#8574, closing #8311): invoice
  * paid/overdue/failed, client-portal logins, CRM activity. Support
@@ -33,13 +33,13 @@ const STEPS: LoopStep[] = [
     n: "03",
     verb: "Bill",
     title: "Invoice from the work, not a second tool.",
-    body: "Convert the deal or the project to a native invoice and send a Stripe payment link. No export to get paid.",
+    body: "Convert the deal or the project to a native invoice and send it with your payment instructions. No export needed.",
   },
   {
     n: "04",
     verb: "Keep them",
     title: "Paid writes back onto the record.",
-    body: "When they pay, the deal and project show Paid. Next-best-action stays on the record so you know what to do next.",
+    body: "Record the payment, and the deal and project show Paid. Next-best-action stays on the record so you know what to do next.",
   },
 ];
 
