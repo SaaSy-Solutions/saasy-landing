@@ -5,10 +5,9 @@ import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
 
 const DESCRIPTION =
-  "For field-service businesses — HVAC, plumbing, electrical, and " +
-  "the trades: quote to cash on one record, payroll in 41 " +
-  "states + DC on Scale, license and insurance dates watched, and hiring built " +
-  "into the same system.";
+  "For HVAC, plumbing, electrical, and other trades: quote to cash on " +
+  "one record, license and insurance dates watched, and hiring in " +
+  "the same system.";
 
 export const metadata: Metadata = {
   title: "For Field Service — Hello SaaSy",
@@ -68,12 +67,11 @@ const JOBS: ServiceJob[] = [
     detail: "Compliance tracker with lead-time reminders",
   },
   {
-    title: "Payroll that doesn't fight you",
+    title: "Payroll records with your team",
     body:
-      "Native payroll on the Scale plan covers 41 states + DC, for techs, " +
-      "office staff, and overtime, without exporting to a separate " +
-      "payroll vendor and re-importing the journal entries.",
-    detail: "41 states + DC, on the Scale plan",
+      "Employee pay rates, W-4 details, and direct deposit accounts " +
+      "are kept on every plan. Payroll runs are coming to Scale.",
+    detail: "Employee payroll records on every plan",
   },
   {
     title: "Hire the next tech without a second tool",
@@ -88,7 +86,7 @@ const JOBS: ServiceJob[] = [
 const FAQ_ITEMS = [
   {
     q: "Is SaaSy a dispatch board or GPS tracker?",
-    a: "No — and we won't pretend to be one. SaaSy is the office side of the shop: the customer record, the job, the invoice, payroll, hiring, and compliance dates. If you need truck routing, keep your dispatch tool; SaaSy replaces the spreadsheet stack behind it.",
+    a: "No, and we won't pretend to be one. SaaSy is the office side of the shop: the customer record, the job, the invoice, payroll records, hiring, and compliance dates. If you need truck routing, keep your dispatch tool; SaaSy replaces the spreadsheet stack behind it.",
   },
   {
     q: "My techs don't sit at computers. How does anyone use this?",
@@ -136,8 +134,9 @@ export default function FieldServicePage(): React.ReactElement {
             className="mx-auto mt-6 max-w-2xl text-lg
               leading-relaxed text-saasy-muted sm:text-xl"
           >
-            The customer record, the job, the invoice, the payroll,
-            and the license renewals — one system for HVAC, plumbing,
+            The customer record, the job, the invoice, the payroll
+            records, and the license renewals: one system for HVAC,
+            plumbing,
             electrical, and the trades. Built so the office side of
             the shop stops eating your evenings.
           </p>
@@ -246,7 +245,7 @@ export default function FieldServicePage(): React.ReactElement {
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               Starter runs $49/mo for one business and three seats.
               A typical service shop pays $320–500 a month stitching
-              together CRM, invoicing, payroll, and reminder tools —
+              together CRM, invoicing and reminder tools.
               SaaSy replaces that stack at one flat price, and adding
               a tech never raises your software bill.
             </p>

@@ -398,8 +398,8 @@ export default function FeaturesPage(): React.ReactElement {
 
                   text-lg leading-relaxed text-saasy-muted"
               >
-                Connect Stripe, QuickBooks Online, Slack, Gmail or
-                Microsoft 365 email, and payroll providers today. Bank linking through Plaid
+                Connect Stripe, QuickBooks Online, Slack, and Gmail or
+                Microsoft 365 email today. Bank linking through Plaid
                 is available now, and HubSpot, Salesforce, and Jira are on
                 the roadmap.
                 OAuth in about a minute, no CSV uploads.

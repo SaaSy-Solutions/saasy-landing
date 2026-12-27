@@ -6,7 +6,7 @@ import { PLAN_PRICES } from "./Pricing";
  * directly under the hero so a skimming owner and an AI summary both get
  * what Hello SaaSy is, who it is for, and what it costs in one read.
  * Prices come from PLAN_PRICES; tier claims must match the Pricing cards
- * (payroll and Ask SaaSy AI are Growth and up, not Starter).
+ * (Ask SaaSy AI is Growth and up; payroll runs are not available yet).
  */
 export function AnswerBlock(): React.ReactElement {
   const { starter, growth } = PLAN_PRICES.monthly;
@@ -30,7 +30,7 @@ export function AnswerBlock(): React.ReactElement {
             service firms. A won deal moves through delivery, invoicing,
             and payment on one record. Starter is ${starter}/month with
             CRM and compliance tracking; the Ask SaaSy AI assistant is on
-            Growth at ${growth}/month, and native payroll runs on Scale.
+            Growth at ${growth}/month, and payroll runs are coming to Scale.
             Open beta, 14-day free trial.
           </p>
           <Link

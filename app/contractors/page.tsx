@@ -8,7 +8,7 @@ const DESCRIPTION =
   "For contractors and construction GCs: win the bid, run the job, " +
   "invoice from the work, and get paid by link — with license, " +
   "permit, and insurance deadlines watched for you. Certified " +
-  "payroll when the job calls for it.";
+  "payroll reports when the job calls for them.";
 
 export const metadata: Metadata = {
   title: "For Contractors — Hello SaaSy",
@@ -77,17 +77,17 @@ const JOBS: ContractorJob[] = [
   {
     title: "Certified payroll when the job calls for it",
     body:
-      "Prevailing-wage and public-works jobs get WH-347 forms " +
-      "generated from the same payroll run, plus LCPtracker export. " +
-      "It's included with every paid plan, at no extra charge.",
-    detail: "WH-347 + LCPtracker, included with every paid plan",
+      "Prevailing-wage and public-works jobs get a WH-347 report " +
+      "built from the hours, classifications, and deductions you " +
+      "enter. It's included with every paid plan, at no extra charge.",
+    detail: "WH-347 (CSV), included with every paid plan",
   },
 ];
 
 const FAQ_ITEMS = [
   {
     q: "We're not a union shop. Is this still for us?",
-    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, and compliance dates. Native payroll in 41 states + DC runs on the Scale plan. Certified payroll is included with every paid plan; the union add-on is for employers who remit union dues and fringe.",
+    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, compliance dates, and WH-347 certified payroll from the hours you enter, on every paid plan. Payroll runs are coming to Scale. The union add-on is for employers who remit union dues and fringe, and it adds LCPtracker export.",
   },
   {
     q: "Does SaaSy do estimating or takeoffs?",
@@ -239,15 +239,16 @@ export default function ContractorsPage(): React.ReactElement {
           <div className="mx-auto max-w-3xl px-6">
             <div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                On prevailing-wage work, this is a real run
+                On prevailing-wage work, this is a real report
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-                Not a mockup: a WH-347 certified payroll run inside
-                SaaSy — six workers across four classifications on a
-                Caltrans corridor job, with Saturday overtime and dues
-                checkoff in the deductions. The compliance check caught
-                an apprentice-ratio violation before it could reach a
-                compliance officer.
+                Not a mockup: a WH-347 certified payroll report
+                built inside SaaSy, for six workers across four
+                classifications on a Caltrans corridor job, with
+                Saturday overtime and dues checkoff in the
+                deductions. The union add-on's apprentice-ratio
+                check also caught a violation on it before it could
+                reach a compliance officer.
               </p>
               <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
                 <a
@@ -256,7 +257,7 @@ export default function ContractorsPage(): React.ReactElement {
                   className="text-sm font-medium text-saasy-pink-soft
                     underline transition-colors hover:text-white"
                 >
-                  Download this run&rsquo;s WH-347 export (CSV) &rarr;
+                  Download this report&rsquo;s WH-347 export (CSV) &rarr;
                 </a>
               </div>
               <p className="mt-2 max-w-md text-xs text-saasy-muted">
@@ -275,11 +276,12 @@ export default function ContractorsPage(): React.ReactElement {
               What it costs a small shop
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-              Starter runs $49/mo for one business and three seats —
-              CRM, compliance tracker, and the daily briefing. Growth
-              adds payroll, Slack alerts, and API access. Every trial
-              starts on full Growth access for 14 days, no credit
-              card up front.
+              Starter runs $49/mo for one business and three seats:
+              CRM, compliance tracker, and the daily briefing.
+              Growth adds Ask SaaSy AI, Slack alerts, and API
+              access. Payroll runs are coming to Scale. Every trial
+              starts on full Growth access for 14 days, with no
+              credit card up front.
             </p>
             <div className="mt-8">
               <Link
@@ -323,8 +325,9 @@ export default function ContractorsPage(): React.ReactElement {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               SaaSy is in open beta. There&rsquo;s no logo wall of
-              contractors here yet — what you get instead is founder-led
-              onboarding, a real payroll run you can inspect above, and
+              contractors here yet. What you get instead is founder-led
+              onboarding, a real certified payroll report you can
+              inspect above, and
               a team that ships what you ask for in days, not quarters.
             </p>
           </div>

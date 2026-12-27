@@ -84,9 +84,9 @@ const CAPABILITIES: Capability[] = [
   },
   {
     icon: <IconLedger />,
-    title: "Native payroll on Scale, 41 states + DC",
+    title: "Payroll records and certified payroll",
     description:
-      "Direct deposit, W-2s, and WH-347 certified payroll for government work, built in, not bolted on.",
+      "Employee payroll records on every plan, and WH-347 certified payroll from the hours you enter on every paid plan. Payroll runs are coming to Scale.",
     span: "md:col-span-2",
   },
   {
@@ -342,7 +342,7 @@ export function HomeClient(): React.ReactElement {
               features={[
                 "Everything in Growth",
                 "Unlimited businesses",
-                "Native payroll, 41 states + DC",
+                "Payroll runs: coming to Scale",
                 "Advanced analytics",
                 "Priority support",
                 "Custom automations",
