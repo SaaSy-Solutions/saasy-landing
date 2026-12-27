@@ -216,7 +216,7 @@ export default function AboutPage(): React.ReactElement {
               </a>{" "}
               ·{" "}
               <a
-                href="https://www.linkedin.com/company/saasy-solutions"
+                href="https://www.linkedin.com/company/saasysolutions"
                 className="text-saasy-pink-soft underline
                   transition-colors hover:text-white"
               >
