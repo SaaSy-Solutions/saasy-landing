@@ -88,7 +88,7 @@ export function SiteNav({
                 href={resolveHref(link.href)}
                 aria-current={isActive(link.href) ? "page" : undefined}
                 className={`relative hidden text-sm transition-colors
-                  hover:text-white md:block ${
+                  hover:text-white xl:block ${
                     isActive(link.href)
                       ? "text-white after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:rounded-full after:bg-saasy-pink"
                       : "text-saasy-muted"
@@ -100,7 +100,7 @@ export function SiteNav({
             <Link
               href="https://app.hellosaasy.ai/login"
               className="hidden text-sm text-saasy-muted
-                transition-colors hover:text-white md:block"
+                transition-colors hover:text-white xl:block"
             >
               Sign in
             </Link>
@@ -110,12 +110,12 @@ export function SiteNav({
               className="hidden rounded-full bg-saasy-rose px-4
                 py-2 text-sm font-semibold text-white
                 transition-colors hover:bg-saasy-rose-bright
-                md:flex"
+                xl:flex"
             >
               {signupLabel}
             </Link>
 
-            {/* Hamburger button — visible only below md. 44px tap
+            {/* Hamburger button — visible only below xl (the links need ~1100px). 44px tap
                 target (thumb-friendly). */}
             <button
               type="button"
@@ -127,7 +127,7 @@ export function SiteNav({
                 border-saasy-border text-saasy-muted
                 transition-colors
                 hover:border-saasy-pink/40
-                hover:text-white md:hidden"
+                hover:text-white xl:hidden"
             >
               {open ? (
                 <svg
@@ -169,7 +169,7 @@ export function SiteNav({
       {open && (
         <div
           className="fixed inset-0 z-40 bg-black/60
-            backdrop-blur-sm md:hidden"
+            backdrop-blur-sm xl:hidden"
           aria-hidden="true"
           onClick={close}
         />
@@ -177,10 +177,10 @@ export function SiteNav({
 
       {/* Slide-in drawer from right */}
       <div
-        className={`fixed top-0 right-0 z-50 h-full w-72
+        className={`fixed top-0 right-0 z-50 h-full w-72 overflow-y-auto
           border-l border-saasy-border bg-saasy-darker
           shadow-2xl transition-transform duration-300
-          ease-in-out md:hidden ${
+          ease-in-out xl:hidden ${
             open ? "translate-x-0" : "translate-x-full"
           }`}
       >
