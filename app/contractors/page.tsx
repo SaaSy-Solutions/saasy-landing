@@ -87,7 +87,7 @@ const JOBS: ContractorJob[] = [
 const FAQ_ITEMS = [
   {
     q: "We're not a union shop. Is this still for us?",
-    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, compliance dates, and payroll in 41 states + DC. Certified payroll is included with every paid plan; the union add-on is for employers who remit union dues and fringe.",
+    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, and compliance dates. Native payroll in 41 states + DC runs on the Scale plan. Certified payroll is included with every paid plan; the union add-on is for employers who remit union dues and fringe.",
   },
   {
     q: "Does SaaSy do estimating or takeoffs?",

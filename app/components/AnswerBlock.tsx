@@ -29,9 +29,9 @@ export function AnswerBlock(): React.ReactElement {
             mid-sized businesses: contractors, unions, agencies, and
             service firms. A won deal moves through delivery, invoicing,
             and payment on one record. Starter is ${starter}/month with
-            CRM and compliance tracking; native payroll and the Ask SaaSy
-            AI assistant are on Growth at ${growth}/month. Open beta,
-            14-day free trial.
+            CRM and compliance tracking; the Ask SaaSy AI assistant is on
+            Growth at ${growth}/month, and native payroll runs on Scale.
+            Open beta, 14-day free trial.
           </p>
           <Link
             href="/pricing"

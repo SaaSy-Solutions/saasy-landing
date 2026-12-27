@@ -81,7 +81,6 @@ export function PricingPageClient(): React.ReactElement {
                 "Up to 5 businesses",
                 "10 team seats",
                 "CRM (10,000 contacts)",
-                "Native payroll, 41 states + DC (beta perk)",
                 "Ask SaaSy AI guidance (2,000 credits / mo)",
                 "Slack alerts",
                 "API access",
@@ -95,6 +94,7 @@ export function PricingPageClient(): React.ReactElement {
               features={[
                 "Everything in Growth",
                 "Unlimited businesses",
+                "Native payroll, 41 states + DC",
                 "Unlimited contacts & team seats",
                 "Advanced analytics",
                 "Priority support",
@@ -332,8 +332,8 @@ export function PricingPageClient(): React.ReactElement {
                 text-lg text-saasy-muted"
             >
               Run payroll natively in 41 states plus DC: direct deposit,
-              W-2s, and withholding computed to the cent. Free on Growth
-              and Scale plans during beta.
+              W-2s, and withholding computed to the cent. Runs on the Scale
+              plan, with no processing fee during beta.
             </p>
           </div>
 
@@ -385,7 +385,7 @@ export function PricingPageClient(): React.ReactElement {
                   text-sm text-saasy-muted"
               >
                 <li className="flex items-center justify-between gap-4">
-                  <span>During beta (Growth &amp; Scale)</span>
+                  <span>During beta (Scale plan)</span>
                   <span className="font-semibold text-white">
                     Included
                   </span>
