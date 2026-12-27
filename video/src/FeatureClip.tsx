@@ -132,6 +132,6 @@ export const featureClips: Record<string, FeatureClipProps> = {
   },
   customer: {
     screenshot: "screenshots/customer-detail.png",
-    callout: { label: "Health, on the record", top: "14%", left: "52%", arrow: "left" },
+    callout: { label: "Health, on the record", top: "14%", left: "52%", arrow: "right" },
   },
 };

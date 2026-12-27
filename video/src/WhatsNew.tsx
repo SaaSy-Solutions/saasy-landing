@@ -106,7 +106,7 @@ const Scene: React.FC<WhatsNewScene> = ({ version, title, items }) => {
             </span>
           </div>
           <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 52, color: COLORS.white }}>
-            What&rsquo;s <AccentText style={{ fontSize: 52 }}>new</AccentText> — {title}
+            What&rsquo;s <AccentText style={{ fontSize: 52 }}>new</AccentText>: {title}
           </div>
         </div>
 
