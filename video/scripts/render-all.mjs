@@ -71,7 +71,9 @@ for (const { name, props } of ogPages) {
 
 console.log("=== OG cards (blog posts) ===");
 for (const post of posts) {
-  render("still", "OgCard", `out/og/blog-${post.slug}.png`, { eyebrow: "SaaSy Blog", title: post.title });
+  // highlight: "" stops the home card's default fragment being appended. The rev
+  // gives a new URL, so cached copies of an old card are not reused.
+  render("still", "OgCard", `out/og/blog-${post.slug}-${REV}.png`, { eyebrow: "SaaSy Blog", title: post.title, highlight: "" });
 }
 
 console.log("=== Blog teasers ===");
