@@ -85,10 +85,6 @@ const FAQ_ITEMS = [
     q: "We've run dues on the same desktop program for 20 years. How does our data get in?",
     a: "You don't retype anything. Send us whatever your current system exports (a spreadsheet, a report, anything that prints to CSV) and we load your member roster, classifications, dues rules, and authorization records for you during onboarding. You review the loaded roster against your own records before you rely on it.",
   },
-  {
-    q: "What about non-federal prevailing-wage jobs?",
-    a: "State prevailing-wage classifications work the same way as Davis-Bacon: set the job's wage determination and the certified payroll report uses it.",
-  },
 ];
 
 export default function UnionsPage(): React.ReactElement {
@@ -256,8 +252,9 @@ export default function UnionsPage(): React.ReactElement {
               <p className="mt-2 max-w-md text-xs text-saasy-muted">
                 The CSV is the exact file the Download button produces
                 in the app. Open it in Excel and check the math.
-                SSNs are masked in this sample; real reports carry the
-                last four digits the WH-347 requires.
+                SSNs are masked in this sample. The last four digits the
+                WH-347 asks for come from the union member record in this
+                add-on. Without it, that field stays blank.
               </p>
             </div>
           </div>
