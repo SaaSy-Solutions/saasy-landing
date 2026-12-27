@@ -226,8 +226,8 @@ const FloatingStat: React.FC<{
     <div
       style={{
         position: "absolute",
-        top: "12%",
-        right: "6%",
+        top: "-4%",
+        right: "-2%",
         background: `${COLORS.card}f2`,
         border: `1px solid ${COLORS.border}`,
         borderRadius: 18,

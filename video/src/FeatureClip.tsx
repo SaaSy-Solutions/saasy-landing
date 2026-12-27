@@ -89,7 +89,7 @@ export const FeatureClip: React.FC<FeatureClipProps> = ({ screenshot, callout, s
             <div
               style={{
                 position: "absolute",
-                top: "8%",
+                top: "3%",
                 right: "5%",
                 background: `${COLORS.dark}f2`,
                 border: `1px solid ${COLORS.border}`,
