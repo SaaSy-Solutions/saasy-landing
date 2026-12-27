@@ -261,8 +261,10 @@ export default function ContractorsPage(): React.ReactElement {
               </div>
               <p className="mt-2 max-w-md text-xs text-saasy-muted">
                 The CSV is the exact file the Download button produces
-                in the app. SSNs are masked in this sample; real runs
-                carry the last four digits the WH-347 requires.
+                in the app. SSNs are masked in this sample. The last four
+                digits the WH-347 asks for come from the union member
+                record, which needs the union add-on. Without it, that
+                field stays blank.
               </p>
             </div>
           </div>
