@@ -18,14 +18,14 @@ export function WhoItsFor(): React.ReactElement {
     {
       title: "Construction & trades",
       description:
-        "Public-works GCs and subs living in prevailing-wage paperwork. SaaSy tracks your licenses and filings, runs WH-347 certified payroll, and keeps every bid deadline on your radar.",
+        "Public-works GCs and subs living in prevailing-wage paperwork. SaaSy tracks your licenses and filings, builds WH-347 certified payroll reports from the hours you enter, and keeps every bid deadline on your radar.",
       benefit: "Certified payroll without the Sunday spreadsheet",
     },
     {
       title: "Unions & labor organizations",
       description:
-        "Dues checkoff, CBA wage scales, and Taft-Hartley fringe remittance are a full-time job. SaaSy calculates them from signed authorizations and cuts the NACHA files for you.",
-      benefit: "Dues and fringe, remitted right, every month",
+        "Dues checkoff, CBA wage scales, and Taft-Hartley fringe remittance are a full-time job. SaaSy keeps the authorizations, works out fringe from your hours, and builds the NACHA files for the funds.",
+      benefit: "Fringe funds, remitted right, every month",
       href: "/unions",
       linkLabel: "See the union compliance add-on →",
     },

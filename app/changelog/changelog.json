@@ -3162,7 +3162,7 @@
         },
         {
           "type": "feature",
-          "text": "Public-works and construction compliance. A per-project compliance rollup with an auditor-facing view, apprentice-ratio tracking and funding sources resolved automatically. Crews capture photos from a phone with an offline queue that uploads when signal returns, and a won bid pre-links to its project and can start prevailing-wage payroll."
+          "text": "Public-works and construction compliance. A per-project compliance rollup with an auditor-facing view, apprentice-ratio tracking and funding sources resolved automatically. Crews capture photos from a phone with an offline queue that uploads when signal returns, and a won bid pre-links to its project and can start certified payroll reporting."
         },
         {
           "type": "feature",
@@ -3178,7 +3178,7 @@
         },
         {
           "type": "feature",
-          "text": "Billing follow-through. Customer statements of account in the portal or as a PDF, invoices auto-drafted from confirmed time entries, and purchased credits that carry forward on an expiry-aware ledger."
+          "text": "Get paid more ways. ACH direct debit alongside cards, a card kept on file for your own customers with a recorded mandate, bulk charging across due invoices, customer statements of account in the portal or as a PDF, invoices auto-drafted from confirmed time entries, and purchased credits that carry forward on an expiry-aware ledger."
         },
         {
           "type": "feature",
@@ -3245,19 +3245,11 @@
     {
       "version": "1.11.0",
       "date": "2026-07-20",
-      "title": "Payroll in All 41 Wage States, Start a Business From an Idea, and Agents That Ask Before They Act",
+      "title": "Start a Business From an Idea, and Agents That Ask Before They Act",
       "items": [
         {
           "type": "feature",
-          "text": "Payroll is now generally available in every US wage-withholding state plus DC, with federal e-filing (W-2/EFW2 and the 941/940 series), Form 940 and W-3 preparation, printable filing packets, and EFTPS deposit instructions."
-        },
-        {
-          "type": "feature",
-          "text": "Pre-tax benefits on payroll: 401(k), Section 125, and HSA deductions calculated correctly, carried into W-2 boxes 12 and 13, and excluded from FUTA and SUTA where the law says they should be."
-        },
-        {
-          "type": "feature",
-          "text": "Payroll approvals: a run now moves through approve, pay, and mark-paid, so nobody posts to the general ledger by accident. Employees can enter their own direct-deposit details, and you can record your EIN and state unemployment experience rate."
+          "text": "Payroll setup: keep employee pay records and direct-deposit details, and record your EIN and state unemployment experience rate. Payroll runs are coming to Scale."
         },
         {
           "type": "feature",
@@ -3336,16 +3328,8 @@
     {
       "version": "1.10.0",
       "date": "2026-07-09",
-      "title": "Payroll End-to-End: Direct Deposit & W-2s, Financial Statements, and Connect Your AI Assistant",
+      "title": "Financial Statements, and Connect Your AI Assistant",
       "items": [
-        {
-          "type": "feature",
-          "text": "Payroll, end to end. Run payroll in-house and get direct-deposit (NACHA) bank files, printable paystubs, W-2 and Form 941 preparation, and automatic general-ledger posting."
-        },
-        {
-          "type": "feature",
-          "text": "Union payroll deductions: dues, fringe, and benefit deductions calculated and applied automatically on every payroll run."
-        },
         {
           "type": "feature",
           "text": "Financial statements: Profit & Loss, Balance Sheet, and Cash Flow reports straight from your books, plus GAAP chart-of-accounts templates matched to your entity type."
@@ -3415,7 +3399,7 @@
     {
       "version": "1.9.0",
       "date": "2026-06-29",
-      "title": "Built for Contractors: Construction Billing, Payroll & Government Contracting",
+      "title": "Built for Contractors: Construction Billing & Government Contracting",
       "items": [
         {
           "type": "feature",
@@ -3423,7 +3407,7 @@
         },
         {
           "type": "feature",
-          "text": "Native payroll engine: run payroll in-house with W-4 handling, per-employee calculations, and certified-payroll support for prevailing-wage jobs."
+          "text": "Employee payroll records with W-4 details, and certified payroll reports for prevailing-wage jobs. Payroll runs are coming to Scale."
         },
         {
           "type": "feature",
@@ -3435,7 +3419,7 @@
         },
         {
           "type": "feature",
-          "text": "People & Talent, a full HR lifecycle module that connects to payroll: hiring, onboarding, records, and reviews in one place."
+          "text": "People & Talent, a full HR lifecycle module that connects to payroll records: hiring, onboarding, records, and reviews in one place."
         },
         {
           "type": "feature",

@@ -94,7 +94,7 @@ export function PricingPageClient(): React.ReactElement {
               features={[
                 "Everything in Growth",
                 "Unlimited businesses",
-                "Native payroll, 41 states + DC",
+                "Payroll runs: coming to Scale",
                 "Unlimited contacts & team seats",
                 "Advanced analytics",
                 "Priority support",
@@ -110,7 +110,7 @@ export function PricingPageClient(): React.ReactElement {
           >
             For scale: a typical 5-person business pays $320&ndash;500
             a month stitching together CRM, accounting, projects, email
-            marketing, payroll, and automation tools. SaaSy replaces
+            marketing, and automation tools. SaaSy replaces
             that stack at one flat price, and hiring never
             raises your software bill. Included AI credits are 500 on
             Starter, 2,000 on Growth, and 5,000 on Scale each month.
@@ -170,7 +170,7 @@ export function PricingPageClient(): React.ReactElement {
               {
                 name: "Certified payroll",
                 blurb:
-                  "WH-347 reports for government and prevailing-wage work, generated from your runs.",
+                  "WH-347 reports for government and prevailing-wage work, built from the hours you enter.",
               },
             ].map((item) => (
               <div
@@ -233,11 +233,11 @@ export function PricingPageClient(): React.ReactElement {
               </h3>
               <ul className="space-y-3">
                 {[
-                  "Union dues checkoff (flat, % of wages, or cents-per-hour) with signed-authorization tracking",
-                  "CBA wage scales, apprentice progression, and retroactive pay",
-                  "Taft-Hartley fringe / trust-fund contributions (H&W, pension, apprenticeship), remitted per fund",
-                  "WH-347 certified payroll + LCPtracker export for federal-aid public works (also included with every paid plan)",
-                  "NACHA ACH payment files to remit dues and fund contributions from your own bank",
+                  "Union dues checkoff rules (flat, % of wages, or cents-per-hour) with signed-authorization tracking",
+                  "CBA wage scales, apprentice steps, and retroactive pay from the hours you enter",
+                  "Taft-Hartley fringe / trust-fund contributions (H&W, pension, apprenticeship) from the hours you enter, reported per fund",
+                  "LCPtracker export of your WH-347 certified payroll (the WH-347 report itself is included with every paid plan)",
+                  "NACHA ACH payment files for fringe fund contributions, uploaded to your own bank",
                 ].map((item) => (
                   <li
                     key={item}
@@ -331,9 +331,8 @@ export function PricingPageClient(): React.ReactElement {
               className="mt-4
                 text-lg text-saasy-muted"
             >
-              Run payroll natively in 41 states plus DC: direct deposit,
-              W-2s, and withholding computed to the cent. Runs on the Scale
-              plan, with no processing fee during beta.
+              Employee payroll records are on every plan today.
+              Payroll runs are coming to Scale.
             </p>
           </div>
 
@@ -351,10 +350,9 @@ export function PricingPageClient(): React.ReactElement {
               </h3>
               <ul className="space-y-3">
                 {[
-                  "Gross-to-net with accurate state income tax withholding in 41 states plus DC",
-                  "Direct deposit and pay stubs for your whole team",
-                  "W-2s at year end, filings tracked on your compliance calendar",
-                  "Anomaly scans and overtime audits before you approve a run",
+                  "Every plan: employee payroll records with pay rates, W-4 details, and direct deposit accounts",
+                  "Every plan: WH-347 certified payroll reports from the hours you enter",
+                  "Coming to Scale: payroll runs",
                 ].map((item) => (
                   <li
                     key={item}
@@ -377,7 +375,7 @@ export function PricingPageClient(): React.ReactElement {
                 className="mb-5
                   text-lg font-semibold text-white"
               >
-                Simple per-person pricing
+                Pricing once payroll runs are available
               </h3>
               <ul
                 className="mb-6 flex-1 space-y-3
@@ -405,14 +403,6 @@ export function PricingPageClient(): React.ReactElement {
                   </span>
                 </li>
               </ul>
-              <p
-                className="mb-6
-                  text-sm text-saasy-muted"
-              >
-                For comparison: leading standalone payroll starts at
-                $49/mo plus $6 per person, and it doesn&rsquo;t
-                talk to your books, CRM, or compliance calendar.
-              </p>
               <a
                 href="https://app.hellosaasy.ai/signup"
                 className="block rounded-full bg-saasy-rose py-3.5
@@ -422,6 +412,9 @@ export function PricingPageClient(): React.ReactElement {
               >
                 Start free trial
               </a>
+              <p className="mt-3 text-center text-xs text-saasy-muted">
+                The free trial gives Growth access. Payroll runs are not available yet.
+              </p>
             </div>
           </div>
         </div>

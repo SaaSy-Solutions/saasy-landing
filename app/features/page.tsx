@@ -304,13 +304,12 @@ export default function FeaturesPage(): React.ReactElement {
         {/* ── Showcase pair resumes after the break ── */}
         <FeatureShowcase
           title="Drill into any customer for the full story"
-          body="One click from the health view into a complete
-            customer record. Company info, contacts, activity
-            timeline, notes, and MRR, all in one place instead
-            of six tabs."
+          body="One click from the health view into the company record.
+            The health score, company info, contacts, and projects,
+            all in one place instead of six tabs."
           image="/screenshots/customer-detail.png"
           video={revVideoUrl("feature-clip-customer.mp4")}
-          alt="Customer health page for Ferrous Works Manufacturing showing score 54 and five health dimensions"
+          alt="Company record for Meridian Home Services showing health score 60, medium churn risk, and three contacts"
           imageWidth={1195}
           imageHeight={900}
         />
@@ -319,8 +318,8 @@ export default function FeaturesPage(): React.ReactElement {
           reverse
           title="Ask anything. Grounded in your data."
           body="Ask SaaSy in plain English: which accounts grew
-            last quarter, which support tickets correlate with
-            churn, what's worth doing today. Answers cite the
+            last quarter, which accounts are at risk, what's
+            worth doing today. Answers cite the
             actual records they came from."
           image="/screenshots/ask-saasy.png"
           video={revVideoUrl("feature-clip-ask.mp4")}
@@ -398,8 +397,8 @@ export default function FeaturesPage(): React.ReactElement {
 
                   text-lg leading-relaxed text-saasy-muted"
               >
-                Connect Stripe, QuickBooks Online, Slack, Gmail or
-                Microsoft 365 email, and payroll providers today. Bank linking through Plaid
+                Connect Stripe, QuickBooks Online, Slack, and Gmail or
+                Microsoft 365 email today. Bank linking through Plaid
                 is available now, and HubSpot, Salesforce, and Jira are on
                 the roadmap.
                 OAuth in about a minute, no CSV uploads.

@@ -61,7 +61,7 @@ const featureClips = {
   health: { screenshot: "screenshots/dashboard-hero.png", callout: { label: "2 customers at risk", top: "35%", left: "35%", arrow: "up" }, stat: { label: "Avg. health", to: 57, suffix: "" } },
   churn: { screenshot: "screenshots/churn-alerts.png", callout: { label: "Critical risk, flagged", top: "52%", left: "52%", arrow: "down" } },
   ask: { screenshot: "screenshots/ask-saasy.png", callout: { label: "Ask in plain English", top: "42%", left: "14%", arrow: "left" } },
-  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "Health, broken down", top: "53%", left: "64%", arrow: "down" } },
+  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "Health, on the record", top: "14%", left: "52%", arrow: "left" } },
 };
 
 console.log("=== OG cards (pages) ===");

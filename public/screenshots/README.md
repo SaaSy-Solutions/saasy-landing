@@ -22,7 +22,7 @@ made-up data.
 | `dashboard-hero.png`  | `/dashboard/health`, scrolled to Customer Health | 1195x900  |
 | `business-health.png` | `/dashboard/health`, top   | 1195x900  |
 | `churn-alerts.png`    | `/dashboard/customers`     | 1195x900  |
-| `customer-detail.png` | `/dashboard/customers/<id>` (Ferrous Works) | 1195x900 |
+| `customer-detail.png` | `/dashboard/crm/companies/<id>` (Meridian Home Services), scrolled to Customer health | 1195x900 |
 | `ask-saasy.png`       | `/dashboard/ask-saasy`     | 1440x772  |
 | `integrations.png`    | `/dashboard/integrations`, scrolled to the provider list | 1440x1084 |
 

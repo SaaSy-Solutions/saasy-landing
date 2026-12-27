@@ -102,7 +102,8 @@ const STACK: StackGroup[] = [
         name: "LCPtracker",
         why:
           "Certified payroll exports formatted for the compliance " +
-          "portal public-works contractors already file into.",
+          "portal public-works contractors already file into, with the " +
+          "union add-on.",
       },
     ],
   },
@@ -135,7 +136,7 @@ const BUNDLED = [
   },
   {
     name: "Certified payroll",
-    body: "WH-347 reports for prevailing-wage work, generated from your normal runs.",
+    body: "WH-347 reports for prevailing-wage work, built from the hours you enter.",
   },
 ];
 

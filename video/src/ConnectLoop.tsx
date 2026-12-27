@@ -97,7 +97,7 @@ export const ConnectLoop: React.FC = () => {
           })}
         </div>
         <Caption enterAt={90} hold style={{ marginTop: 28, fontSize: 30, fontWeight: 600 }}>
-          Connect your tools — no CSV uploads
+          Connect your tools, no CSV uploads
         </Caption>
       </AbsoluteFill>
     </AbsoluteFill>

@@ -6,9 +6,9 @@ import { MarketingFooter } from "../components/MarketingFooter";
 import { UnionPricing } from "./UnionPricing";
 
 const DESCRIPTION =
-  "Union dues checkoff, CBA wage scales, Taft-Hartley fringe remittance, " +
-  "WH-347 certified payroll, and NACHA payment files. Built for unionized " +
-  "employers and prevailing-wage contractors.";
+  "Union dues rules, CBA wage scales, Taft-Hartley fringe reports, and " +
+  "WH-347 certified payroll from the hours you enter. Built for " +
+  "unionized employers and prevailing-wage contractors.";
 
 export const metadata: Metadata = {
   title: "Union & Labor Compliance | Hello SaaSy",
@@ -41,43 +41,33 @@ interface UnionCapability {
 
 const CAPABILITIES: UnionCapability[] = [
   {
-    title: "Dues checkoff, calculated and remitted",
+    title: "Dues rules and checkoff authorizations",
     body:
-      "Flat amount, percent of wages, or cents-per-hour: computed per " +
-      "member per pay period, with signed-authorization tracking so every " +
-      "deduction is backed by a card on file.",
-    detail: "Authorization records retained for audit",
+      "Flat amount, percent of wages, or cents-per-hour rules for each local, with a signed authorization recorded for each member. Calculating dues from pay depends on payroll runs, which are coming to Scale.",
+    detail: "Authorizations recorded and revocable per member",
   },
   {
-    title: "CBA wage scales that keep themselves current",
+    title: "CBA wage scales and retro pay",
     body:
-      "Classification and step rates straight from the agreement, apprentice " +
-      "progression handled automatically, and retroactive pay computed when " +
-      "a new CBA lands mid-period.",
-    detail: "Retro pay runs in one pass, not a weekend",
+      "Classification rates and apprentice steps for each local, and retroactive pay differences computed from the hours you enter when a new agreement lands mid-period.",
+    detail: "Retro pay from your hours, in one pass",
   },
   {
     title: "Taft-Hartley fringe, remitted per fund",
     body:
-      "Health & welfare, pension, and apprenticeship contributions " +
-      "calculated per hour worked and reported per trust fund. Each fund " +
-      "gets its own remittance, not a lump you have to split by hand.",
-    detail: "Per-fund remittance reports, every period",
+      "Health & welfare, pension, and apprenticeship contributions calculated from the hours you enter and reported per trust fund. Each fund gets its own remittance report, not a lump you have to split by hand.",
+    detail: "Per-fund remittance reports (CSV and PDF)",
   },
   {
-    title: "WH-347 certified payroll, ready to file",
+    title: "WH-347 certified payroll from your hours",
     body:
-      "Federal-aid public works paperwork generated from the same payroll " +
-      "run: WH-347 forms plus LCPtracker export, with prevailing-wage and " +
-      "Davis-Bacon classifications applied.",
-    detail: "LCPtracker export included",
+      "Enter the week's hours, classifications, rates, and deductions against the project's wage determination, and SaaSy builds the WH-347 report as a CSV for you to review and certify. It is included with every paid plan.",
+    detail: "LCPtracker export with this add-on",
   },
   {
-    title: "NACHA files from your own bank",
+    title: "NACHA files for fringe funds",
     body:
-      "Dues and fund contributions move as ACH payment files you upload to " +
-      "your own bank. SaaSy never touches the money. You keep control of " +
-      "every disbursement.",
+      "Fringe fund payments move as ACH payment files you upload to your own bank. SaaSy never touches the money. You keep control of every disbursement.",
     detail: "Your bank, your accounts, your sign-off",
   },
 ];
@@ -85,19 +75,19 @@ const CAPABILITIES: UnionCapability[] = [
 const FAQ_ITEMS = [
   {
     q: "Does SaaSy hold or move the money?",
-    a: "No. SaaSy calculates what's owed and generates the NACHA files; you upload them to your own bank and approve every disbursement. The money never passes through us.",
+    a: "No. SaaSy calculates fringe contributions from your hours and generates the NACHA files for the fund payments; you upload them to your own bank and approve every disbursement. The money never passes through us.",
   },
   {
     q: "We have multiple CBAs across trades. Does that work?",
-    a: "Yes. Each agreement carries its own classifications, wage scales, fringe schedules, and dues rules. Members are assigned per-CBA, and a payroll run applies the right agreement to the right person.",
+    a: "Yes. Each local carries its own classifications, wage rates, fringe schedules, and dues rules, and members are assigned to their local and classification.",
   },
   {
     q: "We've run dues on the same desktop program for 20 years. How does our data get in?",
-    a: "You don't retype anything. Send us whatever your current system exports (a spreadsheet, a report, anything that prints to CSV) and we load your member roster, classifications, dues rules, and authorization records for you during onboarding. You review the loaded roster against your own records before the first run.",
+    a: "You don't retype anything. Send us whatever your current system exports (a spreadsheet, a report, anything that prints to CSV) and we load your member roster, classifications, dues rules, and authorization records for you during onboarding. You review the loaded roster against your own records before you rely on it.",
   },
   {
     q: "What about non-federal prevailing-wage jobs?",
-    a: "State prevailing-wage classifications work the same way as Davis-Bacon: set the job's wage determination and certified payroll picks it up.",
+    a: "State prevailing-wage classifications work the same way as Davis-Bacon: set the job's wage determination and the certified payroll report uses it.",
   },
 ];
 
@@ -133,11 +123,12 @@ export default function UnionsPage(): React.ReactElement {
             className="mx-auto mt-6 max-w-2xl text-lg
               leading-relaxed text-saasy-muted sm:text-xl"
           >
-            Dues checkoff, CBA wage scales, Taft-Hartley fringe, and
-            WH-347 forms, computed from the same payroll run. For the
-            employers and contractors who remit, and the locals who
-            have to reconcile what arrives. Certified payroll is included
-            with every paid plan; the add-on covers dues and fringe.
+            Dues checkoff rules, CBA wage scales, Taft-Hartley
+            fringe, and WH-347 certified payroll from the hours you
+            enter. For the employers and contractors who remit, and
+            the locals who have to reconcile what arrives. Certified
+            payroll is included with every paid plan; the add-on
+            covers dues and fringe.
           </p>
           <div
             className="mt-10 flex flex-col items-center
@@ -199,12 +190,12 @@ export default function UnionsPage(): React.ReactElement {
           <div className="mx-auto max-w-6xl px-6">
             <div className="max-w-2xl">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                Five jobs your payroll desk stops doing by hand
+                Five jobs off your payroll desk's plate
               </h2>
               <p className="mt-4 text-lg text-saasy-muted">
-                Every calculation comes from the same payroll run, so
-                the dues, the fringe, and the certified payroll always
-                agree with each other.
+                Classifications and wage rates are set once, so
+                fringe and certified payroll work from the same
+                figures.
               </p>
             </div>
 
@@ -241,15 +232,16 @@ export default function UnionsPage(): React.ReactElement {
           <div className="mx-auto max-w-3xl px-6">
             <div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                This is a real payroll run
+                This is a real WH-347 report
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-                Not a mockup: a WH-347 certified payroll run inside
-                SaaSy. Six workers across four classifications on a
-                Caltrans corridor job, with Saturday overtime and dues
-                checkoff in the deductions. SaaSy also caught an
-                apprentice-ratio violation on this run before it could
-                reach a compliance officer.
+                Not a mockup: a WH-347 certified payroll report
+                built inside SaaSy. Six workers across four
+                classifications on a Caltrans corridor job, with
+                Saturday overtime and dues checkoff in the
+                deductions. The add-on's apprentice-ratio check also
+                caught a violation on it before it could reach a
+                compliance officer.
               </p>
               <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
                 <a
@@ -258,13 +250,13 @@ export default function UnionsPage(): React.ReactElement {
                   className="text-sm font-medium text-saasy-pink-soft
                     underline transition-colors hover:text-white"
                 >
-                  Download this run&rsquo;s WH-347 export (CSV) &rarr;
+                  Download this report&rsquo;s WH-347 export (CSV) &rarr;
                 </a>
               </div>
               <p className="mt-2 max-w-md text-xs text-saasy-muted">
                 The CSV is the exact file the Download button produces
                 in the app. Open it in Excel and check the math.
-                SSNs are masked in this sample; real runs carry the
+                SSNs are masked in this sample; real reports carry the
                 last four digits the WH-347 requires.
               </p>
             </div>
@@ -355,10 +347,10 @@ export default function UnionsPage(): React.ReactElement {
               SaaSy is in open beta and we&rsquo;re onboarding union
               employers one at a time, founder-led. You won&rsquo;t
               find a logo wall here yet. You&rsquo;ll find the
-              engineers who built the dues engine on your onboarding
-              calls, and a payroll run you can inspect line by line
-              above. If that trade works for you, we&rsquo;ll earn the
-              logo wall together.
+              engineers who built the add-on on your onboarding
+              calls, and a certified payroll report you can inspect
+              line by line above. If that trade works for you,
+              we&rsquo;ll earn the logo wall together.
             </p>
           </div>
         </section>
