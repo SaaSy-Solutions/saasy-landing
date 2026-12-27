@@ -7,6 +7,7 @@ import {
 } from "remotion";
 import { BrandBackground, COLORS, EASE_OUT, FONT, AccentText, Logo } from "./brand";
 import changelog from "../../app/changelog/changelog.json";
+import { publishedEntries } from "../../app/changelog/whatsNewName.mjs";
 
 /**
  * "What's new" release reel (1280×720, silent + captions). Cycles through the
@@ -51,7 +52,7 @@ const FADE_FRAMES = 18; // cross-dissolve / overlap window
 
 /** Build the scene list from the newest changelog entries. */
 const buildScenes = (): WhatsNewScene[] =>
-  changelog.entries.slice(0, MAX_SCENES).map((entry) => ({
+  publishedEntries(changelog.entries).slice(0, MAX_SCENES).map((entry) => ({
     version: entry.version,
     title: entry.title,
     items: entry.items

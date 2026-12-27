@@ -4,6 +4,7 @@ import { SiteNav } from "../components/SiteNav";
 import { MarketingFooter } from "../components/MarketingFooter";
 import { videoUrl } from "../components/videoAssets";
 import changelogData from "./changelog.json";
+import { publishedEntries, whatsNewName } from "./whatsNewName.mjs";
 
 export const metadata: Metadata = {
   title: "Changelog | Hello SaaSy",
@@ -32,29 +33,14 @@ interface ChangelogEntry {
 
 // Source of truth is changelog.json, which scripts/gen-changelog.mjs drafts
 // from merged saas-platform PRs (see .github/workflows/changelog-draft.yml).
-const CHANGELOG = changelogData.entries as ChangelogEntry[];
 // Uncurated generator drafts (curated: false) are never rendered publicly.
-// CHANGELOG itself stays unfiltered because the header clip's content-addressed
-// filename must match what render-whatsnew.yml computes from changelog.json.
-const PUBLISHED = (changelogData.entries as (ChangelogEntry & { curated?: boolean })[]).filter(
-  entry => entry.curated !== false,
+const PUBLISHED = publishedEntries(
+  changelogData.entries as (ChangelogEntry & { curated?: boolean })[],
 );
 
-// The header clip is re-rendered by .github/workflows/render-whatsnew.yml from
-// the latest 3 entries. Uploads are cached immutably, so the filename is
-// content-addressed: <version>-<hash of the entries the clip shows>. Any
-// changelog change yields a new URL, busting the cache. The workflow computes
-// the SAME name (keep the two fnv1a's in sync).
-const fnv1a = (s: string): string => {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return (h >>> 0).toString(36);
-};
-const whatsNewRev = fnv1a(JSON.stringify(CHANGELOG.slice(0, 3)));
-const whatsNewVideo = `whats-new-${CHANGELOG[0].version}-${whatsNewRev}.mp4`;
+// The header clip is re-rendered by .github/workflows/render-whatsnew.yml, which
+// computes the filename with the same helper.
+const whatsNewVideo = whatsNewName(changelogData.entries);
 
 const TYPE_STYLES: Record<
   string,
