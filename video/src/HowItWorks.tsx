@@ -118,7 +118,7 @@ const Intro: React.FC = () => {
           How <AccentText style={{ fontSize: 84 }}>SaaSy</AccentText> works
         </div>
         <Caption enterAt={24} hold style={{ marginTop: 24, fontSize: 38, color: COLORS.muted }}>
-          Your whole back office, run by one platform — in four steps
+          Your whole back office, run by one platform in four steps
         </Caption>
       </div>
     </AbsoluteFill>
