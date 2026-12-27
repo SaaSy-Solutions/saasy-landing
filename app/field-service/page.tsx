@@ -92,7 +92,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "My techs don't sit at computers. How does anyone use this?",
-    a: "The owner and office get the daily briefing and alerts by email or Slack — no dashboard babysitting. Time lands on the job, and the invoice builds from it.",
+    a: "The owner and office get the daily briefing and alerts by email or Slack, with no dashboard babysitting. Time lands on the job, and the invoice builds from it.",
   },
   {
     q: "We're small — three trucks. Is this overkill?",
