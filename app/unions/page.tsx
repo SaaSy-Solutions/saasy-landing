@@ -252,9 +252,10 @@ export default function UnionsPage(): React.ReactElement {
               <p className="mt-2 max-w-md text-xs text-saasy-muted">
                 The CSV is the exact file the Download button produces
                 in the app. Open it in Excel and check the math.
-                SSNs are masked in this sample. The last four digits the
-                WH-347 asks for come from the union member record in this
-                add-on. Without it, that field stays blank.
+                SSNs are blank in this sample. The app
+                does not fill in the last four digits the
+                WH-347 asks for yet, so add them before
+                you certify.
               </p>
             </div>
           </div>
