@@ -13,7 +13,7 @@ import { BrandBackground, Callout, Caption, COLORS, EASE_OUT, FONT } from "./bra
  * Shows the integrations screen with connector chips flipping to "Connected",
  * for the /integrations page. Reuses the real integrations.png.
  */
-const CONNECTORS = ["Stripe", "Slack", "Gmail", "Microsoft 365"];
+const CONNECTORS = ["Stripe", "Gmail", "Microsoft 365"];
 
 export const ConnectLoop: React.FC = () => {
   const frame = useCurrentFrame();
@@ -53,7 +53,7 @@ export const ConnectLoop: React.FC = () => {
               boxShadow: "0 30px 80px #00000055",
             }}
           />
-          <Callout label="Connected in about a minute" top="14%" left="30%" arrow="up" enterAt={26} />
+          <Callout label="Connect from one screen" top="28%" left="18%" arrow="down" enterAt={26} />
         </div>
 
         {/* Connector chips flipping to "Connected" one by one */}
@@ -97,7 +97,7 @@ export const ConnectLoop: React.FC = () => {
           })}
         </div>
         <Caption enterAt={90} hold style={{ marginTop: 28, fontSize: 30, fontWeight: 600 }}>
-          OAuth in a click — no CSV uploads
+          Connect your tools — no CSV uploads
         </Caption>
       </AbsoluteFill>
     </AbsoluteFill>

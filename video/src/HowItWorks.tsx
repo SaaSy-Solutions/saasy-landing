@@ -44,9 +44,9 @@ const steps: {
     index: "01",
     title: "Connect your",
     highlight: "business",
-    body: "Email, calendar, Stripe, Slack — SaaSy pulls your whole back office into one place in minutes.",
+    body: "Email, calendar, Stripe — SaaSy pulls your whole back office into one place in minutes.",
     screenshot: "screenshots/integrations.png",
-    callout: { label: "Connected in minutes", top: "16%", left: "30%", arrow: "up" },
+    callout: { label: "Stripe connects here", top: "28%", left: "18%", arrow: "down" },
   },
   {
     index: "02",
@@ -62,15 +62,15 @@ const steps: {
     highlight: "busywork",
     body: "Ask SaaSy watches deadlines, scores customers, and drafts the follow-up — then tells you what it did.",
     screenshot: "screenshots/ask-saasy.png",
-    callout: { label: "Work done, not just charted", top: "18%", left: "32%", arrow: "up" },
+    callout: { label: "Ask in plain English", top: "42%", left: "10%", arrow: "left" },
   },
   {
     index: "04",
     title: "Stay compliant,",
     highlight: "get paid",
     body: "Native payroll in 41 states plus DC, certified payroll for government work, and filings tracked before they bite.",
-    screenshot: "screenshots/wh347-certified-payroll.png",
-    callout: { label: "Payroll built in", top: "36%", left: "30%", arrow: "up" },
+    screenshot: "screenshots/business-health.png",
+    callout: { label: "Compliance checks tracked", top: "60%", left: "49%", arrow: "up" },
   },
 ];
 

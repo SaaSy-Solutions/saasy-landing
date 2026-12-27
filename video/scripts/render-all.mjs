@@ -58,10 +58,10 @@ const posts = [
 
 // ── Feature clips (mirror FeatureClip.tsx featureClips) ─────────────────────
 const featureClips = {
-  health: { screenshot: "screenshots/dashboard-hero.png", callout: { label: "6 at risk this week", top: "40%", left: "28%", arrow: "down" }, stat: { label: "Avg. health", to: 51, suffix: "" } },
-  churn: { screenshot: "screenshots/churn-alerts.png", callout: { label: "Acted on in time", top: "18%", left: "32%", arrow: "up" } },
-  ask: { screenshot: "screenshots/ask-saasy.png", callout: { label: "Plain-English answers", top: "26%", left: "8%", arrow: "left" } },
-  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "The full story, one click", top: "20%", left: "30%", arrow: "up" } },
+  health: { screenshot: "screenshots/dashboard-hero.png", callout: { label: "2 customers at risk", top: "35%", left: "35%", arrow: "up" }, stat: { label: "Avg. health", to: 57, suffix: "" } },
+  churn: { screenshot: "screenshots/churn-alerts.png", callout: { label: "Critical risk, flagged", top: "52%", left: "52%", arrow: "down" } },
+  ask: { screenshot: "screenshots/ask-saasy.png", callout: { label: "Ask in plain English", top: "42%", left: "14%", arrow: "left" } },
+  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "Health, broken down", top: "53%", left: "64%", arrow: "down" } },
 };
 
 console.log("=== OG cards (pages) ===");

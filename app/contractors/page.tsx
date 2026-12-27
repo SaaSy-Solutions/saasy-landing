@@ -236,10 +236,7 @@ export default function ContractorsPage(): React.ReactElement {
 
         {/* ─────────── Evidence: the WH-347, rendered ─────────── */}
         <section className="border-t border-saasy-border py-24 sm:py-32">
-          <div
-            className="mx-auto grid max-w-6xl items-center gap-12
-              px-6 lg:grid-cols-2 lg:gap-16"
-          >
+          <div className="mx-auto max-w-3xl px-6">
             <div>
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
                 On prevailing-wage work, this is a real run
@@ -248,20 +245,11 @@ export default function ContractorsPage(): React.ReactElement {
                 Not a mockup: a WH-347 certified payroll run inside
                 SaaSy — six workers across four classifications on a
                 Caltrans corridor job, with Saturday overtime and dues
-                checkoff in the deductions. The compliance panel caught
+                checkoff in the deductions. The compliance check caught
                 an apprentice-ratio violation before it could reach a
                 compliance officer.
               </p>
               <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
-                <a
-                  href="/screenshots/wh347-certified-payroll.png"
-                  target="_blank"
-                  rel="noopener"
-                  className="text-sm font-medium text-saasy-pink-soft
-                    underline transition-colors hover:text-white"
-                >
-                  Open the full-size run &rarr;
-                </a>
                 <a
                   href="/downloads/sample-wh347.csv"
                   download
@@ -277,28 +265,6 @@ export default function ContractorsPage(): React.ReactElement {
                 carry the last four digits the WH-347 requires.
               </p>
             </div>
-            <a
-              href="/screenshots/wh347-certified-payroll.png"
-              target="_blank"
-              rel="noopener"
-              className="relative block overflow-hidden rounded-2xl
-                border border-saasy-border bg-saasy-card/80 p-2
-                transition-colors hover:border-saasy-pink/30"
-              aria-label="Open the full-size WH-347 payroll run screenshot"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/screenshots/wh347-certified-payroll.png"
-                alt="SaaSy certified payroll run: WH-347 worker grid for a
-                  prevailing-wage highway project with classifications,
-                  daily hours, overtime, deductions, and an
-                  apprentice-ratio violation flagged by the compliance
-                  panel"
-                width={1195}
-                height={900}
-                className="h-auto w-full rounded-lg"
-              />
-            </a>
           </div>
         </section>
 
