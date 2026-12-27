@@ -10,6 +10,9 @@ name: Refresh sample evidence artifacts
 # Requires repo secrets: DEMO_ACCOUNT_EMAIL, DEMO_ACCOUNT_PASSWORD
 # (the persistent production demo tenant).
 
+# Only the CSV is fetched here. The health JSON must match the site's
+# screenshots, so it is saved with them (public/screenshots/README.md).
+
 on:
   workflow_dispatch:
   schedule:
@@ -42,10 +45,6 @@ jobs:
 
           curl -sf "https://api.hellosaasy.ai/api/v1/tenants/$TENANT_ID/union/certified-payroll/$CP_RUN_ID/wh347?format=csv" \
             -H "Authorization: Bearer $TOKEN" -o public/downloads/sample-wh347.csv
-
-          curl -sf "https://api.hellosaasy.ai/api/v1/tenants/$TENANT_ID/customer-health" \
-            -H "Authorization: Bearer $TOKEN" \
-            | python3 -c "import json,sys; d=json.load(sys.stdin); items=d if isinstance(d,list) else d.get('data') or d.get('customers'); json.dump(items, open('public/downloads/sample-customer-health.json','w'), indent=2)"
 
       - name: Audit the math (fail the run before publishing bad evidence)
         run: |
