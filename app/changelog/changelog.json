@@ -2114,7 +2114,7 @@
         },
         {
           "type": "fix",
-          "text": "Block WH-347 without adopted wage determination"
+          "text": "Require an adopted wage determination for prevailing-wage work"
         },
         {
           "type": "fix",
@@ -3162,7 +3162,7 @@
         },
         {
           "type": "feature",
-          "text": "Public-works and construction compliance. A per-project compliance rollup with an auditor-facing view, apprentice-ratio tracking and funding sources resolved automatically. Crews capture photos from a phone with an offline queue that uploads when signal returns, and a won bid pre-links to its project and can start certified payroll reporting."
+          "text": "Public-works and construction compliance. A per-project compliance rollup with an auditor-facing view, apprentice-ratio tracking and funding sources resolved automatically. Crews capture photos from a phone with an offline queue that uploads when signal returns, and a won bid pre-links to its project."
         },
         {
           "type": "feature",

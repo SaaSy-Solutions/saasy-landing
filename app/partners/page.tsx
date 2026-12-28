@@ -227,7 +227,7 @@ export default function PartnersPage(): React.ReactElement {
               These ship as standalone products at other vendors. In
               SaaSy they come with every paid plan, at no extra charge.
             </p>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2">
+            <div className="mt-10 grid gap-6 sm:grid-cols-3">
               {BUNDLED.map((item) => (
                 <div
                   key={item.name}

@@ -7,8 +7,7 @@ import { MarketingFooter } from "../components/MarketingFooter";
 const DESCRIPTION =
   "For contractors and construction GCs: win the bid, run the job, " +
   "invoice from the work, and get paid by link — with license, " +
-  "permit, and insurance deadlines watched for you. Certified " +
-  "payroll reports when the job calls for them.";
+  "permit, and insurance deadlines watched for you.";
 
 export const metadata: Metadata = {
   title: "For Contractors — Hello SaaSy",
@@ -151,7 +150,7 @@ export default function ContractorsPage(): React.ReactElement {
                 font-semibold text-saasy-muted transition-colors
                 hover:border-saasy-pink/30 hover:text-white"
             >
-              Prevailing wage? See the unions page
+              Union shop? See the unions page
             </Link>
           </div>
         </div>
