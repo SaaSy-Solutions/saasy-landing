@@ -18,8 +18,8 @@ export function WhoItsFor(): React.ReactElement {
     {
       title: "Construction & trades",
       description:
-        "Public-works GCs and subs living in prevailing-wage paperwork. SaaSy tracks your licenses and filings, builds WH-347 certified payroll reports from the hours you enter, and keeps every bid deadline on your radar.",
-      benefit: "Certified payroll without the Sunday spreadsheet",
+        "Public-works GCs and subs living in prevailing-wage paperwork. SaaSy tracks your licenses and filings and keeps every bid deadline on your radar.",
+      benefit: "Licenses and bid dates without the Sunday spreadsheet",
     },
     {
       title: "Unions & labor organizations",

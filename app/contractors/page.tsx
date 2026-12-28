@@ -73,20 +73,12 @@ const JOBS: ContractorJob[] = [
       "calendar note you find after the lapse.",
     detail: "Reminders arrive before the deadline, not after",
   },
-  {
-    title: "Certified payroll when the job calls for it",
-    body:
-      "Prevailing-wage and public-works jobs get a WH-347 report " +
-      "built from the hours, classifications, and deductions you " +
-      "enter. It's included with every paid plan, at no extra charge.",
-    detail: "WH-347 (CSV), included with every paid plan",
-  },
 ];
 
 const FAQ_ITEMS = [
   {
     q: "We're not a union shop. Is this still for us?",
-    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, compliance dates, and WH-347 certified payroll from the hours you enter, on every paid plan. Payroll runs are coming to Scale. The union add-on is for employers who remit union dues and fringe, and it adds LCPtracker export.",
+    a: "Yes. Everything above works without the union add-on: pipeline, projects, invoicing, and compliance dates. Payroll runs are coming to Scale. The union add-on is for employers who remit union dues and fringe.",
   },
   {
     q: "Does SaaSy do estimating or takeoffs?",
@@ -196,7 +188,7 @@ export default function ContractorsPage(): React.ReactElement {
           <div className="mx-auto max-w-6xl px-6">
             <div className="max-w-2xl">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                Five office jobs a contractor stops doing by hand
+                Four office jobs a contractor stops doing by hand
               </h2>
               <p className="mt-4 text-lg text-saasy-muted">
                 Everything shares one record, so the number on the
@@ -229,43 +221,6 @@ export default function ContractorsPage(): React.ReactElement {
                   </div>
                 </div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ─────────── Evidence: the WH-347, rendered ─────────── */}
-        <section className="border-t border-saasy-border py-24 sm:py-32">
-          <div className="mx-auto max-w-3xl px-6">
-            <div>
-              <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                On prevailing-wage work, this is a real report
-              </h2>
-              <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-                Not a mockup: a WH-347 certified payroll report
-                built inside SaaSy, for six workers across four
-                classifications on a Caltrans corridor job, with
-                Saturday overtime and dues checkoff in the
-                deductions. The union add-on's apprentice-ratio
-                check also caught a violation on it before it could
-                reach a compliance officer.
-              </p>
-              <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
-                <a
-                  href="/downloads/sample-wh347.csv"
-                  download
-                  className="text-sm font-medium text-saasy-pink-soft
-                    underline transition-colors hover:text-white"
-                >
-                  Download this report&rsquo;s WH-347 export (CSV) &rarr;
-                </a>
-              </div>
-              <p className="mt-2 max-w-md text-xs text-saasy-muted">
-                The CSV is the exact file the Download button produces
-                in the app. SSNs are blank in this sample. The app
-                does not fill in the last four digits the
-                WH-347 asks for yet, so add them before
-                you certify.
-              </p>
             </div>
           </div>
         </section>
@@ -327,8 +282,7 @@ export default function ContractorsPage(): React.ReactElement {
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               SaaSy is in open beta. There&rsquo;s no logo wall of
               contractors here yet. What you get instead is founder-led
-              onboarding, a real certified payroll report you can
-              inspect above, and
+              onboarding and
               a team that ships what you ask for in days, not quarters.
             </p>
           </div>

@@ -15,9 +15,8 @@ name: Refresh sample evidence artifacts
 
 on:
   workflow_dispatch:
-  schedule:
-    # Weekly, Monday 09:10 ET — after any weekend demo-data churn.
-    - cron: "10 13 * * 1"
+  # Weekly schedule off while no page offers the WH-347 report (saved-report
+  # fix pending); it would publish the sample again.
 
 permissions:
   contents: write

@@ -167,11 +167,6 @@ export function PricingPageClient(): React.ReactElement {
                 blurb:
                   "Find grants your business fits, scored by fit, with AI-drafted proposals.",
               },
-              {
-                name: "Certified payroll",
-                blurb:
-                  "WH-347 reports for government and prevailing-wage work, built from the hours you enter.",
-              },
             ].map((item) => (
               <div
                 key={item.name}
@@ -236,7 +231,6 @@ export function PricingPageClient(): React.ReactElement {
                   "Union dues checkoff rules (flat, % of wages, or cents-per-hour) with signed-authorization tracking",
                   "CBA wage scales, apprentice steps, and retroactive pay from the hours you enter",
                   "Taft-Hartley fringe / trust-fund contributions (H&W, pension, apprenticeship) from the hours you enter, reported per fund",
-                  "LCPtracker export of your WH-347 certified payroll (the WH-347 report itself is included with every paid plan)",
                   "NACHA ACH payment files for fringe fund contributions, uploaded to your own bank",
                 ].map((item) => (
                   <li
@@ -351,7 +345,6 @@ export function PricingPageClient(): React.ReactElement {
               <ul className="space-y-3">
                 {[
                   "Every plan: employee payroll records with pay rates, W-4 details, and direct deposit accounts",
-                  "Every plan: WH-347 certified payroll reports from the hours you enter",
                   "Coming to Scale: payroll runs",
                 ].map((item) => (
                   <li

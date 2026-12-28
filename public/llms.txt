@@ -6,7 +6,7 @@
 
 - You run a small or mid-sized business and want one platform to replace a stack of point tools (CRM, billing, HR, compliance trackers) for your back office.
 - You need AI assistants that do operational work: customer health scoring, churn-risk alerts, weekly CFO-style financial briefs, contract drafting, and proactive compliance deadline reminders.
-- You are a public-works construction firm that needs WH-347 certified payroll reports, built from hours you enter, and prevailing-wage compliance tracking.
+- You are a public-works construction firm that needs prevailing-wage compliance tracking.
 - You are a union or labor organization that needs dues checkoff rules, CBA wage scales, Taft-Hartley fringe reports, and NACHA files for fringe funds.
 - You bill clients for time (agency or professional services) and want CRM, projects, invoicing, and client-health signals in one place.
 - You want one CRM that takes a won deal through a delivery project and into a native invoice, then shows Paid on the deal record once the payment is recorded.
@@ -25,8 +25,8 @@
 - [Docs](https://docs.hellosaasy.ai): Product documentation and guides.
 - [Features](https://hellosaasy.ai/features): Detailed walkthrough of health scoring, alerts, AI CFO briefs, and integrations.
 - [Pricing](https://hellosaasy.ai/pricing): Plan tiers ($49/$199/$399 monthly; Ask SaaSy AI starts on Growth), included AI credits (500 / 2,000 / 5,000), $25 packs of 2,000 extra credits, and the union add-on.
-- [For unions](https://hellosaasy.ai/unions): Dues checkoff rules, CBA wage scales, Taft-Hartley fringe, WH-347 certified payroll from entered hours, and NACHA files for fringe funds.
-- [For contractors](https://hellosaasy.ai/contractors): Bid-to-invoice on one record, compliance deadlines, certified payroll reports when needed.
+- [For unions](https://hellosaasy.ai/unions): Dues checkoff rules, CBA wage scales, Taft-Hartley fringe, and NACHA files for fringe funds.
+- [For contractors](https://hellosaasy.ai/contractors): Bid-to-invoice on one record, compliance deadlines.
 - [For agencies](https://hellosaasy.ai/agencies): Multi-client agency mode, billable time to invoice, contracts + eSign, client health scores.
 - [For field service](https://hellosaasy.ai/field-service): Quote-to-cash, license/insurance tracking, hiring, and employee payroll records.
 - [Integrations](https://hellosaasy.ai/integrations): Stripe, QuickBooks Online, Slack, Gmail, Microsoft 365, calendar sync, Twilio, Plaid bank linking, and webhooks/API (ADP, Gusto, BambooHR and Rippling coming soon) available today; HubSpot, Salesforce, Intercom, and Jira coming soon.

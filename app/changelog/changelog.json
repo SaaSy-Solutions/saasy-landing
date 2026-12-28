@@ -3407,11 +3407,11 @@
         },
         {
           "type": "feature",
-          "text": "Employee payroll records with W-4 details, and certified payroll reports for prevailing-wage jobs. Payroll runs are coming to Scale."
+          "text": "Employee payroll records with W-4 details. Payroll runs are coming to Scale."
         },
         {
           "type": "feature",
-          "text": "Union & labor compliance: certified payroll with per-fund Taft-Hartley fringe remittance and an OLMS LM-2 financial-reports connector."
+          "text": "Union & labor compliance: per-fund Taft-Hartley fringe remittance and an OLMS LM-2 financial-reports connector."
         },
         {
           "type": "feature",

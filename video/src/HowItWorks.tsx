@@ -68,7 +68,7 @@ const steps: {
     index: "04",
     title: "Stay compliant,",
     highlight: "get paid",
-    body: "WH-347 certified payroll from your hours, and filing deadlines tracked before they bite.",
+    body: "Filing deadlines tracked before they bite, and invoices that get chased.",
     screenshot: "screenshots/business-health.png",
     callout: { label: "Compliance checks tracked", top: "60%", left: "49%", arrow: "up" },
   },
