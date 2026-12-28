@@ -41,7 +41,6 @@ export const metadata: Metadata = {
     "business operating system",
     "CRM",
     "compliance",
-    "certified payroll",
     "union dues",
     "customer health scoring",
   ],

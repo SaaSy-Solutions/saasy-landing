@@ -84,9 +84,9 @@ const CAPABILITIES: Capability[] = [
   },
   {
     icon: <IconLedger />,
-    title: "Payroll records and certified payroll",
+    title: "Payroll records",
     description:
-      "Employee payroll records on every plan, and WH-347 certified payroll from the hours you enter on every paid plan. Payroll runs are coming to Scale.",
+      "Employee payroll records on every plan. Payroll runs are coming to Scale.",
     span: "md:col-span-2",
   },
   {

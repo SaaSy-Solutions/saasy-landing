@@ -98,13 +98,6 @@ const STACK: StackGroup[] = [
           "Coming soon: if payroll history lives elsewhere, we will connect " +
           "to it rather than making you migrate on day one.",
       },
-      {
-        name: "LCPtracker",
-        why:
-          "Certified payroll exports formatted for the compliance " +
-          "portal public-works contractors already file into, with the " +
-          "union add-on.",
-      },
     ],
   },
   {
@@ -133,10 +126,6 @@ const BUNDLED = [
   {
     name: "Grant discovery",
     body: "Grants your business fits, scored and AI-drafted — a service other vendors sell separately.",
-  },
-  {
-    name: "Certified payroll",
-    body: "WH-347 reports for prevailing-wage work, built from the hours you enter.",
   },
 ];
 

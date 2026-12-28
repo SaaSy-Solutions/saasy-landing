@@ -6,8 +6,8 @@ import { MarketingFooter } from "../components/MarketingFooter";
 import { UnionPricing } from "./UnionPricing";
 
 const DESCRIPTION =
-  "Union dues rules, CBA wage scales, Taft-Hartley fringe reports, and " +
-  "WH-347 certified payroll from the hours you enter. Built for " +
+  "Union dues rules, CBA wage scales, and Taft-Hartley fringe " +
+  "reports. Built for " +
   "unionized employers and prevailing-wage contractors.";
 
 export const metadata: Metadata = {
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     url: "https://hellosaasy.ai/unions",
     siteName: "Hello SaaSy",
     type: "website",
-    images: [ogImage("unions")],
+    images: [ogImage("home")],
   },
   twitter: {
     card: "summary_large_image",
     title: "Union & Labor Compliance | Hello SaaSy",
     description: DESCRIPTION,
-    images: [ogImage("unions").url],
+    images: [ogImage("home").url],
   },
 };
 
@@ -57,12 +57,6 @@ const CAPABILITIES: UnionCapability[] = [
     body:
       "Health & welfare, pension, and apprenticeship contributions calculated from the hours you enter and reported per trust fund. Each fund gets its own remittance report, not a lump you have to split by hand.",
     detail: "Per-fund remittance reports (CSV and PDF)",
-  },
-  {
-    title: "WH-347 certified payroll from your hours",
-    body:
-      "Enter the week's hours, classifications, rates, and deductions against the project's wage determination, and SaaSy builds the WH-347 report as a CSV for you to review and certify. It is included with every paid plan.",
-    detail: "LCPtracker export with this add-on",
   },
   {
     title: "NACHA files for fringe funds",
@@ -112,19 +106,16 @@ export default function UnionsPage(): React.ReactElement {
             className="text-4xl leading-[1.1] font-extrabold
               tracking-tight text-white sm:text-6xl"
           >
-            Certified payroll without the{" "}
+            Dues and fringe without the{" "}
             <span className="accent-word">Sunday spreadsheet</span>
           </h1>
           <p
             className="mx-auto mt-6 max-w-2xl text-lg
               leading-relaxed text-saasy-muted sm:text-xl"
           >
-            Dues checkoff rules, CBA wage scales, Taft-Hartley
-            fringe, and WH-347 certified payroll from the hours you
-            enter. For the employers and contractors who remit, and
+            Dues checkoff rules, CBA wage scales, and Taft-Hartley
+            fringe from the hours you enter. For the employers and contractors who remit, and
             the locals who have to reconcile what arrives.
-            Certified payroll is included with every paid plan; the
-            add-on covers dues and fringe.
           </p>
           <div
             className="mt-10 flex flex-col items-center
@@ -186,11 +177,11 @@ export default function UnionsPage(): React.ReactElement {
           <div className="mx-auto max-w-6xl px-6">
             <div className="max-w-2xl">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                Five jobs off your payroll desk's plate
+                Four jobs off your payroll desk's plate
               </h2>
               <p className="mt-4 text-lg text-saasy-muted">
                 Classifications and wage rates are set once, so
-                fringe and certified payroll work from the same
+                fringe and retro pay work from the same
                 figures.
               </p>
             </div>
@@ -223,44 +214,6 @@ export default function UnionsPage(): React.ReactElement {
           </div>
         </section>
 
-        {/* ─────────── Evidence: the WH-347, rendered ─────────── */}
-        <section className="border-t border-saasy-border py-24 sm:py-32">
-          <div className="mx-auto max-w-3xl px-6">
-            <div>
-              <h2 className="text-3xl font-bold text-white sm:text-4xl">
-                This is a real WH-347 report
-              </h2>
-              <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
-                Not a mockup: a WH-347 certified payroll report
-                built inside SaaSy. Six workers across four
-                classifications on a Caltrans corridor job, with
-                Saturday overtime and dues checkoff in the
-                deductions. The add-on's apprentice-ratio check also
-                caught a violation on it before it could reach a
-                compliance officer.
-              </p>
-              <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:gap-6">
-                <a
-                  href="/downloads/sample-wh347.csv"
-                  download
-                  className="text-sm font-medium text-saasy-pink-soft
-                    underline transition-colors hover:text-white"
-                >
-                  Download this report&rsquo;s WH-347 export (CSV) &rarr;
-                </a>
-              </div>
-              <p className="mt-2 max-w-md text-xs text-saasy-muted">
-                The CSV is the exact file the Download button produces
-                in the app. Open it in Excel and check the math.
-                SSNs are blank in this sample. The app
-                does not fill in the last four digits the
-                WH-347 asks for yet, so add them before
-                you certify.
-              </p>
-            </div>
-          </div>
-        </section>
-
         {/* ─────────── Pricing ─────────── */}
         <UnionPricing />
 
@@ -281,20 +234,12 @@ export default function UnionsPage(): React.ReactElement {
                   def: "On government-funded construction, you must pay at least the wage the government publishes for each trade in that county. Davis-Bacon is the federal law; most states have their own version. The published rates arrive as a \u201cwage determination\u201d attached to the bid.",
                 },
                 {
-                  term: "WH-347",
-                  def: "The federal certified-payroll form. Every week, for every worker on the job: hours per day, classification, rate, gross, deductions, net, signed under penalty of perjury. Miss one and the payments on the whole job can be withheld.",
-                },
-                {
                   term: "Dues checkoff",
                   def: "Deducting union dues from a member's paycheck and sending them to the local, but only for members with a signed authorization card on file. Flat amounts, a percent of wages, or cents per hour, depending on the CBA.",
                 },
                 {
                   term: "Taft-Hartley fringe funds",
                   def: "Health & welfare, pension, and apprenticeship money that doesn't go to the worker directly. It goes to jointly-managed trust funds, per hour worked, each fund with its own remittance report and deadline.",
-                },
-                {
-                  term: "LCPtracker",
-                  def: "The compliance portal many public agencies require contractors to upload certified payroll into. If your payroll system can't export to it, someone retypes every line.",
                 },
                 {
                   term: "NACHA file",
@@ -346,8 +291,7 @@ export default function UnionsPage(): React.ReactElement {
               employers one at a time, founder-led. You won&rsquo;t
               find a logo wall here yet. You&rsquo;ll find the
               engineers who built the add-on on your onboarding
-              calls, and a certified payroll report you can inspect
-              line by line above. If that trade works for you,
+              calls. If that trade works for you,
               we&rsquo;ll earn the logo wall together.
             </p>
           </div>
@@ -365,7 +309,7 @@ export default function UnionsPage(): React.ReactElement {
             <p className="mx-auto mt-4 max-w-xl text-lg text-saasy-muted">
               Attach your agreement right on the form, add your
               headcount, and we&rsquo;ll return a same-day quote with
-              your own dues, fringe, and certified payroll mapped out.
+              your own dues and fringe mapped out.
             </p>
             <a
               href="https://app.hellosaasy.ai/contact-sales?topic=union-add-on"

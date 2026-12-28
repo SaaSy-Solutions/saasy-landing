@@ -41,7 +41,7 @@ const ogPages = [
   { name: "compare", props: { eyebrow: "Compare", title: "SaaSy vs the", highlight: "alternatives" } },
   { name: "services", props: { eyebrow: "Services", title: "Custom automations &", highlight: "consulting" } },
   { name: "blog", props: { eyebrow: "Blog", title: "Ideas for", highlight: "building smarter" } },
-  { name: "unions", props: { eyebrow: "Union & Labor Compliance", title: "Certified payroll without the", highlight: "Sunday spreadsheet" } },
+  { name: "unions", props: { eyebrow: "Union & Labor Compliance", title: "Dues and fringe without the", highlight: "Sunday spreadsheet" } },
   { name: "contact", props: { eyebrow: "Contact", title: "Talk to a", highlight: "human" } },
 ];
 
