@@ -150,7 +150,7 @@ export function PricingPageClient(): React.ReactElement {
             These ship as standalone products elsewhere. In SaaSy they
             come with every paid plan, at no extra charge.
           </p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
               {
                 name: "SaaSy eSign",

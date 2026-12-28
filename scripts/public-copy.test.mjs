@@ -66,13 +66,15 @@ test("the onboarding post does not advertise an onboarding module", () => {
 });
 
 // Remove with the revert once the saved-report fix is live and checked.
-test("no page offers the WH-347 report", () => {
+// check-built-claims.mjs checks the assembled pages; this catches the sources early.
+test("no source offers the WH-347 report", () => {
   for (const file of [
     "app/HomeClient.tsx", "app/components/BreathingPanel.tsx", "app/components/WhoItsFor.tsx",
     "app/contractors/page.tsx", "app/unions/page.tsx", "app/pricing/PricingClient.tsx",
     "app/partners/page.tsx", "app/integrations/page.tsx", "app/layout.tsx",
-    "public/llms.txt", "video/src/HowItWorks.tsx",
+    "app/changelog/changelog.json", "public/llms.txt", "video/src/HowItWorks.tsx",
   ]) {
-    assert.doesNotMatch(read(file), /WH-?347|certified payroll|LCPtracker export/i, file);
+    const joined = read(file).replace(/["']\s*\+\s*["']/g, "");
+    assert.doesNotMatch(joined, /WH-?347|certified payroll|LCPtracker export/i, file);
   }
 });
