@@ -123,7 +123,9 @@ export const RemotionRoot: React.FC = () => {
         id="FeatureClip"
         component={FeatureClip}
         schema={featureClipSchema}
-        defaultProps={featureClips.health}
+        // churn has no stat: --props merge over these, so a default stat would
+        // show on every clip.
+        defaultProps={featureClips.churn}
         durationInFrames={180}
         fps={30}
         width={1200}

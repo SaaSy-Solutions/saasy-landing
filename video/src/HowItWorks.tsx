@@ -44,15 +44,15 @@ const steps: {
     index: "01",
     title: "Connect your",
     highlight: "business",
-    body: "Email, calendar, Stripe, Slack — SaaSy pulls your whole back office into one place in minutes.",
+    body: "Email, calendar, Stripe: SaaSy pulls your whole back office into one place in minutes.",
     screenshot: "screenshots/integrations.png",
-    callout: { label: "Connected in minutes", top: "16%", left: "30%", arrow: "up" },
+    callout: { label: "Stripe connects here", top: "28%", left: "18%", arrow: "down" },
   },
   {
     index: "02",
     title: "Run it all in",
     highlight: "one place",
-    body: "CRM, projects, books, and payroll on one dashboard — instead of six subscriptions that don't talk.",
+    body: "CRM, projects, books, and compliance on one dashboard, not six subscriptions that don't talk.",
     screenshot: "screenshots/dashboard-hero.png",
     callout: { label: "One login, whole business", top: "40%", left: "28%", arrow: "down" },
   },
@@ -60,17 +60,17 @@ const steps: {
     index: "03",
     title: "Agents do the",
     highlight: "busywork",
-    body: "Ask SaaSy watches deadlines, scores customers, and drafts the follow-up — then tells you what it did.",
+    body: "Ask SaaSy watches deadlines, scores customers, and drafts the follow-up, then tells you what it did.",
     screenshot: "screenshots/ask-saasy.png",
-    callout: { label: "Work done, not just charted", top: "18%", left: "32%", arrow: "up" },
+    callout: { label: "Ask in plain English", top: "42%", left: "10%", arrow: "left" },
   },
   {
     index: "04",
     title: "Stay compliant,",
     highlight: "get paid",
-    body: "Native payroll in 41 states plus DC, certified payroll for government work, and filings tracked before they bite.",
-    screenshot: "screenshots/wh347-certified-payroll.png",
-    callout: { label: "Payroll built in", top: "36%", left: "30%", arrow: "up" },
+    body: "Filing deadlines tracked before they bite, and invoices that get chased.",
+    screenshot: "screenshots/business-health.png",
+    callout: { label: "Compliance checks tracked", top: "60%", left: "49%", arrow: "up" },
   },
 ];
 
@@ -118,7 +118,7 @@ const Intro: React.FC = () => {
           How <AccentText style={{ fontSize: 84 }}>SaaSy</AccentText> works
         </div>
         <Caption enterAt={24} hold style={{ marginTop: 24, fontSize: 38, color: COLORS.muted }}>
-          Your whole back office, run by one platform — in four steps
+          Your whole back office, run by one platform in four steps
         </Caption>
       </div>
     </AbsoluteFill>

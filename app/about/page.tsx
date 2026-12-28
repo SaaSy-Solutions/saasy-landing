@@ -122,7 +122,7 @@ export default function AboutPage(): React.ReactElement {
                 , a woman-owned consulting shop that builds and runs
                 automation for small businesses. The platform is the
                 tooling we kept rebuilding for clients — customer
-                records, invoicing, payroll, compliance calendars,
+                records, invoicing, payroll records, compliance calendars,
                 hiring — finally shipped as one system instead of
                 five engagements.
               </p>
@@ -216,7 +216,7 @@ export default function AboutPage(): React.ReactElement {
               </a>{" "}
               ·{" "}
               <a
-                href="https://www.linkedin.com/company/saasy-solutions"
+                href="https://www.linkedin.com/company/saasysolutions"
                 className="text-saasy-pink-soft underline
                   transition-colors hover:text-white"
               >

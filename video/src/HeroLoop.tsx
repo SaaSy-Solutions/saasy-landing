@@ -194,14 +194,14 @@ const SceneDashboard: React.FC = () => {
     <Center style={{ flexDirection: "column", gap: 0 }}>
       <ScreenshotCard src="screenshots/dashboard-hero.png" width={1020} enterAt={0}>
         <Callout
-          label="6 customers at risk this week"
-          top="40%"
-          left="30%"
-          arrow="down"
+          label="2 customers at risk"
+          top="35%"
+          left="36%"
+          arrow="up"
           enterAt={28}
         />
         {/* Matches the Avg Health Score in the reshot dashboard-hero.png */}
-        <FloatingStat label="Avg. health" to={51} suffix="" enterAt={44} />
+        <FloatingStat label="Avg. health" to={57} suffix="" enterAt={44} />
       </ScreenshotCard>
       <Caption enterAt={60} style={{ marginTop: 40, fontSize: 36, fontWeight: 600 }}>
         See customer health the moment it changes
@@ -226,8 +226,8 @@ const FloatingStat: React.FC<{
     <div
       style={{
         position: "absolute",
-        top: "12%",
-        right: "6%",
+        top: "5%",
+        right: "4%",
         background: `${COLORS.card}f2`,
         border: `1px solid ${COLORS.border}`,
         borderRadius: 18,
@@ -254,10 +254,10 @@ const SceneChurn: React.FC = () => {
     <Center style={{ flexDirection: "column" }}>
       <ScreenshotCard src="screenshots/churn-alerts.png" width={1020} enterAt={0}>
         <Callout
-          label="Churn caught before it happens"
-          top="20%"
-          left="34%"
-          arrow="up"
+          label="Critical risk, flagged"
+          top="52%"
+          left="52%"
+          arrow="down"
           enterAt={30}
         />
       </ScreenshotCard>

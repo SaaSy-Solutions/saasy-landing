@@ -1,5 +1,6 @@
 "use client";
 
+import { CurrentYear } from "./CurrentYear";
 import Link from "next/link";
 import { FooterEmailCapture } from "./EmailCapture";
 import {
@@ -186,7 +187,7 @@ export function MarketingFooter(): React.ReactElement {
             className="mt-4 text-center text-saasy-muted text-sm
               [&>*]:mx-auto"
           >
-            &copy; 2023&ndash;2026 SaaSy. A product by{" "}
+            &copy; 2023&ndash;<CurrentYear /> SaaSy. A product by{" "}
             <a
               href="https://saasysolutionsllc.com"
               className="hover:text-white transition-colors"

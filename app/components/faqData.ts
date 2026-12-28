@@ -17,23 +17,23 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "What is Hello SaaSy, and who is it for?",
     answer:
-      "Hello SaaSy is a back-office platform for small and mid-sized businesses, built by SaaSy Solutions LLC. It is made for owner-operators of contractors and construction GCs, unions and labor organizations, agencies and professional services firms, and field service companies. One record carries a won deal through delivery, invoicing, and payment, with compliance tracking, payroll, and an AI assistant on the same system.",
+      "Hello SaaSy is a back-office platform for small and mid-sized businesses, built by SaaSy Solutions LLC. It is made for owner-operators of contractors and construction GCs, unions and labor organizations, agencies and professional services firms, and field service companies. One record carries a won deal through delivery, invoicing, and payment, with compliance tracking, payroll records, and an AI assistant on the same system.",
   },
   {
     question: "What's included at each price?",
     answer:
-      `Starter is $${starter}/month: 1 business, 3 team seats, the compliance tracker, CRM for up to 1,000 contacts, the daily briefing, email alerts, and 500 AI credits a month. Growth is $${growth}/month: up to 5 businesses, 10 seats, 10,000 contacts, native payroll in 41 states + DC, Ask SaaSy AI guidance with 2,000 credits, Slack alerts, and API access. Scale is $${scale}/month: unlimited businesses, advanced analytics, priority support, custom automations, and 5,000 credits. Annual billing saves about 20%.`,
+      `Starter is $${starter}/month: 1 business, 3 team seats, the compliance tracker, CRM for up to 1,000 contacts, the daily briefing, email alerts, and 500 AI credits a month. Growth is $${growth}/month: up to 5 businesses, 10 seats, 10,000 contacts, Ask SaaSy AI guidance with 2,000 credits, Slack alerts, and API access. Scale is $${scale}/month: unlimited businesses, advanced analytics, priority support, custom automations, and 5,000 credits. Payroll runs are coming to Scale. Annual billing saves about 20%.`,
   },
   {
     question: "Is Hello SaaSy live, or still in beta?",
     answer:
-      "Both. Hello SaaSy is in open beta: the product is live and anyone can sign up for the 14-day trial today. Beta means we are building alongside our first customers and shipping their feedback quickly, and native payroll is offered on Growth as a beta perk.",
+      "Both. Hello SaaSy is in open beta: the product is live and anyone can sign up for the 14-day trial today. Beta means we are building alongside our first customers and shipping their feedback quickly.",
   },
   {
     question:
       "How is it different from point tools like QuickBooks or Jobber?",
     answer:
-      "Point tools each do one job well: QuickBooks for accounting, Jobber for field service, a separate CRM, a separate payroll provider. Hello SaaSy keeps the deal, the job, the invoice, the payment, and the compliance deadlines on one record, so nothing gets re-typed between tools. It does not do estimating or takeoffs, and whether you keep a separate ledger is a call to make with your accountant.",
+      "Point tools each do one job well: QuickBooks for accounting, Jobber for field service, and a separate CRM. Hello SaaSy keeps the deal, the job, the invoice, the payment, and the compliance deadlines on one record, so nothing gets re-typed between tools. It does not do estimating or takeoffs, and whether you keep a separate ledger is a call to make with your accountant.",
   },
   {
     question: "Does the CRM talk to delivery and billing?",

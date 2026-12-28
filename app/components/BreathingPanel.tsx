@@ -11,7 +11,6 @@ const FEED = [
   'Won deal → delivery project · Rivera Roofing',
   'Invoice paid · INV-0042 · deal marked Paid',
   'Flagged churn risk · Delgado HVAC',
-  'Filed WH-347 certified payroll · Local 412',
 ];
 
 /**

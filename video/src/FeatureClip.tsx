@@ -89,7 +89,7 @@ export const FeatureClip: React.FC<FeatureClipProps> = ({ screenshot, callout, s
             <div
               style={{
                 position: "absolute",
-                top: "8%",
+                top: "3%",
                 right: "5%",
                 background: `${COLORS.dark}f2`,
                 border: `1px solid ${COLORS.border}`,
@@ -119,19 +119,19 @@ export const FeatureClip: React.FC<FeatureClipProps> = ({ screenshot, callout, s
 export const featureClips: Record<string, FeatureClipProps> = {
   health: {
     screenshot: "screenshots/dashboard-hero.png",
-    callout: { label: "6 at risk this week", top: "40%", left: "28%", arrow: "down" },
-    stat: { label: "Avg. health", to: 82, suffix: "" },
+    callout: { label: "2 customers at risk", top: "35%", left: "35%", arrow: "up" },
+    stat: { label: "Avg. health", to: 57, suffix: "" },
   },
   churn: {
     screenshot: "screenshots/churn-alerts.png",
-    callout: { label: "Acted on in time", top: "18%", left: "32%", arrow: "up" },
+    callout: { label: "Critical risk, flagged", top: "52%", left: "52%", arrow: "down" },
   },
   ask: {
     screenshot: "screenshots/ask-saasy.png",
-    callout: { label: "Plain-English answers", top: "26%", left: "8%", arrow: "left" },
+    callout: { label: "Ask in plain English", top: "42%", left: "14%", arrow: "left" },
   },
   customer: {
     screenshot: "screenshots/customer-detail.png",
-    callout: { label: "The full story, one click", top: "20%", left: "30%", arrow: "up" },
+    callout: { label: "Health, on the record", top: "14%", left: "52%", arrow: "right" },
   },
 };

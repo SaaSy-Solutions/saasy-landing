@@ -1,3 +1,4 @@
+import { CurrentYear } from "../components/CurrentYear";
 import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -174,7 +175,7 @@ export default function SmsConsentPage() {
         {/* Footer */}
         <footer className="mt-16 border-t border-saasy-border pt-8">
           <p className=" text-sm text-saasy-muted">
-            &copy; 2023–2026 SaaSy Solutions LLC. All rights reserved.
+            &copy; 2023–<CurrentYear /> SaaSy Solutions LLC. All rights reserved.
           </p>
           <div className="mt-3 flex gap-6">
             <Link

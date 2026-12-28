@@ -98,12 +98,6 @@ const STACK: StackGroup[] = [
           "Coming soon: if payroll history lives elsewhere, we will connect " +
           "to it rather than making you migrate on day one.",
       },
-      {
-        name: "LCPtracker",
-        why:
-          "Certified payroll exports formatted for the compliance " +
-          "portal public-works contractors already file into.",
-      },
     ],
   },
   {
@@ -132,10 +126,6 @@ const BUNDLED = [
   {
     name: "Grant discovery",
     body: "Grants your business fits, scored and AI-drafted — a service other vendors sell separately.",
-  },
-  {
-    name: "Certified payroll",
-    body: "WH-347 reports for prevailing-wage work, generated from your normal runs.",
   },
 ];
 
@@ -237,7 +227,7 @@ export default function PartnersPage(): React.ReactElement {
               These ship as standalone products at other vendors. In
               SaaSy they come with every paid plan, at no extra charge.
             </p>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2">
+            <div className="mt-10 grid gap-6 sm:grid-cols-3">
               {BUNDLED.map((item) => (
                 <div
                   key={item.name}

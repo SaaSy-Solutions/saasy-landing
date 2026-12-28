@@ -52,7 +52,7 @@ export const SocialAd: React.FC<SocialAdProps> = () => {
           src="screenshots/dashboard-hero.png"
           width={shotWidth}
           caption="See customer health in real time"
-          callout={{ label: "6 at risk this week", top: "40%", left: "26%", arrow: "down" }}
+          callout={{ label: "2 customers at risk", top: "35%", left: "34%", arrow: "up" }}
         />
       </Sequence>
       <Sequence from={210} durationInFrames={120} layout="none">
@@ -60,7 +60,7 @@ export const SocialAd: React.FC<SocialAdProps> = () => {
           src="screenshots/churn-alerts.png"
           width={shotWidth}
           caption="Catch churn before it happens"
-          callout={{ label: "Acted on in time", top: "18%", left: "30%", arrow: "up" }}
+          callout={{ label: "Critical risk, flagged", top: "52%", left: "51%", arrow: "down" }}
         />
       </Sequence>
       <Sequence from={330} durationInFrames={120} layout="none">

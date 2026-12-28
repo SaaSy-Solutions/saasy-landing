@@ -14,6 +14,7 @@ on:
     branches: ["main"]
     paths:
       - "app/changelog/changelog.json"
+      - "app/changelog/whatsNewName.mjs"
       - "video/src/WhatsNew.tsx"
       - "video/src/brand/**"
   workflow_dispatch:
@@ -46,17 +47,12 @@ jobs:
       - name: Render WhatsNew at content-addressed filename
         run: |
           set -euo pipefail
-          # Content-addressed name: whats-new-<version>-<fnv1a of latest 3
-          # entries>.mp4. Must match app/changelog/page.tsx exactly.
-          NAME=$(node -e '
-            const d = require("../app/changelog/changelog.json");
-            const fnv1a = (s) => {
-              let h = 2166136261;
-              for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
-              return (h >>> 0).toString(36);
-            };
-            const rev = fnv1a(JSON.stringify(d.entries.slice(0, 3)));
-            process.stdout.write(`whats-new-${d.entries[0].version}-${rev}.mp4`);
+          # Content-addressed name, from the same helper app/changelog/page.tsx uses.
+          NAME=$(node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            import { whatsNewName } from "../app/changelog/whatsNewName.mjs";
+            const d = JSON.parse(readFileSync("../app/changelog/changelog.json", "utf8"));
+            process.stdout.write(whatsNewName(d.entries));
           ')
           echo "Rendering ${NAME}"
           mkdir -p out
