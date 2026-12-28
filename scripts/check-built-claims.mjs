@@ -2,7 +2,7 @@
 // the assembled output (pages, metadata, page data, llms.txt), so a sentence
 // split across source strings is still found. Remove with the revert once the
 // saved-report fix is live and checked.
-import { readdirSync, readFileSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.argv[2] ?? "out";
@@ -14,6 +14,7 @@ let checked = 0;
 const found = [];
 for (const name of readdirSync(root, { recursive: true })) {
   if (!/\.(html|txt|json|xml|csv)$/.test(name)) continue;
+  if (!statSync(join(root, name)).isFile()) continue;
   checked++;
   let text = readFileSync(join(root, name), "utf8").replaceAll("<!-- -->", "");
   for (const allowed of ALLOWED) text = text.replaceAll(allowed, "");
