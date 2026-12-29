@@ -10,13 +10,13 @@ const DESCRIPTION =
   "the same system.";
 
 export const metadata: Metadata = {
-  title: "For Field Service — Hello SaaSy",
+  title: "For Field Service | Hello SaaSy",
   description: DESCRIPTION,
   alternates: {
     canonical: "https://hellosaasy.ai/field-service",
   },
   openGraph: {
-    title: "For Field Service — Hello SaaSy",
+    title: "For Field Service | Hello SaaSy",
     description: DESCRIPTION,
     url: "https://hellosaasy.ai/field-service",
     siteName: "Hello SaaSy",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "For Field Service — Hello SaaSy",
+    title: "For Field Service | Hello SaaSy",
     description: DESCRIPTION,
     images: [ogImage("home").url],
   },
@@ -44,21 +44,21 @@ const JOBS: ServiceJob[] = [
     body:
       "The estimate conversation lives in the pipeline, the won " +
       "deal becomes the job, and the finished job becomes the " +
-      "invoice — sent with a Stripe payment link so the customer " +
+      "invoice, sent with a Stripe payment link so the customer " +
       "can pay from their phone before you leave the driveway.",
     detail: "Deal → job → invoice → paid, one record",
   },
   {
     title: "A briefing, not a dashboard to babysit",
     body:
-      "The morning brief reads the business for you — what came in, " +
-      "what slipped, what needs a call today — delivered by email " +
+      "The morning brief reads the business for you (what came in, " +
+      "what slipped, what needs a call today), delivered by email " +
       "or Slack. Nobody on the crew has to learn a new screen to " +
       "stay informed.",
     detail: "Daily briefing in email or Slack",
   },
   {
-    title: "Licenses, permits, insurance — before they lapse",
+    title: "Licenses, permits, insurance, before they lapse",
     body:
       "Contractor licenses, COIs, permits, and filings sit in a " +
       "tracker with reminders that arrive with enough lead time to " +
@@ -90,15 +90,15 @@ const FAQ_ITEMS = [
   },
   {
     q: "My techs don't sit at computers. How does anyone use this?",
-    a: "The owner and office get the daily briefing and alerts by email or Slack — no dashboard babysitting. Time lands on the job, the invoice builds from it, and the customer pays by link from their own phone.",
+    a: "The owner and office get the daily briefing and alerts by email or Slack. No dashboard babysitting. Time lands on the job, the invoice builds from it, and the customer pays by link from their own phone.",
   },
   {
-    q: "We're small — three trucks. Is this overkill?",
+    q: "We're small: three trucks. Is this overkill?",
     a: "Starter is priced for exactly that size: $49/mo for one business and three seats. The point of the platform is that the office work scales without hiring an office person to run it.",
   },
   {
     q: "Does it do recurring service agreements?",
-    a: "Customer records, invoicing, and reminder-driven follow-ups are all there today. Deep maintenance-agreement scheduling is the kind of feature our beta customers shape — tell us what yours look like and it moves up the list.",
+    a: "Customer records, invoicing, and reminder-driven follow-ups are all there today. Deep maintenance-agreement scheduling is the kind of feature our beta customers shape. Tell us what yours look like and it moves up the list.",
   },
 ];
 
@@ -291,7 +291,7 @@ export default function FieldServicePage(): React.ReactElement {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               SaaSy is in open beta. What&rsquo;s on this page is what
-              ships today — and what&rsquo;s missing (deep dispatch
+              ships today, and what&rsquo;s missing (deep dispatch
               boards, for one) we say plainly above. You&rsquo;ll
               onboard with the people who built it, and your feedback
               lands in the product in days.

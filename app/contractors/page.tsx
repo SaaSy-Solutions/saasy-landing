@@ -6,17 +6,17 @@ import { MarketingFooter } from "../components/MarketingFooter";
 
 const DESCRIPTION =
   "For contractors and construction GCs: win the bid, run the job, " +
-  "invoice from the work, and get paid by link — with license, " +
+  "invoice from the work, and get paid by link, with license, " +
   "permit, and insurance deadlines watched for you.";
 
 export const metadata: Metadata = {
-  title: "For Contractors — Hello SaaSy",
+  title: "For Contractors | Hello SaaSy",
   description: DESCRIPTION,
   alternates: {
     canonical: "https://hellosaasy.ai/contractors",
   },
   openGraph: {
-    title: "For Contractors — Hello SaaSy",
+    title: "For Contractors | Hello SaaSy",
     description: DESCRIPTION,
     url: "https://hellosaasy.ai/contractors",
     siteName: "Hello SaaSy",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "For Contractors — Hello SaaSy",
+    title: "For Contractors | Hello SaaSy",
     description: DESCRIPTION,
     images: [ogImage("home").url],
   },
@@ -43,7 +43,7 @@ const JOBS: ContractorJob[] = [
     title: "Bid it, win it, and the record remembers",
     body:
       "Every prospect sits in one pipeline with a deal score and a " +
-      "next-best-action on the record — so the follow-up after the " +
+      "next-best-action on the record, so the follow-up after the " +
       "walkthrough happens this week, not whenever someone remembers " +
       "the folder.",
     detail: "Deal score + next-best-action on every record",
@@ -61,7 +61,7 @@ const JOBS: ContractorJob[] = [
     body:
       "Turn the deal or the finished phase into a native invoice and " +
       "send a Stripe payment link. When it clears, the payment writes " +
-      "back onto the record — the job shows Paid without a " +
+      "back onto the record: the job shows Paid without a " +
       "spreadsheet reconciliation.",
     detail: "Payment writes back to the deal and the project",
   },
@@ -69,7 +69,7 @@ const JOBS: ContractorJob[] = [
     title: "License and insurance dates, watched",
     body:
       "Contractor licenses, permits, COIs, and filings are tracked " +
-      "with reminders that land while you can still renew — not a " +
+      "with reminders that land while you can still renew, not a " +
       "calendar note you find after the lapse.",
     detail: "Reminders arrive before the deadline, not after",
   },
@@ -82,15 +82,15 @@ const FAQ_ITEMS = [
   },
   {
     q: "Does SaaSy do estimating or takeoffs?",
-    a: "No, and we won't pretend it does. SaaSy picks up the moment you win — the record, the job, the billing, the office deadlines. Keep your estimating tool; you'll stop needing the spreadsheet that follows it.",
+    a: "No, and we won't pretend it does. SaaSy picks up the moment you win: the record, the job, the billing, the office deadlines. Keep your estimating tool; you'll stop needing the spreadsheet that follows it.",
   },
   {
     q: "Does it replace my accountant or QuickBooks?",
-    a: "SaaSy keeps the operational record — deals, jobs, time, invoices, payments — and runs a continuous close that scores how close-ready your books are. Your accountant gets cleaner inputs; whether you keep a separate ledger is a call to make with them.",
+    a: "SaaSy keeps the operational record (deals, jobs, time, invoices, payments) and runs a continuous close that scores how close-ready your books are. Your accountant gets cleaner inputs; whether you keep a separate ledger is a call to make with them.",
   },
   {
     q: "Crews are on the road all day. How does anyone use this?",
-    a: "The daily briefing and alerts come to email or Slack — nobody has to live in a dashboard. Time gets entered against the job, and the invoice builds itself from what's already on the record.",
+    a: "The daily briefing and alerts come to email or Slack. Nobody has to live in a dashboard. Time gets entered against the job, and the invoice builds itself from what's already on the record.",
   },
 ];
 
@@ -170,7 +170,7 @@ export default function ContractorsPage(): React.ReactElement {
                 a spreadsheet and somebody&rsquo;s memory
               </span>
               , this page is for you. If you were looking for a lead
-              database or an estimating tool, it isn&rsquo;t —{" "}
+              database or an estimating tool, it isn&rsquo;t:{" "}
               <Link
                 href="/features"
                 className="text-saasy-pink-soft underline
@@ -192,7 +192,7 @@ export default function ContractorsPage(): React.ReactElement {
               </h2>
               <p className="mt-4 text-lg text-saasy-muted">
                 Everything shares one record, so the number on the
-                invoice is the number on the job — nobody reconciles
+                invoice is the number on the job: nobody reconciles
                 versions at month end.
               </p>
             </div>
