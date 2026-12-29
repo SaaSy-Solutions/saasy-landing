@@ -7,7 +7,7 @@ import { FounderNote } from "../components/FounderNote";
 
 const DESCRIPTION =
   "SaaSy is built by SaaSy Solutions LLC, a woman-owned small " +
-  "business - a founder-led team that started as consultants " +
+  "business — a founder-led team that started as consultants " +
   "running other companies' back offices. Reach the people who " +
   "write the code.";
 
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     url: "https://hellosaasy.ai/about",
     siteName: "Hello SaaSy",
     type: "website",
-    images: [ogImage("about")],
+    images: [ogImage("home")],
   },
   twitter: {
     card: "summary_large_image",
     title: "About — Hello SaaSy",
     description: DESCRIPTION,
-    images: [ogImage("about").url],
+    images: [ogImage("home").url],
   },
 };
 
@@ -39,7 +39,7 @@ const PRINCIPLES = [
     body:
       "Most tools hand you a chart of the problem. SaaSy's agents " +
       "chase the deadline, score the account, and draft the " +
-      "follow-up - then put a number on what it was worth.",
+      "follow-up — then put a number on what it was worth.",
   },
   {
     title: "Honest about where we are",
@@ -121,9 +121,9 @@ export default function AboutPage(): React.ReactElement {
                 </a>
                 , a woman-owned consulting shop that builds and runs
                 automation for small businesses. The platform is the
-                tooling we kept rebuilding for clients - customer
-                records, invoicing, payroll, compliance calendars,
-                hiring - finally shipped as one system instead of
+                tooling we kept rebuilding for clients — customer
+                records, invoicing, payroll records, compliance calendars,
+                hiring — finally shipped as one system instead of
                 five engagements.
               </p>
               <p>
@@ -174,7 +174,7 @@ export default function AboutPage(): React.ReactElement {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-saasy-muted">
               Product questions, fit questions, or a second opinion on
-              your current stack - the same people answer all three.
+              your current stack — the same people answer all three.
             </p>
             <div
               className="mt-8 flex flex-col items-center
@@ -216,7 +216,7 @@ export default function AboutPage(): React.ReactElement {
               </a>{" "}
               ·{" "}
               <a
-                href="https://www.linkedin.com/company/saasy-solutions"
+                href="https://www.linkedin.com/company/saasysolutions"
                 className="text-saasy-pink-soft underline
                   transition-colors hover:text-white"
               >

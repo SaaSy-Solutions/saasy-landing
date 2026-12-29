@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { H, LegalDoc, P } from "../components/LegalDoc";
@@ -6,6 +7,11 @@ export const metadata: Metadata = {
   title: "Acceptable Use Policy | Hello SaaSy",
   description: "What you may not do with SaaSy.",
   alternates: { canonical: "https://hellosaasy.ai/acceptable-use" },
+  ...socialMeta(
+    "Acceptable Use Policy | Hello SaaSy",
+    "What you may not do with SaaSy.",
+    "/acceptable-use",
+  ),
 };
 
 export default function AcceptableUsePage() {

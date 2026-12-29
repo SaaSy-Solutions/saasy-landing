@@ -33,7 +33,13 @@ export const Callout: React.FC<{
         scale: interpolate(p, [0, 1], [0.9, 1]),
         display: "flex",
         flexDirection:
-          arrow === "up" ? "column-reverse" : arrow === "down" ? "column" : "row",
+          arrow === "up"
+            ? "column-reverse"
+            : arrow === "down"
+              ? "column"
+              : arrow === "right"
+                ? "row-reverse" // glyph on the left, pointing left
+                : "row",
         alignItems: "center",
         gap: 6,
       }}

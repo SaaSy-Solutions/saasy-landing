@@ -23,7 +23,7 @@ const plans: {
 }[] = [
   { id: 'starter', name: 'Starter', offer: 'Free for the first 90 days', promotionalPrice: '$0', regularPrice: '$49', includes: '1 business · 3 team seats · CRM & compliance' },
   { id: 'growth', name: 'Growth', offer: '50% off for the first 90 days', promotionalPrice: '$99.50', regularPrice: '$199', includes: 'Up to 5 businesses · 10 team seats · Ask SaaSy' },
-  { id: 'scale', name: 'Scale', offer: '50% off for the first 90 days', promotionalPrice: '$199.50', regularPrice: '$399', includes: 'Unlimited businesses & seats · Dedicated onboarding' },
+  { id: 'scale', name: 'Scale', offer: '50% off for the first 90 days', promotionalPrice: '$199.50', regularPrice: '$399', includes: 'Unlimited businesses & seats · Priority support' },
 ];
 
 export function SmallBusinessSaturday({

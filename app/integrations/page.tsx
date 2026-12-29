@@ -85,7 +85,7 @@ const integrations: Integration[] = [
     name: 'ADP',
     category: 'Payroll & HRIS',
     description:
-      'Sync payroll and employee data from ADP so certified payroll, dues, and labor compliance run on real numbers, not re-keyed spreadsheets.',
+      'Sync payroll and employee data from ADP so dues and labor compliance run on real numbers, not re-keyed spreadsheets.',
     status: 'Coming Soon',
   },
   {

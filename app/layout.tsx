@@ -22,8 +22,8 @@ const poppins = Poppins({
 
 const DESCRIPTION =
   "The CRM that closes the loop: win the deal, deliver the work, " +
-  "invoice, and see payment land back on the record. Plus payroll, " +
-  "compliance, and customer intelligence for contractors, unions, " +
+  "invoice, and see payment land back on the record. Plus " +
+  "compliance and customer intelligence for contractors, unions, " +
   "and service firms.";
 
 export const metadata: Metadata = {
@@ -41,7 +41,6 @@ export const metadata: Metadata = {
     "business operating system",
     "CRM",
     "compliance",
-    "certified payroll",
     "union dues",
     "customer health scoring",
   ],

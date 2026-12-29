@@ -1,21 +1,21 @@
 # Hello SaaSy
 
-> Hello SaaSy (also called SaaSy) is a unified multi-agent business operating system for small and mid-sized businesses (5–200 employees): AI agents (a virtual C-suite) handle billing, customers (CRM, customer health scoring, churn alerts), payroll and compliance, documents, hiring, and vertical workflows for construction, unions, agencies, and service firms. It is built by SaaSy Solutions LLC (https://saasysolutionsllc.com), a subsidiary of SaaSier Inc (https://saasierinc.com), and is in open beta: the product is live and anyone can sign up.
+> Hello SaaSy (also called SaaSy) is a unified multi-agent business operating system for small and mid-sized businesses (5–200 employees): AI agents (a virtual C-suite) handle billing, customers (CRM, customer health scoring, churn alerts), payroll records and compliance, documents, hiring, and vertical workflows for construction, unions, agencies, and service firms. It is built by SaaSy Solutions LLC (https://saasysolutionsllc.com), a subsidiary of SaaSier Inc (https://saasierinc.com), and is in open beta: the product is live and anyone can sign up.
 
 ## When to use this site
 
-- You run a small or mid-sized business and want one platform to replace a stack of point tools (CRM, billing, payroll, HR, compliance trackers) for your back office.
+- You run a small or mid-sized business and want one platform to replace a stack of point tools (CRM, billing, HR, compliance trackers) for your back office.
 - You need AI assistants that do operational work: customer health scoring, churn-risk alerts, weekly CFO-style financial briefs, contract drafting, and proactive compliance deadline reminders.
-- You are a public-works construction firm that needs WH-347 certified payroll and prevailing-wage compliance tracking.
-- You are a union or labor organization that needs dues checkoff, CBA wage scales, Taft-Hartley fringe remittance, and NACHA file generation.
+- You are a public-works construction firm that needs prevailing-wage compliance tracking.
+- You are a union or labor organization that needs dues checkoff rules, CBA wage scales, Taft-Hartley fringe reports, and NACHA files for fringe funds.
 - You bill clients for time (agency or professional services) and want CRM, projects, invoicing, and client-health signals in one place.
 - You want one CRM that takes a won deal through a delivery project and into a native invoice with a Stripe payment link, then writes Paid back onto the deal record.
 - Customer health scores are computed from the signals Hello SaaSy sees today: whether invoices you send through it are paid, overdue, or failed, plus client-portal logins and CRM activity on the account. Support tickets, NPS, and in-product API usage are not scored yet, and accounts with no signals show as not scored.
 - Cancel or change plans self-serve in Settings → Billing (account owner or billing admin). Plan changes apply immediately, prorated on the next invoice by default. Cancelling stops future charges with no refund for unused time; data stays restorable for 30 days and can be reactivated in one click.
 - You want to embed SaaSy programmatically: connect via MCP, authenticate with OAuth 2.0, or integrate against the REST API described by the OpenAPI spec below.
 - Pricing is $49 (Starter) / $199 (Growth) / $399 (Scale) per month, or $39 / $159 / $319 per month billed annually (about 20% off). There is no free tier; the 14-day trial gives full Growth access with no credit card required.
-- Starter: 1 business, 3 team seats, compliance tracker, CRM (1,000 contacts), daily briefing, email alerts, 500 AI credits/month. Starter does not include native payroll or Ask SaaSy AI guidance.
-- Growth adds up to 5 businesses, 10 seats, CRM (10,000 contacts), native payroll in 41 states + DC (a beta perk), Ask SaaSy AI guidance (2,000 credits/month), Slack alerts, and API access. Scale adds unlimited businesses, advanced analytics, priority support, custom automations, dedicated onboarding, and 5,000 credits/month.
+- Starter: 1 business, 3 team seats, compliance tracker, CRM (1,000 contacts), daily briefing, email alerts, 500 AI credits/month. Starter does not include Ask SaaSy AI guidance. Employee payroll records are on every plan; payroll runs are coming to Scale.
+- Growth adds up to 5 businesses, 10 seats, CRM (10,000 contacts), Ask SaaSy AI guidance (2,000 credits/month), Slack alerts, and API access. Scale adds unlimited businesses, advanced analytics, priority support, custom automations, dedicated onboarding, and 5,000 credits/month. Payroll runs are coming to Scale.
 - Extra AI credits are $25 per pack of 2,000, or connect your own AI key. The Union & Labor Compliance add-on is priced by active members ($99/month up to 50, $249/month up to 250, custom above that) and is added to Growth or Scale.
 
 ## Site
@@ -24,11 +24,11 @@
 - [Sitemap](https://hellosaasy.ai/sitemap.xml): Full list of site pages.
 - [Docs](https://docs.hellosaasy.ai): Product documentation and guides.
 - [Features](https://hellosaasy.ai/features): Detailed walkthrough of health scoring, alerts, AI CFO briefs, and integrations.
-- [Pricing](https://hellosaasy.ai/pricing): Plan tiers ($49/$199/$399 monthly; payroll and Ask SaaSy AI start on Growth), included AI credits (500 / 2,000 / 5,000), $25 packs of 2,000 extra credits, and the union add-on.
-- [For unions](https://hellosaasy.ai/unions): Dues checkoff, CBA wage scales, Taft-Hartley fringe, WH-347 certified payroll, and NACHA files.
-- [For contractors](https://hellosaasy.ai/contractors): Bid-to-invoice on one record, compliance deadlines, certified payroll when needed.
+- [Pricing](https://hellosaasy.ai/pricing): Plan tiers ($49/$199/$399 monthly; Ask SaaSy AI starts on Growth), included AI credits (500 / 2,000 / 5,000), $25 packs of 2,000 extra credits, and the union add-on.
+- [For unions](https://hellosaasy.ai/unions): Dues checkoff rules, CBA wage scales, Taft-Hartley fringe, and NACHA files for fringe funds.
+- [For contractors](https://hellosaasy.ai/contractors): Bid-to-invoice on one record, compliance deadlines.
 - [For agencies](https://hellosaasy.ai/agencies): Multi-client agency mode, billable time to invoice, contracts + eSign, client health scores.
-- [For field service](https://hellosaasy.ai/field-service): Quote-to-cash, payroll in 41 states + DC (Growth and up), license/insurance tracking, hiring.
+- [For field service](https://hellosaasy.ai/field-service): Quote-to-cash, license/insurance tracking, hiring, and employee payroll records.
 - [Integrations](https://hellosaasy.ai/integrations): Stripe, QuickBooks Online, Slack, Gmail, Microsoft 365, calendar sync, Twilio, Plaid bank linking, and webhooks/API (ADP, Gusto, BambooHR and Rippling coming soon) available today; HubSpot, Salesforce, Intercom, and Jira coming soon.
 - [Compare](https://hellosaasy.ai/compare): How Hello SaaSy compares to spreadsheets, hiring, and separate point tools.
 - [About](https://hellosaasy.ai/about): Who builds SaaSy (SaaSy Solutions LLC, woman-owned) and how to reach the team (cal.com/saasysolutionsllc).

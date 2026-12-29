@@ -1,3 +1,4 @@
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PrintButton } from "../components/PrintButton";
@@ -8,6 +9,11 @@ export const metadata: Metadata = {
   description:
     "Data Processing Addendum for SaaSy Solutions LLC customers.",
   alternates: { canonical: "https://hellosaasy.ai/dpa" },
+  ...socialMeta(
+    "Data Processing Addendum | Hello SaaSy",
+    "Data Processing Addendum for SaaSy Solutions LLC customers.",
+    "/dpa",
+  ),
 };
 
 export default function DpaPage() {

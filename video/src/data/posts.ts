@@ -19,7 +19,7 @@ export const POSTS: PostMeta[] = [
   },
   {
     slug: "onboarding-checklist-for-smb-saas",
-    title: "The Essential Business Launch Checklist Every First-Time Founder Needs",
+    title: "The SaaS Customer Onboarding Checklist: The First 30 Days",
     date: "2026-03-08",
     readTime: "7 min read",
   },

@@ -41,14 +41,14 @@ const ogPages = [
   { name: "compare", props: { eyebrow: "Compare", title: "SaaSy vs the", highlight: "alternatives" } },
   { name: "services", props: { eyebrow: "Services", title: "Custom automations &", highlight: "consulting" } },
   { name: "blog", props: { eyebrow: "Blog", title: "Ideas for", highlight: "building smarter" } },
-  { name: "unions", props: { eyebrow: "Union & Labor Compliance", title: "Certified payroll without the", highlight: "Sunday spreadsheet" } },
+  { name: "unions", props: { eyebrow: "Union & Labor Compliance", title: "Dues and fringe without the", highlight: "Sunday spreadsheet" } },
   { name: "contact", props: { eyebrow: "Contact", title: "Talk to a", highlight: "human" } },
 ];
 
 // ── Blog posts (mirror src/data/posts.ts) ──────────────────────────────────
 const posts = [
   { slug: "reduce-churn-with-health-scoring", title: "How Intelligent Health Scoring Helps Founders Protect Revenue", readTime: "5 min read" },
-  { slug: "onboarding-checklist-for-smb-saas", title: "The Essential Business Launch Checklist Every First-Time Founder Needs", readTime: "7 min read" },
+  { slug: "onboarding-checklist-for-smb-saas", title: "The SaaS Customer Onboarding Checklist: The First 30 Days", readTime: "7 min read" },
   { slug: "ai-powered-customer-success", title: "How Automation Is Replacing the Back Office for Solo Founders", readTime: "6 min read" },
   { slug: "compliance-landmines-new-businesses", title: "The Hidden Compliance Landmines That Kill New Businesses", readTime: "6 min read" },
   { slug: "running-multiple-businesses", title: "Running Multiple Businesses Without Losing Your Mind", readTime: "6 min read" },
@@ -58,10 +58,10 @@ const posts = [
 
 // ── Feature clips (mirror FeatureClip.tsx featureClips) ─────────────────────
 const featureClips = {
-  health: { screenshot: "screenshots/dashboard-hero.png", callout: { label: "6 at risk this week", top: "40%", left: "28%", arrow: "down" }, stat: { label: "Avg. health", to: 51, suffix: "" } },
-  churn: { screenshot: "screenshots/churn-alerts.png", callout: { label: "Acted on in time", top: "18%", left: "32%", arrow: "up" } },
-  ask: { screenshot: "screenshots/ask-saasy.png", callout: { label: "Plain-English answers", top: "26%", left: "8%", arrow: "left" } },
-  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "The full story, one click", top: "20%", left: "30%", arrow: "up" } },
+  health: { screenshot: "screenshots/dashboard-hero.png", callout: { label: "2 customers at risk", top: "35%", left: "35%", arrow: "up" }, stat: { label: "Avg. health", to: 57, suffix: "" } },
+  churn: { screenshot: "screenshots/churn-alerts.png", callout: { label: "Critical risk, flagged", top: "52%", left: "52%", arrow: "down" } },
+  ask: { screenshot: "screenshots/ask-saasy.png", callout: { label: "Ask in plain English", top: "42%", left: "14%", arrow: "left" } },
+  customer: { screenshot: "screenshots/customer-detail.png", callout: { label: "Health, on the record", top: "14%", left: "52%", arrow: "right" } },
 };
 
 console.log("=== OG cards (pages) ===");
@@ -71,7 +71,9 @@ for (const { name, props } of ogPages) {
 
 console.log("=== OG cards (blog posts) ===");
 for (const post of posts) {
-  render("still", "OgCard", `out/og/blog-${post.slug}.png`, { eyebrow: "SaaSy Blog", title: post.title });
+  // highlight: "" stops the home card's default fragment being appended. The rev
+  // gives a new URL, so cached copies of an old card are not reused.
+  render("still", "OgCard", `out/og/blog-${post.slug}-${REV}.png`, { eyebrow: "SaaSy Blog", title: post.title, highlight: "" });
 }
 
 console.log("=== Blog teasers ===");

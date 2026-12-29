@@ -146,8 +146,8 @@ export const featureVariants: Record<string, FeatureLoopProps> = {
     headline: "Know who's thriving and who's",
     highlight: "slipping",
     screenshot: "screenshots/dashboard-hero.png",
-    callout: { label: "6 at risk this week", top: "40%", left: "30%", arrow: "down" },
-    stat: { label: "Avg. health", to: 82, suffix: "" },
+    callout: { label: "2 customers at risk", top: "35%", left: "35%", arrow: "up" },
+    stat: { label: "Avg. health", to: 57, suffix: "" },
     accent: COLORS.pink,
   },
   churn: {
@@ -155,7 +155,7 @@ export const featureVariants: Record<string, FeatureLoopProps> = {
     headline: "Catch churn",
     highlight: "before it happens",
     screenshot: "screenshots/churn-alerts.png",
-    callout: { label: "Acted on in time", top: "20%", left: "34%", arrow: "up" },
+    callout: { label: "Critical risk, flagged", top: "52%", left: "50%", arrow: "down" },
     accent: COLORS.orange,
   },
   ask: {
@@ -163,7 +163,7 @@ export const featureVariants: Record<string, FeatureLoopProps> = {
     headline: "Just ask.",
     highlight: "SaaSy answers.",
     screenshot: "screenshots/ask-saasy.png",
-    callout: { label: "Plain-English answers", top: "30%", left: "8%", arrow: "left" },
+    callout: { label: "Ask in plain English", top: "42%", left: "11%", arrow: "left" },
     accent: COLORS.rose,
   },
 };

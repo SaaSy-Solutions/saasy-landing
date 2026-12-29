@@ -1,3 +1,5 @@
+import { CurrentYear } from "../components/CurrentYear";
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -8,6 +10,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://hellosaasy.ai/privacy",
   },
+  ...socialMeta(
+    "Privacy Policy | Hello SaaSy",
+    "Privacy Policy for SaaSy, an intelligent business operating system by SaaSy Solutions LLC.",
+    "/privacy",
+  ),
 };
 
 export default function PrivacyPolicyPage() {
@@ -431,7 +438,7 @@ export default function PrivacyPolicyPage() {
         {/* Footer */}
         <footer className="mt-16 border-t border-saasy-border pt-8">
           <p className=" text-sm text-saasy-muted">
-            &copy; 2023–2026 SaaSy Solutions LLC. All rights reserved.
+            &copy; 2023–<CurrentYear /> SaaSy Solutions LLC. All rights reserved.
           </p>
           <div className="mt-3 flex flex-wrap gap-6">
             <Link

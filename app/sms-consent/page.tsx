@@ -1,3 +1,5 @@
+import { CurrentYear } from "../components/CurrentYear";
+import { socialMeta } from "../components/socialMeta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SmsConsentForm } from "../components/SmsConsentForm";
@@ -9,6 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://hellosaasy.ai/sms-consent",
   },
+  ...socialMeta(
+    "SMS Consent | Hello SaaSy",
+    "Opt in to receive SMS messages from SaaSy. Review what messages we send, how often, and how to opt out at any time.",
+    "/sms-consent",
+  ),
 };
 
 export default function SmsConsentPage() {
@@ -168,7 +175,7 @@ export default function SmsConsentPage() {
         {/* Footer */}
         <footer className="mt-16 border-t border-saasy-border pt-8">
           <p className=" text-sm text-saasy-muted">
-            &copy; 2023–2026 SaaSy Solutions LLC. All rights reserved.
+            &copy; 2023–<CurrentYear /> SaaSy Solutions LLC. All rights reserved.
           </p>
           <div className="mt-3 flex gap-6">
             <Link
