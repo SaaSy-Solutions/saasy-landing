@@ -1,4 +1,9 @@
+# AI crawlers: retrieval and citation are welcome; training use is not granted.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
 Allow: /
+
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://hellosaasy.ai/sitemap.xml
