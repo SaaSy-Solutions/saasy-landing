@@ -87,12 +87,19 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
 ];
 
-/** schema.org FAQPage built from FAQ_ITEMS (server-rendered on "/"). */
-export function faqPageJsonLd(): Record<string, unknown> {
+/**
+ * schema.org FAQPage built from FAQ_ITEMS. Server-rendered on "/" and on
+ * "/pricing", both of which render this same FAQ; the caller passes its
+ * own page-scoped @id so the two emissions are distinct nodes describing
+ * the questions each page actually shows.
+ */
+export function faqPageJsonLd(
+  id = "https://hellosaasy.ai/#faq",
+): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://hellosaasy.ai/#faq",
+    "@id": id,
     mainEntity: FAQ_ITEMS.map((item) => ({
       "@type": "Question",
       name: item.question,

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ogImage } from "../components/ogAssets";
+import { faqPageJsonLd } from "../components/faqData";
 import { PricingPageClient } from "./PricingClient";
 
 const DESCRIPTION =
@@ -29,5 +30,22 @@ export const metadata: Metadata = {
 };
 
 export default function PricingPage(): React.ReactElement {
-  return <PricingPageClient />;
+  return (
+    <>
+      {/* The pricing page renders the same FAQ as the homepage (FAQ_ITEMS
+          via <FAQ /> in PricingClient), whose answers are always in the
+          static HTML — but only the homepage emitted the matching FAQPage
+          schema. Emit it here too, built from the same data so markup and
+          copy cannot drift, under this page's own @id. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            faqPageJsonLd("https://hellosaasy.ai/pricing#faq"),
+          ),
+        }}
+      />
+      <PricingPageClient />
+    </>
+  );
 }
