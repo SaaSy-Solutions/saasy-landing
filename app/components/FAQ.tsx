@@ -1,9 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { FAQ_ITEMS } from "./faqData";
+import { FAQ_ITEMS, type FaqItem } from "./faqData";
 
-export function FAQ(): React.ReactElement {
+interface FAQProps {
+  items?: FaqItem[];
+}
+
+export function FAQ({
+  items = FAQ_ITEMS,
+}: FAQProps): React.ReactElement {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
@@ -18,7 +24,7 @@ export function FAQ(): React.ReactElement {
         </h2>
 
         <dl>
-          {FAQ_ITEMS.map((item, index) => {
+          {items.map((item, index) => {
             const isOpen = openIndex === index;
             return (
               <div key={item.question}>
