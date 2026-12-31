@@ -86,8 +86,36 @@ export default async function BlogPostPage({
       ? POSTS[postIndex + 1]
       : null;
 
+  // BlogPosting schema built from the same post record the page renders,
+  // so the markup cannot drift from the visible byline/date. The post data
+  // carries no modified date, so none is emitted. Publisher references the
+  // SaaSy Solutions LLC organization node the root layout defines.
+  const blogPostingJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `https://hellosaasy.ai/blog/${post.slug}#article`,
+    headline: post.title,
+    description: post.excerpt,
+    image: [ogImageForPost(post.slug, post.title).url],
+    datePublished: post.date,
+    author: { "@type": "Person", name: post.author },
+    publisher: {
+      "@type": "Organization",
+      "@id": "https://saasysolutionsllc.com/#organization",
+      name: "SaaSy Solutions LLC",
+      url: "https://saasysolutionsllc.com",
+    },
+    mainEntityOfPage: `https://hellosaasy.ai/blog/${post.slug}`,
+  };
+
   return (
     <div className="min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(blogPostingJsonLd),
+        }}
+      />
       <SiteNav />
       <div className="mx-auto max-w-3xl px-6 pt-28 pb-20">
         <Link
